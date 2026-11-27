@@ -65,7 +65,7 @@
 # rtl = yes
 # source = Bulletin No. 3: At the Border
 # genre = nonfiction
-# text_en = The attitude changed very quickly; and so the usual practice began of putting Jews to work and cutting their beards.
+# text_en = The treatment changed very quickly; and so the usual practice began of putting Jews to work and cutting their beards.
 1	זײער	זײער	ADV	_	_	2	advmod	_	Translit=zeyer|LTranslit=zeyer
 2	גיך	גיך	ADJ	_	_	5	advmod	_	Translit=gikh|LTranslit=gikh
 3	האָט	האָבן	AUX	_	_	5	aux	_	Translit=hot|LTranslit=hobn
@@ -132,7 +132,7 @@
 # text_en = And this is how things went down in Sierpc.
 1	איז	זײַן	AUX	_	_	2	cop	_	Translit=iz|LTranslit=zayn
 2	אָט	אָט	ADV	_	_	0	root	_	Translit=ot|LTranslit=ot
-3	װי	װי	ADV	_	_	7	advmod	_	Translit=vi|LTranslit=vi
+3	װי	װי	ADV	_	ExtPos=ADV	7	advmod	_	Translit=vi|LTranslit=vi
 4	אַזױ	אַזױ	ADV	_	_	3	fixed	_	Translit=azoy|LTranslit=azoy
 5	דאָס	דער	DET	_	_	7	nsubj	_	Translit=dos|LTranslit=der
 6	איז	זײַן	AUX	_	_	7	aux	_	Translit=iz|LTranslit=zayn
@@ -198,7 +198,7 @@
 6	דער	דער	DET	_	_	7	det	_	Translit=der|LTranslit=der
 7	קאַנצעלאַריע	קאַנצעלאַריע	NOUN	_	_	4	obl	_	Translit=kantselarye|LTranslit=kantselarye
 8	פֿון	פֿון	ADP	_	_	9	case	_	Translit=fun|LTranslit=fun
-9	געשטאַפּא	געשטאַפּא	PROPN	_	_	7	nmod	_	SpaceAfter=No|Translit=geshtapo|LTranslit=geshtapo
+9	געשטאַפּא	געשטאַפּא	NOUN	_	_	7	nmod	_	SpaceAfter=No|Translit=geshtapo|LTranslit=geshtapo
 10	,	,	PUNCT	_	_	14	punct	_	Translit=,|LTranslit=,
 11	און	און	CCONJ	_	_	14	cc	_	Translit=un|LTranslit=un
 12	דאָ	דאָ	ADV	_	_	14	advmod	_	Translit=do|LTranslit=do
@@ -241,7 +241,7 @@
 4	דעם	דער	DET	_	_	5	det	_	Translit=dem|LTranslit=der
 5	מאָמענט	מאָמענט	NOUN	_	_	1	obl	_	Translit=moment|LTranslit=moment
 6	דער	דער	DET	_	_	7	det	_	Translit=der|LTranslit=der
-7	קאַמאַשנמאַכער	קאַמאַשנמאַכער	NOUN	_	_	5	nsubj	_	Translit=kamashnmakher|LTranslit=kamashnmakher
+7	קאַמאַשנמאַכער	קאַמאַשנמאַכער	NOUN	_	_	1	nsubj	_	Translit=kamashnmakher|LTranslit=kamashnmakher
 8	י.ג.ד.	י.ג.ד.	NOUN	_	_	7	appos	_	SpaceAfter=No|Translit=y.g.d.|LTranslit=y.g.d.
 9	:	:	PUNCT	_	_	1	punct	_	Translit=:|LTranslit=:
 
@@ -261,12 +261,12 @@
 7	דעקלעראַציע	דעקלעראַציע	NOUN	_	_	2	obj	_	Translit=dekleratsye|LTranslit=dekleratsye
 8	און	און	CCONJ	_	_	9	cc	_	Translit=un|LTranslit=un
 9	לײענט	לײענען	VERB	_	_	2	conj	_	SpaceAfter=No|Translit=leyent|LTranslit=leyenen
-10	:	:	PUNCT	_	_	14	punct	_	Translit=:|LTranslit=:
-11	"	"	PUNCT	_	_	14	punct	_	SpaceAfter=No|Translit="|LTranslit="
-12	דאָ	דאָ	ADV	_	_	14	nsubj	_	Translit=do|LTranslit=do
-13	איז	זײַן	AUX	_	_	14	cop	_	Translit=iz|LTranslit=zayn
-14	דײַטשלאַנד	דײַטשלאַנד	PROPN	_	_	9	ccomp	_	SpaceAfter=No|Translit=daytshland|LTranslit=daytshland
-15	.	.	PUNCT	_	_	14	punct	_	Translit=.|LTranslit=.
+10	:	:	PUNCT	_	_	12	punct	_	Translit=:|LTranslit=:
+11	"	"	PUNCT	_	_	12	punct	_	SpaceAfter=No|Translit="|LTranslit="
+12	דאָ	דאָ	ADV	_	_	9	ccomp	_	Translit=do|LTranslit=do
+13	איז	זײַן	AUX	_	_	12	cop	_	Translit=iz|LTranslit=zayn
+14	דײַטשלאַנד	דײַטשלאַנד	PROPN	_	_	12	nsubj	_	SpaceAfter=No|Translit=daytshland|LTranslit=daytshland
+15	.	.	PUNCT	_	_	12	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bulletin_13
 # text = איך, יודע, שרײַב זיך אונטער, אַז איך מוז פֿאַרלאָזן די דײַטשע טעריטאָריע".
@@ -306,8 +306,8 @@
 4	:	:	PUNCT	_	_	7	punct	_	Translit=:|LTranslit=:
 5	"	"	PUNCT	_	_	7	punct	_	SpaceAfter=No|Translit="|LTranslit="
 6	איך	איך	PRON	_	_	7	nsubj	_	Translit=ikh|LTranslit=ikh
-7	פֿאַרלאָז	פֿאַרלאָזן	VERB	_	_	3	ccomp	_	Translit=farloz|LTranslit=farlozn
-8	פֿ	פֿ	ADV	_	_	7	advmod	_	Translit=f|LTranslit=f
+7	פֿאַרלאָז	פֿאַרלאָזן	VERB	_	_	3	parataxis	_	Translit=farloz|LTranslit=farlozn
+8	פֿ	פֿ	PROPN	_	ExtPos=ADV	7	advmod	_	Translit=f|LTranslit=f
 9	ר	ר	PROPN	_	_	8	flat	_	Translit=r|LTranslit=r
 10	ײַ	ײַ	PROPN	_	_	8	flat	_	Translit=ay|LTranslit=ay
 11	װ	װ	PROPN	_	_	8	flat	_	Translit=v|LTranslit=v
@@ -328,7 +328,7 @@
 # genre = nonfiction
 # text_en = And if I come back, I will be shot.'
 1	און	און	CCONJ	_	_	10	cc	_	Translit=un|LTranslit=un
-2	טאָמער	טאָמער	SCONJ	_	_	10	mark	_	Translit=tomer|LTranslit=tomer
+2	טאָמער	טאָמער	SCONJ	_	_	3	mark	_	Translit=tomer|LTranslit=tomer
 3	קום	קומען	VERB	_	_	10	advcl	_	Translit=kum|LTranslit=kumen
 4	איך	איך	PRON	_	_	3	nsubj	_	Translit=ikh|LTranslit=ikh
 5	צוריק	צוריק	ADV	_	_	3	compound:prt	_	Translit=tsurik|LTranslit=tsurik
@@ -479,7 +479,7 @@
 # source = Bulletin No. 3: At the Border
 # genre = nonfiction
 # text_en = And if they did not, they received a beating.
-1	זיסט	זיסן	VERB	_	_	3	advcl	_	Translit=zist|LTranslit=zisn
+1	זיסט	זיסן	ADV	_	_	3	advmod	_	Translit=zist|LTranslit=zisn
 2	–	–	PUNCT	_	_	1	punct	_	Translit=–|LTranslit=–
 3	געקראָגן	קריגן	VERB	_	_	0	root	_	Translit=gekrogn|LTranslit=krign
 4	געשלאָגן	שלאָגן	VERB	_	_	3	xcomp	_	SpaceAfter=No|Translit=geshlogn|LTranslit=shlogn
@@ -534,7 +534,7 @@
 2	די	דער	DET	_	_	3	det	_	Translit=di|LTranslit=der
 3	דײַטשן	דײַטש	NOUN	_	_	9	nsubj	_	Translit=daytshn|LTranslit=daytsh
 4	האָבן	האָבן	AUX	_	_	9	aux	_	Translit=hobn|LTranslit=hobn
-5	געזעגענט	זעגנען	VERB	_	_	9	ccomp	_	Translit=gezegent|LTranslit=zegnen
+5	געזעגענט	זעגנען	VERB	_	_	9	xcomp	_	Translit=gezegent|LTranslit=zegnen
 6	זיך	זיך	PRON	_	_	5	expl:pv	_	Translit=zikh|LTranslit=zikh
 7	–	–	PUNCT	_	_	9	punct	_	Translit=–|LTranslit=–
 8	נישט	נישט	PART	_	_	9	advmod	_	Translit=nisht|LTranslit=nisht
@@ -622,7 +622,7 @@
 13	געטרײסט	טרייסטן	VERB	_	_	6	conj	_	SpaceAfter=No|Translit=getreyst|LTranslit=treystn
 14	:	:	PUNCT	_	_	16	punct	_	Translit=:|LTranslit=:
 15	אַפֿשר	אַפֿשר	ADV	_	_	16	advmod	_	Translit=afsher|LTranslit=afsher
-16	שיקט	שיקן	VERB	_	_	6	parataxis	_	Translit=shikt|LTranslit=shikn
+16	שיקט	שיקן	VERB	_	_	13	ccomp	_	Translit=shikt|LTranslit=shikn
 17	מען	מען	PRON	_	_	16	nsubj	_	Translit=men|LTranslit=men
 18	אונדז	מיר	PRON	_	_	16	obj	_	Translit=undz|LTranslit=mir
 19	צו	צו	ADP	_	_	21	case	_	Translit=tsu|LTranslit=tsu
@@ -637,13 +637,14 @@
 # source = Bulletin No. 3: At the Border
 # genre = nonfiction
 # text_en = We did not eat for an entire day, but now the Gestapo also ordered us to cut the bread, but not to eat - not 'until 8 o'clock.'
+# flagged = dialectal
 1	אַ	אַ	DET	_	_	3	det	_	Translit=a|LTranslit=a
 2	גאַנצן	גאַנץ	ADJ	_	_	3	amod	_	Translit=gantsn|LTranslit=gants
 3	טאָג	טאָג	NOUN	_	_	7	obl	_	Translit=tog|LTranslit=tog
 4	האָבן	האָבן	AUX	_	_	7	aux	_	Translit=hobn|LTranslit=hobn
 5	מיר	מיר	PRON	_	_	7	nsubj	_	Translit=mir|LTranslit=mir
 6	נישט	נישט	PART	_	_	7	advmod	_	Translit=nisht|LTranslit=nisht
-7	געגעסן	געגעסן	VERB	_	_	0	root	_	SpaceAfter=No|Translit=gegesn|LTranslit=gegesn
+7	געגעסן	עסן	VERB	_	_	0	root	_	SpaceAfter=No|Translit=gegesn|LTranslit=esn
 8	,	,	PUNCT	_	_	15	punct	_	Translit=,|LTranslit=,
 9	אָבער	אָבער	CCONJ	_	_	15	cc	_	Translit=ober|LTranslit=ober
 10	די	דער	DET	_	_	11	det	_	Translit=di|LTranslit=der
@@ -783,7 +784,7 @@
 13	בײַ	בײַ	ADP	_	_	15	case	_	Translit=bay|LTranslit=bay
 14	די	דער	DET	_	_	15	det	_	Translit=di|LTranslit=der
 15	קלאָזעטן	קלאָזעט	NOUN	_	_	11	conj	_	Translit=klozetn|LTranslit=klozet
-16	אאַז"װ	אאַז"װ	ADV	_	_	11	conj	_	SpaceAfter=No|Translit=u.a.z.v.|LTranslit=u.a.z.v.
+16	אאַז"װ	אאַז"װ	ADV	_	Abbr=Yes	11	conj	_	SpaceAfter=No|Translit=u.a.z.v.|LTranslit=u.a.z.v.
 17	.	.	PUNCT	_	_	6	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bulletin_37
@@ -793,8 +794,8 @@
 # source = Bulletin No. 3: At the Border
 # genre = nonfiction
 # text_en = At 8:00 in the morning, everyone was called into the corridor, fifty-some men were counted off, none of them married, and everyone was loaded onto three trucks - - - where are they taking us?
-1	אַכט	אַכט	NUM	_	_	2	nummod	_	Translit=akht|LTranslit=akht
-2	אינדערפֿרי	אינדערפֿרי	ADV	_	_	5	advmod	_	Translit=inderfri|LTranslit=inderfri
+1	אַכט	אַכט	NUM	_	_	5	obl	_	Translit=akht|LTranslit=akht
+2	אינדערפֿרי	אינדערפֿרי	ADV	_	_	1	advmod	_	Translit=inderfri|LTranslit=inderfri
 3	האָט	האָבן	AUX	_	_	5	aux	_	Translit=hot|LTranslit=hobn
 4	מען	מען	PRON	_	_	5	nsubj	_	Translit=men|LTranslit=men
 5	אַרױפֿגערופֿן	אַרופֿרופֿן	VERB	_	_	0	root	_	Translit=aroyfgerufn|LTranslit=arufrufn
@@ -858,12 +859,12 @@
 8	,	,	PUNCT	_	_	11	punct	_	Translit=,|LTranslit=,
 9	לעבן	לעבן	ADP	_	_	11	case	_	Translit=lebn|LTranslit=lebn
 10	דער	דער	DET	_	_	11	det	_	Translit=der|LTranslit=der
-11	בריק	בריק	NOUN	_	_	7	nmod	_	SpaceAfter=No|Translit=brik|LTranslit=brik
+11	בריק	בריק	NOUN	_	_	5	obl	_	SpaceAfter=No|Translit=brik|LTranslit=brik
 12	,	,	PUNCT	_	_	15	punct	_	Translit=,|LTranslit=,
 13	אױף	אױף	ADP	_	_	15	case	_	Translit=oyf|LTranslit=oyf
 14	יענער	יענער	DET	_	_	15	det	_	Translit=yener|LTranslit=yener
-15	זײַט	זײַט	NOUN	_	_	11	nmod	_	Translit=zayt|LTranslit=zayt
-16	נאַרעװ	נאַרעװ	PROPN	_	_	15	appos	_	SpaceAfter=No|Translit=narev|LTranslit=narev
+15	זײַט	זײַט	NOUN	_	_	5	obl	_	Translit=zayt|LTranslit=zayt
+16	נאַרעװ	נאַרעװ	PROPN	_	_	15	nmod	_	SpaceAfter=No|Translit=narev|LTranslit=narev
 17	.	.	PUNCT	_	_	1	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bulletin_40
@@ -894,9 +895,9 @@
 4	די	דער	DET	_	_	5	det	_	Translit=di|LTranslit=der
 5	אױטאָס	אױטאָ	NOUN	_	_	3	obj	_	SpaceAfter=No|Translit=oytos|LTranslit=oyto
 6	,	,	PUNCT	_	_	9	punct	_	Translit=,|LTranslit=,
-7	דער	דערבײַ	ADV	_	Typo=Yes	9	advmod	_	Translit=der|LTranslit=derbay
+7	דער	דערבײַ	ADV	_	_	9	advmod	_	Translit=der|LTranslit=derbay|Typo=Yes
 8	בײַ	_	X	_	_	7	goeswith	_	Translit=bay
-9	געשלאָגן	שליגן	VERB	_	_	2	conj	_	SpaceAfter=No|Translit=geshlogn|LTranslit=shlign
+9	געשלאָגן	שליגן	VERB	_	_	3	advcl	_	SpaceAfter=No|Translit=geshlogn|LTranslit=shlign
 10	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bulletin_42
@@ -922,7 +923,7 @@
 14	גרענעץ	גרענעץ	NOUN	_	_	11	nsubj	_	Translit=grenets|LTranslit=grenets
 15	פֿון	פֿון	ADP	_	_	17	case	_	Translit=fun|LTranslit=fun
 16	דריטן	דריט	ADJ	_	_	17	amod	_	Translit=dritn|LTranslit=drit
-17	רײַך	רײַך	ADJ	_	_	14	nmod	_	SpaceAfter=No|Translit=raykh|LTranslit=raykh
+17	רײַך	רײַך	NOUN	_	_	14	nmod	_	SpaceAfter=No|Translit=raykh|LTranslit=raykh
 18	,	,	PUNCT	_	_	20	punct	_	Translit=,|LTranslit=,
 19	דער	דער	DET	_	_	20	det	_	Translit=der|LTranslit=der
 20	נאַרעװ	נאַרעוו	NOUN	_	_	14	appos	_	SpaceAfter=No|Translit=narev|LTranslit=narev
@@ -973,7 +974,7 @@
 16	געגעבן	געבן	VERB	_	_	5	conj	_	SpaceAfter=No|Translit=gegebn|LTranslit=gebn
 17	:	:	PUNCT	_	_	16	punct	_	Translit=:|LTranslit=:
 18	"	"	PUNCT	_	_	19	punct	_	SpaceAfter=No|Translit="|LTranslit="
-19	לאָז	לאָזן	NOUN	_	_	5	parataxis	_	SpaceAfter=No|Translit=loz|LTranslit=lozn
+19	לאָז	לאָזן	VERB	_	_	16	parataxis	_	SpaceAfter=No|Translit=loz|LTranslit=lozn
 20	!	!	PUNCT	_	_	19	punct	_	Translit=!|LTranslit=!
 
 # sent_id = bulletin_45
@@ -1084,7 +1085,7 @@
 6	און	און	CCONJ	_	_	8	cc	_	Translit=un|LTranslit=un
 7	איך	איך	PRON	_	_	8	nsubj	_	Translit=ikh|LTranslit=ikh
 8	הײס	הײסן	VERB	_	_	5	conj	_	Translit=heys|LTranslit=heysn
-9	אסתּר	אסתּר	PROPN	_	_	8	obj	_	SpaceAfter=No|Translit=ester|LTranslit=ester
+9	אסתּר	אסתּר	PROPN	_	_	8	xcomp	_	SpaceAfter=No|Translit=ester|LTranslit=ester
 10	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = py_elijah_3
@@ -1168,7 +1169,7 @@
 2	מיר	מיר	PRON	_	_	1	obl:arg	_	Translit=mir|LTranslit=mir
 3	אַ	אַ	DET	_	_	4	det	_	Translit=a|LTranslit=a
 4	בליצ־בריװ	בליץ־בריוו	NOUN	_	_	1	obj	_	Translit=blits-briv|LTranslit=blits-briv
-5	prosteyiddish@gmail.com	prosteyiddish@gmail.com	PROPN	_	_	4	appos	_	SpaceAfter=No|Translit=prosteyiddish@gmail.com|LTranslit=prosteyiddish@gmail.com
+5	prosteyiddish@gmail.com	prosteyiddish@gmail.com	PROPN	_	_	1	obl	_	SpaceAfter=No|Translit=prosteyiddish@gmail.com|LTranslit=prosteyiddish@gmail.com
 6	.	.	PUNCT	_	_	1	punct	_	Translit=.|LTranslit=.
 
 # sent_id = py_elijah_8
@@ -1225,7 +1226,7 @@
 5	אָבער	אָבער	CCONJ	_	_	7	cc	_	Translit=ober|LTranslit=ober
 6	איך	איך	PRON	_	_	7	nsubj	_	Translit=ikh|LTranslit=ikh
 7	טראַכט	טראַכטן	VERB	_	_	4	conj	_	Translit=trakht|LTranslit=trakhtn
-8	נאָך	נאָך	ADV	_	_	7	advmod	_	Translit=nokh|LTranslit=nokh
+8	נאָך	נאָך	ADV	_	ExtPos=ADV	7	advmod	_	Translit=nokh|LTranslit=nokh
 9	אַלץ	אַלץ	PRON	_	_	8	fixed	_	Translit=alts|LTranslit=alts
 10	װעגן	װעגן	ADP	_	_	12	case	_	Translit=vegn|LTranslit=vegn
 11	פּסחדיקע	פּסחדיק	ADJ	_	_	12	amod	_	Translit=peysekhdike|LTranslit=peysekhdik
@@ -1249,12 +1250,12 @@
 8	הגדות	הגדה	NOUN	_	_	6	obl	_	Translit=hagodes|LTranslit=hagode
 9	און	און	CCONJ	_	_	10	cc	_	Translit=un|LTranslit=un
 10	סדרים	סדר	NOUN	_	_	8	conj	_	Translit=sedorem|LTranslit=seyder
-11	און	און	CCONJ	_	_	12	cc	_	Translit=un|LTranslit=un
-12	װאָס	װאָס	PRON	_	_	8	conj	_	Translit=vos|LTranslit=vos
+11	און	און	CCONJ	_	_	16	cc	_	Translit=un|LTranslit=un
+12	װאָס	װאָס	PRON	_	_	6	parataxis	_	Translit=vos|LTranslit=vos
 13	נאָך	נאָך	ADV	_	_	12	advmod	_	Translit=nokh|LTranslit=nokh
-14	-	-	PUNCT	_	_	16	punct	_	Translit=-|LTranslit=-
+14	-	-	PUNCT	_	_	12	punct	_	Translit=-|LTranslit=-
 15	װעגן	װעגן	ADP	_	_	16	case	_	Translit=vegn|LTranslit=vegn
-16	אליהו	אליהו	PROPN	_	_	12	appos	_	Translit=elyohu|LTranslit=elyohu
+16	אליהו	אליהו	PROPN	_	_	6	conj	_	Translit=elyohu|LTranslit=elyohu
 17	הנבֿיאן	הנבֿיא	NOUN	_	_	16	flat:name	_	SpaceAfter=No|Translit=hanovin|LTranslit=hanovi
 18	.	.	PUNCT	_	_	6	punct	_	Translit=.|LTranslit=.
 
@@ -2021,7 +2022,7 @@
 # genre = spoken, web
 # text_en = In every town and village, people told of Elijah the Prophet and his arrival there.
 1	אין	אין	ADP	_	_	3	case	_	Translit=in|LTranslit=in
-2	יעדן	יעדן	DET	_	_	3	det	_	Translit=yedn|LTranslit=yedn
+2	יעדן	יעדער	DET	_	_	3	det	_	Translit=yedn|LTranslit=yeder
 3	שטעטל	שטאָט	NOUN	_	_	8	obl	_	Translit=shtetl|LTranslit=shtot
 4	און	און	CCONJ	_	_	5	cc	_	Translit=un|LTranslit=un
 5	דאָרף	דאָרף	NOUN	_	_	3	conj	_	Translit=dorf|LTranslit=dorf
@@ -2033,7 +2034,7 @@
 11	הנבֿיאן	הנבֿיא	NOUN	_	_	10	flat:name	_	Translit=hanovin|LTranslit=hanovi
 12	און	און	CCONJ	_	_	14	cc	_	Translit=un|LTranslit=un
 13	זײַן	זײַן	DET	_	_	14	det:poss	_	Translit=zayn|LTranslit=zayn
-14	קומען	קומען	VERB	_	_	11	conj	_	Translit=kumen|LTranslit=kumen
+14	קומען	קומען	VERB	_	_	10	conj	_	Translit=kumen|LTranslit=kumen
 15	אַהין	אַהין	ADV	_	_	14	advmod	_	SpaceAfter=No|Translit=ahin|LTranslit=ahin
 16	.	.	PUNCT	_	_	8	punct	_	Translit=.|LTranslit=.
 
@@ -2906,12 +2907,12 @@
 # genre = grammar-examples/learner-essays
 # text_en = I miss my home and my friends.
 1	איך	איך	PRON	_	_	2	nsubj	_	Translit=ikh|LTranslit=ikh
-2	בענק	באַנק	VERB	_	_	0	root	_	Translit=benk|LTranslit=bank
+2	בענק	בענקען	VERB	_	_	0	root	_	Translit=benk|LTranslit=benken
 3	נאָך	נאָך	ADV	_	_	2	advmod	_	Translit=nokh|LTranslit=nokh
 4	מײַן	מײַן	DET	_	_	5	det:poss	_	Translit=mayn|LTranslit=mayn
 5	היים	היים	NOUN	_	_	2	obj	_	Translit=heym|LTranslit=heym
 6	און	און	CCONJ	_	_	8	cc	_	Translit=un|LTranslit=un
-7	מײַנע	מײַנע	DET	_	_	8	det:poss	_	Translit=mayne|LTranslit=mayne
+7	מײַנע	מײַן	DET	_	_	8	det:poss	_	Translit=mayne|LTranslit=mayn
 8	חבֿרים	חבֿר	NOUN	_	_	5	conj	_	SpaceAfter=No|Translit=khaveyrim|LTranslit=khaver
 9	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
@@ -3103,12 +3104,13 @@
 
 # sent_id = tatoeba_1564
 # text = פארגלייך דיינען איבערזעצונג מיטן איינער וואס איז אויפען טאוול.
-# translit = fargleykh daynen iberzetsung mitn eyner vos iz oyfen tayvl.
+# translit = farglaykh daynen iberzetsung mitn eyner vos iz oyfen tovl.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Compare your translation with the one on the blackboard.
-1	פארגלייך	פֿאַרגלייכן	VERB	_	_	0	root	_	Translit=fargleykh|LTranslit=fargleykhn
+# flagged = grammar, unpointed
+1	פארגלייך	פֿאַרגלייכן	VERB	_	_	0	root	_	Translit=farglaykh|LTranslit=farglaykhn
 2	דיינען	דיין	DET	_	_	3	det:poss	_	Translit=daynen|LTranslit=dayn
 3	איבערזעצונג	איבערזעצונג	NOUN	_	_	1	obj	_	Translit=iberzetsung|LTranslit=iberzetsung
 4-5	מיטן	_	_	_	_	_	_	_	Translit=mitn
@@ -3120,7 +3122,7 @@
 9-10	אויפען	_	_	_	_	_	_	_	Translit=oyfen
 9	אויף	אויף	ADP	_	_	11	case	_	Translit=oyf|LTranslit=oyf
 10	דעם	דער	DET	_	_	11	det	_	Translit=dem|LTranslit=der
-11	טאוול	טאוול	NOUN	_	_	6	acl:relcl	_	SpaceAfter=No|Translit=tayvl|LTranslit=tayvl
+11	טאוול	טאוול	NOUN	_	_	6	acl:relcl	_	SpaceAfter=No|Translit=tovl|LTranslit=tovl
 12	.	.	PUNCT	_	_	1	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1565
@@ -3302,8 +3304,8 @@
 # genre = grammar-examples/learner-essays
 # text_en = I like my name.
 1	מיר	מיר	PRON	_	_	2	obl:arg	_	Translit=mir|LTranslit=mir
-2	געפֿעלט	פֿעלן	VERB	_	_	0	root	_	Translit=gefelt|LTranslit=feln
-3	מײַן	מײַן	DET	_	_	4	det	_	Translit=mayn|LTranslit=mayn
+2	געפֿעלט	געפֿעלן	VERB	_	_	0	root	_	Translit=gefelt|LTranslit=gefeln
+3	מײַן	מײַן	DET	_	_	4	det:poss	_	Translit=mayn|LTranslit=mayn
 4	נאָמען	נאָמען	NOUN	_	_	2	nsubj	_	SpaceAfter=No|Translit=nomen|LTranslit=nomen
 5	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
@@ -3694,9 +3696,9 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = These are my shoes!
-1	דאָס	דער	DET	_	_	4	nsubj	_	Translit=dos|LTranslit=der
+1	דאָס	דער	PRON	_	_	4	nsubj	_	Translit=dos|LTranslit=der
 2	זענען	זײַן	AUX	_	_	4	cop	_	Translit=zenen|LTranslit=zayn
-3	מײַנע	מײַנע	DET	_	_	4	det:poss	_	Translit=mayne|LTranslit=mayne
+3	מײַנע	מײַן	DET	_	_	4	det:poss	_	Translit=mayne|LTranslit=mayn
 4	שיך	שוך	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=shikh|LTranslit=shukh
 5	!	!	PUNCT	_	_	4	punct	_	Translit=!|LTranslit=!
 
@@ -4140,7 +4142,7 @@
 # text_en = The old woman is a doctor.
 1	די	דער	DET	_	_	3	det	_	Translit=di|LTranslit=der
 2	אַלטע	אַלט	ADJ	_	_	3	amod	_	Translit=alte|LTranslit=alt
-3	פֿרױ	פֿרי	NOUN	_	_	6	nsubj	_	Translit=froy|LTranslit=fri
+3	פֿרױ	פֿרױ	NOUN	_	_	6	nsubj	_	Translit=froy|LTranslit=froy
 4	איז	זײַן	AUX	_	_	6	cop	_	Translit=iz|LTranslit=zayn
 5	אַ	אַ	DET	_	_	6	det	_	Translit=a|LTranslit=a
 6	דאָקטער	דאָקטער	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=dokter|LTranslit=dokter
@@ -4228,6 +4230,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = I understand the museum is closed on Mondays.
+# flagged = unpointed, dialectal
 1	איך	איך	PRON	_	_	2	nsubj	_	Translit=ikh|LTranslit=ikh
 2	מיין	מיינען	VERB	_	_	0	root	_	Translit=meyn|LTranslit=meynen
 3	אז	אז	SCONJ	_	_	7	mark	_	Translit=az|LTranslit=az
@@ -4306,6 +4309,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Can you sing this song?
+# flagged = grammar
 1	קענסט	קענען	AUX	_	_	3	aux	_	Translit=kenst|LTranslit=kenen
 2	דו	דו	PRON	_	_	3	nsubj	_	Translit=du|LTranslit=du
 3	זינגען	זינגען	VERB	_	_	0	root	_	Translit=zingen|LTranslit=zingen
@@ -4729,6 +4733,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Who will take care of your house when you're away?
+# flagged = grammar
 1	ווער	װער	PRON	_	_	4	nsubj	_	Translit=ver|LTranslit=ver
 2	וועל	װעלן	AUX	_	_	4	aux	_	Translit=vel|LTranslit=veln
 3	זיין	זײַן	AUX	_	_	4	cop	_	Translit=zayn|LTranslit=zayn
@@ -4963,7 +4968,7 @@
 # genre = grammar-examples/learner-essays
 # text_en = Empty it out.
 1	ליידיק	ליידיק	VERB	_	_	0	root	_	Translit=leydik|LTranslit=leydik
-2	אים	עס	PRON	_	_	1	obj	_	Translit=im|LTranslit=es
+2	אים	ער	PRON	_	_	1	obj	_	Translit=im|LTranslit=er
 3	אויס	אויס	ADP	_	_	1	compound:prt	_	SpaceAfter=No|Translit=oys|LTranslit=oys
 4	.	.	PUNCT	_	_	1	punct	_	Translit=.|LTranslit=.
 
@@ -5040,8 +5045,8 @@
 1	פֿאַר	פֿאַר	ADP	_	_	2	case	_	Translit=far|LTranslit=far
 2	וואָס	וואָס	PRON	_	_	3	obl	_	Translit=vos|LTranslit=vos
 3	שטודירט	שטודירן	VERB	_	_	0	root	_	Translit=shtudirt|LTranslit=shtudirn
-4	איר	איר	DET	_	_	3	nsubj	_	Translit=ir|LTranslit=ir
-5	יעדן	יעדן	DET	_	_	6	det	_	Translit=yedn|LTranslit=yedn
+4	איר	איר	PRON	_	_	3	nsubj	_	Translit=ir|LTranslit=ir
+5	יעדן	יעדער	DET	_	_	6	det	_	Translit=yedn|LTranslit=yeder
 6	טאָג	טאָג	NOUN	_	_	3	obl	_	SpaceAfter=No|Translit=tog|LTranslit=tog
 7	?	?	PUNCT	_	_	3	punct	_	Translit=?|LTranslit=?
 
@@ -5226,7 +5231,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Judaism has inspired a lot of other religions.
-1	ייִדישקייט	ײִדישקײט	PROPN	_	_	3	nsubj	_	Translit=yidishkeyt|LTranslit=yidishkeyt
+1	ייִדישקייט	ייִדישקייט	PROPN	_	_	3	nsubj	_	Translit=yidishkeyt|LTranslit=yidishkeyt
 2	האָט	האָבן	AUX	_	_	3	aux	_	Translit=hot|LTranslit=hobn
 3	אינספּירירט	אינספּירירן	VERB	_	_	0	root	_	Translit=inspirirt|LTranslit=inspirirn
 4	אַ	אַ	DET	_	_	7	det	_	Translit=a|LTranslit=a
@@ -5542,7 +5547,7 @@
 6	,	,	PUNCT	_	_	5	punct	_	Translit=,|LTranslit=,
 7	איז	זײַן	AUX	_	_	10	cop	_	Translit=iz|LTranslit=zayn
 8	דאָס	דער	DET	_	_	9	det	_	Translit=dos|LTranslit=der
-9	מעל	מעלן	NOUN	_	_	10	nsubj	_	Translit=mel|LTranslit=meln
+9	מעל	מעל	NOUN	_	_	10	nsubj	_	Translit=mel|LTranslit=mel
 10	ביטער	ביטער	ADJ	_	_	0	root	_	SpaceAfter=No|Translit=biter|LTranslit=biter
 11	.	.	PUNCT	_	_	10	punct	_	Translit=.|LTranslit=.
 
@@ -5678,7 +5683,7 @@
 # genre = grammar-examples/learner-essays
 # text_en = I wish I were in Boston.
 1	איך	איך	PRON	_	_	6	nsubj	_	Translit=ikh|LTranslit=ikh
-2	וואָלט	װאָלט	AUX	_	_	6	aux	_	Translit=volt|LTranslit=volt-
+2	וואָלט	װאָלט	AUX	_	_	6	aux	_	Translit=volt|LTranslit=volt
 3	וועלן	װעלן	AUX	_	_	6	aux	_	Translit=veln|LTranslit=veln
 4	זײַן	זײַן	AUX	_	_	6	cop	_	Translit=zayn|LTranslit=zayn
 5	אין	אין	ADP	_	_	6	case	_	Translit=in|LTranslit=in
@@ -5752,7 +5757,7 @@
 # genre = grammar-examples/learner-essays
 # text_en = I would gladly help you, only I am too busy now.
 1	איך	איך	PRON	_	_	5	nsubj	_	Translit=ikh|LTranslit=ikh
-2	וואָלט	װאָלט	AUX	_	_	5	aux	_	Translit=volt|LTranslit=volt-
+2	וואָלט	װאָלט	AUX	_	_	5	aux	_	Translit=volt|LTranslit=volt
 3	אײַך	איר	PRON	_	_	5	obl:arg	_	Translit=aykh|LTranslit=ir
 4	גערן	גערן	ADV	_	_	5	advmod	_	Translit=gern|LTranslit=gern
 5	געהאָלפֿן	העלפֿן	VERB	_	_	0	root	_	SpaceAfter=No|Translit=geholfn|LTranslit=helfn
@@ -5792,13 +5797,13 @@
 
 # sent_id = tatoeba_1806
 # text = איך דארף נישט קיינעם.
-# translit = ikh dayref nisht keynem.
+# translit = ikh darf nisht keynem.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = I don't need anyone.
 1	איך	איך	PRON	_	_	2	nsubj	_	Translit=ikh|LTranslit=ikh
-2	דארף	דארפֿן	VERB	_	_	0	root	_	Translit=dayref|LTranslit=darfn
+2	דארף	דארפֿן	VERB	_	_	0	root	_	Translit=darf|LTranslit=darfn
 3	נישט	נישט	PART	_	_	2	advmod	_	Translit=nisht|LTranslit=nisht
 4	קיינעם	קײנער	DET	_	_	2	obj	_	SpaceAfter=No|Translit=keynem|LTranslit=keyner
 5	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
@@ -5812,7 +5817,7 @@
 # text_en = Tom agrees.
 1	טאָם	טאָם	PROPN	_	_	2	nsubj	_	Translit=tom|LTranslit=tom
 2	איז	זײַן	VERB	_	_	0	root	_	Translit=iz|LTranslit=zayn
-3	מסכּים	מסכּי	ADJ	_	_	2	compound:lvc	_	SpaceAfter=No|Translit=maskem|LTranslit=miske
+3	מסכּים	מסכּים	ADJ	_	_	2	compound:lvc	_	SpaceAfter=No|Translit=maskem|LTranslit=maskem
 4	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1808
@@ -5897,7 +5902,7 @@
 
 # sent_id = tatoeba_1814
 # text = איך וועל קויפן א נייע.
-# translit = ikh vel koyfn a neye.
+# translit = ikh vel koyfn a naye.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -5906,7 +5911,7 @@
 2	וועל	װעלן	AUX	_	_	3	aux	_	Translit=vel|LTranslit=veln
 3	קויפן	קויפֿן	VERB	_	_	0	root	_	Translit=koyfn|LTranslit=koyfn
 4	א	אַ	DET	_	_	5	det	_	Translit=a|LTranslit=a
-5	נייע	נייען	ADJ	_	_	3	obj	_	SpaceAfter=No|Translit=neye|LTranslit=neyen
+5	נייע	ניי	ADJ	_	_	3	obj	_	SpaceAfter=No|Translit=naye|LTranslit=nay
 6	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1815
@@ -5976,23 +5981,23 @@
 # text_en = The United States borders Canada and Mexico.
 1	די	דער	DET	_	_	3	det	_	Translit=di|LTranslit=der
 2	פֿאַראייניקטע	פֿאַראייניקט	ADJ	_	_	3	amod	_	Translit=fareynikte|LTranslit=fareynikt
-3	שטאַטן	שטאַט	NOUN	_	_	4	nsubj	_	Translit=shtatn|LTranslit=shtat
+3	שטאַטן	שטאַט	NOUN	_	ExtPos=PROPN	4	nsubj	_	Translit=shtatn|LTranslit=shtat
 4	גרענעצט	גרענעצן	VERB	_	_	0	root	_	Translit=grenetst|LTranslit=grenetsn
 5	זיך	זיך	PRON	_	_	4	expl:pv	_	Translit=zikh|LTranslit=zikh
 6	מיט	מיט	ADP	_	_	7	case	_	Translit=mit|LTranslit=mit
 7	קאַנאַדע	קאַנאַדע	PROPN	_	_	4	obl	_	Translit=kanade|LTranslit=kanade
 8	און	און	CCONJ	_	_	9	cc	_	Translit=un|LTranslit=un
-9	מעקסיקע	מעקסיק	PROPN	_	_	7	conj	_	SpaceAfter=No|Translit=meksike|LTranslit=meksik
+9	מעקסיקע	מעקסיקע	PROPN	_	_	7	conj	_	SpaceAfter=No|Translit=meksike|LTranslit=meksike
 10	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1820
 # text = אסתּר איז מעריס פֿרוי.
-# translit = ister iz meris froy.
+# translit = ester iz meris froy.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Esther is Mary's wife.
-1	אסתּר	אסתּר	PROPN	_	_	4	nsubj	_	Translit=ister|LTranslit=ister
+1	אסתּר	אסתּר	PROPN	_	_	4	nsubj	_	Translit=ester|LTranslit=ester
 2	איז	זײַן	AUX	_	_	4	cop	_	Translit=iz|LTranslit=zayn
 3	מעריס	מערי	PROPN	_	_	4	nmod:poss	_	Translit=meris|LTranslit=meri
 4	פֿרוי	פֿרוי	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=froy|LTranslit=froy
@@ -6044,21 +6049,21 @@
 
 # sent_id = tatoeba_1824
 # text = ווען איר וואָלט נישט געהאַט קיין מניעות, וואָס וואָלט איר געמאַכט?
-# translit = ven ir volt nisht gehat keyn menies, vos volt ir gemakht?
+# translit = ven ir volt nisht gehat keyn meniyes, vos volt ir gemakht?
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = If you didn't have any barriers, what would you do?
 1	ווען	ווען	SCONJ	_	_	5	mark	_	Translit=ven|LTranslit=ven
 2	איר	איר	PRON	_	_	5	nsubj	_	Translit=ir|LTranslit=ir
-3	וואָלט	װאָלט	AUX	_	_	5	aux	_	Translit=volt|LTranslit=volt-
+3	וואָלט	װאָלט	AUX	_	_	5	aux	_	Translit=volt|LTranslit=volt
 4	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
 5	געהאַט	האָבן	VERB	_	_	12	advcl	_	Translit=gehat|LTranslit=hobn
-6	קיין	קײַן	DET	_	_	7	det	_	Translit=keyn|LTranslit=keyn
-7	מניעות	מניעה	NOUN	_	_	5	obj	_	SpaceAfter=No|Translit=menies|LTranslit=menie
+6	קיין	קיין	DET	_	_	7	det	_	Translit=keyn|LTranslit=keyn
+7	מניעות	מניעה	NOUN	_	_	5	obj	_	SpaceAfter=No|Translit=meniyes|LTranslit=meniye
 8	,	,	PUNCT	_	_	5	punct	_	Translit=,|LTranslit=,
 9	וואָס	וואָס	PRON	_	_	12	obj	_	Translit=vos|LTranslit=vos
-10	וואָלט	װאָלט	AUX	_	_	12	aux	_	Translit=volt|LTranslit=volt-
+10	וואָלט	װאָלט	AUX	_	_	12	aux	_	Translit=volt|LTranslit=volt
 11	איר	איר	PRON	_	_	12	nsubj	_	Translit=ir|LTranslit=ir
 12	געמאַכט	מאַכן	VERB	_	_	0	root	_	SpaceAfter=No|Translit=gemakht|LTranslit=makhn
 13	?	?	PUNCT	_	_	12	punct	_	Translit=?|LTranslit=?
@@ -6219,9 +6224,9 @@
 5-6	נישטאָ	_	_	_	_	_	_	_	Translit=nishto
 5	נישט	נישט	PART	_	_	6	advmod	_	Translit=nisht|LTranslit=nisht
 6	דאָ	דאָ	ADV	_	_	0	root	_	Translit=do|LTranslit=do
-7	קיין	קײַן	DET	_	_	9	det	_	Translit=keyn|LTranslit=keyn
+7	קיין	קיין	DET	_	_	9	det	_	Translit=keyn|LTranslit=keyn
 8	פּערפֿעקטער	פּערפֿעקט	ADJ	_	_	9	amod	_	Translit=perfekter|LTranslit=perfekt
-9	מענטש	מענטשן	NOUN	_	_	6	nsubj	_	SpaceAfter=No|Translit=mentsh|LTranslit=mentshn
+9	מענטש	מענטש	NOUN	_	_	6	nsubj	_	SpaceAfter=No|Translit=mentsh|LTranslit=mentsh
 10	.	.	PUNCT	_	_	6	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1835
@@ -6360,7 +6365,7 @@
 2	האָב	האָבן	AUX	_	_	4	aux	_	Translit=hob|LTranslit=hobn
 3	נישט	נישט	PART	_	_	4	advmod	_	Translit=nisht|LTranslit=nisht
 4	געטרונקען	טרינקען	VERB	_	_	0	root	_	Translit=getrunken|LTranslit=trinken
-5	קיין	קײַן	DET	_	_	6	det	_	Translit=keyn|LTranslit=keyn
+5	קיין	קיין	DET	_	_	6	det	_	Translit=keyn|LTranslit=keyn
 6	קאַווע	קאַווע	NOUN	_	_	4	obj	_	SpaceAfter=No|Translit=kave|LTranslit=kave
 7	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
 
@@ -6406,12 +6411,12 @@
 
 # sent_id = tatoeba_1848
 # text = יצחק איז געווען אַן אָנפֿירער פֿונעם ייִדישן פֿאָלק.
-# translit = yeytsekhak iz geven an onfirer funem yidishn folk.
+# translit = yitskhok iz geven an onfirer funem yidishn folk.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Isaac was a leader of the Jewish people.
-1	יצחק	יצחק	PROPN	_	_	5	nsubj	_	Translit=yeytsekhak|LTranslit=yeytsekhak
+1	יצחק	יצחק	PROPN	_	_	5	nsubj	_	Translit=yitskhok|LTranslit=yitskhok
 2	איז	זײַן	AUX	_	_	5	aux	_	Translit=iz|LTranslit=zayn
 3	געווען	זײַן	AUX	_	_	5	cop	_	Translit=geven|LTranslit=zayn
 4	אַן	אַ	DET	_	_	5	det	_	Translit=an|LTranslit=a
@@ -6513,7 +6518,7 @@
 
 # sent_id = tatoeba_1855
 # text = זײַ נישט אַזוי חנעוודיק!
-# translit = zay nisht azoy khéynevdik!
+# translit = zay nisht azoy kheynevdik!
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -6521,7 +6526,7 @@
 1	זײַ	זײַן	AUX	_	_	4	cop	_	Translit=zay|LTranslit=zayn
 2	נישט	נישט	PART	_	_	4	advmod	_	Translit=nisht|LTranslit=nisht
 3	אַזוי	אַזוי	ADV	_	_	4	advmod	_	Translit=azoy|LTranslit=azoy
-4	חנעוודיק	חנעוודיק	ADJ	_	_	0	root	_	SpaceAfter=No|Translit=khéynevdik|LTranslit=khéynevdik
+4	חנעוודיק	חנעוודיק	ADJ	_	_	0	root	_	SpaceAfter=No|Translit=kheynevdik|LTranslit=kheynevdik
 5	!	!	PUNCT	_	_	4	punct	_	Translit=!|LTranslit=!
 
 # sent_id = tatoeba_1856
@@ -6605,17 +6610,18 @@
 
 # sent_id = tatoeba_1861
 # text = ס׳זענען פֿאַראַן 10 מינים מענטשן אין דעם וועלט: די וואָס פֿאַרשטייען די צווייער־⁠סיסטעם און די וואָס פֿאַרשטייען זי נישט.
-# translit = s'zenen faran 10 minim mentshn in dem velt: di vos farshteyen di tsveyer-snsistem un di vos farshteyen zi nisht.
+# translit = s'zenen faran 10 minem mentshn in dem velt: di vos farshteyen di tsveyer-⁠sistem un di vos farshteyen zi nisht.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = There are 10 types of people in the world: those who understand binary, and those who don't.
+# flagged = grammar
 1-2	ס׳זענען	_	_	_	_	_	_	_	Translit=s'zenen
 1	עס	עס	PRON	_	_	3	expl	_	Translit=es|LTranslit=es
 2	זענען	זײַן	AUX	_	_	3	cop	_	Translit=zenen|LTranslit=zayn
 3	פֿאַראַן	פֿאַראַן	ADV	_	_	0	root	_	Translit=faran|LTranslit=faran
-4	10	געמיט	NUM	_	_	5	nummod	_	Translit=10|LTranslit=gemit
-5	מינים	מינים	NOUN	_	_	3	nsubj	_	Translit=minim|LTranslit=minim
+4	10	10	NUM	_	_	5	nummod	_	Translit=10|LTranslit=10
+5	מינים	מין	NOUN	_	_	3	nsubj	_	Translit=minem|LTranslit=min
 6	מענטשן	מענטש	NOUN	_	_	5	nmod	_	Translit=mentshn|LTranslit=mentsh
 7	אין	אין	ADP	_	_	9	case	_	Translit=in|LTranslit=in
 8	דעם	דער	DET	_	_	9	det	_	Translit=dem|LTranslit=der
@@ -6623,25 +6629,25 @@
 10	:	:	PUNCT	_	_	11	punct	_	Translit=:|LTranslit=:
 11	די	דער	DET	_	_	6	appos	_	Translit=di|LTranslit=der
 12	וואָס	וואָס	SCONJ	_	_	13	mark	_	Translit=vos|LTranslit=vos
-13	פֿאַרשטייען	פֿאַרשטיין	VERB	_	_	11	acl:relcl	_	Translit=farshteyen|LTranslit=farshteyn
+13	פֿאַרשטייען	פֿאַרשטייען	VERB	_	_	11	acl:relcl	_	Translit=farshteyen|LTranslit=farshteyen
 14	די	דער	DET	_	_	15	det	_	Translit=di|LTranslit=der
-15	צווייער־⁠סיסטעם	צווייער־⁠סיסטעם	NOUN	_	_	13	obj	_	Translit=tsveyer-snsistem|LTranslit=tsveyer-snsistem
+15	צווייער־⁠סיסטעם	צווייער־⁠סיסטעם	NOUN	_	_	13	obj	_	Translit=tsveyer-⁠sistem|LTranslit=tsveyer-⁠sistem
 16	און	און	CCONJ	_	_	17	cc	_	Translit=un|LTranslit=un
 17	די	דער	DET	_	_	11	conj	_	Translit=di|LTranslit=der
 18	וואָס	וואָס	SCONJ	_	_	19	mark	_	Translit=vos|LTranslit=vos
-19	פֿאַרשטייען	פֿאַרשטיין	VERB	_	_	17	acl:relcl	_	Translit=farshteyen|LTranslit=farshteyn
+19	פֿאַרשטייען	פֿאַרשטייען	VERB	_	_	17	acl:relcl	_	Translit=farshteyen|LTranslit=farshteyen
 20	זי	זי	PRON	_	_	19	obj	_	Translit=zi|LTranslit=zi
 21	נישט	נישט	PART	_	_	19	advmod	_	SpaceAfter=No|Translit=nisht|LTranslit=nisht
 22	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1862
 # text = יעקבֿ איז אַ וועלטלעכער ייִד.
-# translit = yaykev iz a veltlekher yid.
+# translit = yankev iz a veltlekher yid.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Yankev is a secular Jew.
-1	יעקבֿ	יעקבֿ	PROPN	_	_	5	nsubj	_	Translit=yaykev|LTranslit=yaykev
+1	יעקבֿ	יעקבֿ	PROPN	_	_	5	nsubj	_	Translit=yankev|LTranslit=yankev
 2	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 3	אַ	אַ	DET	_	_	5	det	_	Translit=a|LTranslit=a
 4	וועלטלעכער	וועלטלעך	ADJ	_	_	5	amod	_	Translit=veltlekher|LTranslit=veltlekh
@@ -6676,12 +6682,12 @@
 
 # sent_id = tatoeba_1865
 # text = יעקבֿ איז אַ נבֿיא פֿונעם אייבערשטן.
-# translit = yaykev iz a novi funem eybershtn.
+# translit = yankev iz a novi funem eybershtn.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Jacob is a prophet of God.
-1	יעקבֿ	יעקבֿ	PROPN	_	_	4	nsubj	_	Translit=yaykev|LTranslit=yaykev
+1	יעקבֿ	יעקבֿ	PROPN	_	_	4	nsubj	_	Translit=yankev|LTranslit=yankev
 2	איז	זײַן	AUX	_	_	4	cop	_	Translit=iz|LTranslit=zayn
 3	אַ	אַ	DET	_	_	4	det	_	Translit=a|LTranslit=a
 4	נבֿיא	נבֿיא	NOUN	_	_	0	root	_	Translit=novi|LTranslit=novi
@@ -6717,8 +6723,8 @@
 3	.	.	PUNCT	_	_	1	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1868
-# text = איך בין אַן אָפּשטאַמיקער פֿונעם באַרימטן דוד ־ המלכן פֿון ישׂראל.
-# translit = ikh bin an opshtamiker funem barimtn doved - hamelkhn fun yisroel.
+# text = איך בין אַן אָפּשטאַמיקער פֿונעם באַרימטן דוד־המלכן פֿון ישׂראל.
+# translit = ikh bin an opshtamiker funem barimtn doved-hamelekhn fun yisroel.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -6731,16 +6737,16 @@
 5	פֿון	פֿון	ADP	_	_	8	case	_	Translit=fun|LTranslit=fun
 6	דעם	דער	DET	_	_	8	det	_	Translit=dem|LTranslit=der
 7	באַרימטן	באַרימט	ADJ	_	_	8	amod	_	Translit=barimtn|LTranslit=barimt
-8	דוד	דודן	NOUN	_	_	4	nmod	_	Translit=doved|LTranslit=dudn
-9	־	־	PUNCT	_	_	10	punct	_	Translit=-|LTranslit=-
-10	המלכן	המלך	PROPN	_	_	8	flat:name	_	Translit=hamelkhn|LTranslit=hamelekh
+8	דוד	דוד	NOUN	_	_	4	nmod	_	SpaceAfter=No|Translit=doved|LTranslit=doved
+9	־	־	PUNCT	_	_	10	punct	_	SpaceAfter=No|Translit=-|LTranslit=-
+10	המלכן	המלך	PROPN	_	_	8	flat:name	_	Translit=hamelekhn|LTranslit=hamelekh
 11	פֿון	פֿון	ADP	_	_	12	case	_	Translit=fun|LTranslit=fun
 12	ישׂראל	ישׂראל	PROPN	_	_	8	nmod	_	SpaceAfter=No|Translit=yisroel|LTranslit=yisroel
 13	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1869
 # text = כּדי צו פֿאַרשטיין דעם הווה, מוז מען באַטראַכטן דעם עבֿר.
-# translit = kedey tsu farshteyn dem have, muz men batrakhtn dem over.
+# translit = kedey tsu farshteyn dem hoyve, muz men batrakhtn dem over.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -6749,7 +6755,7 @@
 2	צו	צו	PART	_	_	3	mark	_	Translit=tsu|LTranslit=tsu
 3	פֿאַרשטיין	פֿאַרשטיין	VERB	_	_	9	advcl	_	Translit=farshteyn|LTranslit=farshteyn
 4	דעם	דער	DET	_	_	5	det	_	Translit=dem|LTranslit=der
-5	הווה	הווה	NOUN	_	_	3	obj	_	SpaceAfter=No|Translit=have|LTranslit=have
+5	הווה	הווה	NOUN	_	_	3	obj	_	SpaceAfter=No|Translit=hoyve|LTranslit=hoyve
 6	,	,	PUNCT	_	_	3	punct	_	Translit=,|LTranslit=,
 7	מוז	מוזן	AUX	_	_	9	aux	_	Translit=muz|LTranslit=muzn
 8	מען	מען	PRON	_	_	9	nsubj	_	Translit=men|LTranslit=men
@@ -6839,11 +6845,11 @@
 1	איך	איך	PRON	_	_	5	nsubj	_	Translit=ikh|LTranslit=ikh
 2	בין	זײַן	AUX	_	_	5	cop	_	Translit=bin|LTranslit=zayn
 3	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	שומר־מיצוות	שומר־מיצווה	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=shoymer-mitsves|LTranslit=shoymer-mitsve
 6	,	,	PUNCT	_	_	11	punct	_	Translit=,|LTranslit=,
 7	אָבער	אָבער	CCONJ	_	_	11	cc	_	Translit=ober|LTranslit=ober
-8	ייִדישקייט	ײִדישקײט	PROPN	_	_	11	nsubj	_	Translit=yidishkeyt|LTranslit=yidishkeyt
+8	ייִדישקייט	ייִדישקייט	PROPN	_	_	11	nsubj	_	Translit=yidishkeyt|LTranslit=yidishkeyt
 9	איז	זײַן	AUX	_	_	11	cop	_	Translit=iz|LTranslit=zayn
 10	מיר	מיר	PRON	_	_	11	obl:arg	_	Translit=mir|LTranslit=mir
 11	וויכטיק	וויכטיק	ADJ	_	_	5	conj	_	SpaceAfter=No|Translit=vikhtik|LTranslit=vikhtik
@@ -6878,7 +6884,7 @@
 8	,	,	PUNCT	_	_	12	punct	_	Translit=,|LTranslit=,
 9	אָדער	אָדער	CCONJ	_	_	12	cc	_	Translit=oder|LTranslit=oder
 10	נישט	נישט	PART	_	_	12	advmod	_	Translit=nisht|LTranslit=nisht
-11	קיין	קײַן	DET	_	_	12	det	_	Translit=keyn|LTranslit=keyn
+11	קיין	קיין	DET	_	_	12	det	_	Translit=keyn|LTranslit=keyn
 12	קאַרטאָפֿל	קאַרטאָפֿל	NOUN	_	_	7	conj	_	SpaceAfter=No|Translit=kartofl|LTranslit=kartofl
 13	.	.	PUNCT	_	_	7	punct	_	Translit=.|LTranslit=.
 
@@ -6945,6 +6951,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Adolf Hitler considered Magnus Hirschfeld, an early researcher into gender reassignment, to be "the world's most dangerous Jew."
+# flagged = grammar, guidelines
 1	אַדאָלף	אַדאָלף	PROPN	_	_	4	nsubj	_	Translit=adolf|LTranslit=adolf
 2	היטלער	היטל	PROPN	_	_	1	flat:name	_	Translit=hitler|LTranslit=hitl
 3	האָט	האָבן	AUX	_	_	4	aux	_	Translit=hot|LTranslit=hobn
@@ -6961,9 +6968,9 @@
 14-15	פֿונעם	_	_	_	_	_	_	_	Translit=funem
 14	פֿון	פֿון	ADP	_	_	16	case	_	Translit=fun|LTranslit=fun
 15	דעם	דער	DET	_	_	16	det	_	Translit=dem|LTranslit=der
-16	מין	מין	NOUN	_	_	13	nmod	_	Translit=min|LTranslit=מין
+16	מין	מין	NOUN	_	_	13	nmod	_	Translit=min|LTranslit=min
 17	־	־	PUNCT	_	_	18	punct	_	Translit=-|LTranslit=-
-18	⁠בײַט	⁠⁠בײַט	NOUN	_	_	16	compound	_	SpaceAfter=No|Translit=bayt|LTranslit=nebayt
+18	⁠בײַט	⁠⁠בײַט	NOUN	_	_	16	compound	_	SpaceAfter=No|Translit=bayt|LTranslit=bayt
 19	,	,	PUNCT	_	_	13	punct	_	Translit=,|LTranslit=,
 20	ווי	ווי	SCONJ	_	_	25	case	_	Translit=vi|LTranslit=vi
 21	„	„	PUNCT	_	_	25	punct	_	SpaceAfter=No|Translit=„|LTranslit=„
@@ -7040,7 +7047,7 @@
 # genre = grammar-examples/learner-essays
 # text_en = The friend of my enemy is my enemy.
 1	דער	דער	DET	_	_	2	det	_	Translit=der|LTranslit=der
-2	חבֿר	חבֿרן	NOUN	_	_	8	nsubj	_	Translit=khaver|LTranslit=khavern
+2	חבֿר	חבֿר	NOUN	_	_	8	nsubj	_	Translit=khaver|LTranslit=khaver
 3	פֿון	פֿון	ADP	_	_	5	case	_	Translit=fun|LTranslit=fun
 4	מײַן	מײַן	DET	_	_	5	det:poss	_	Translit=mayn|LTranslit=mayn
 5	פֿײַנט	פֿײַנט	NOUN	_	_	2	nmod	_	Translit=faynt|LTranslit=faynt
@@ -7058,7 +7065,7 @@
 # text_en = I know him quite well.
 1	איך	איך	PRON	_	_	2	nsubj	_	Translit=ikh|LTranslit=ikh
 2	קען	קענען	VERB	_	_	0	root	_	Translit=ken|LTranslit=kenen
-3	אים	עס	PRON	_	_	2	obj	_	Translit=im|LTranslit=es
+3	אים	ער	PRON	_	_	2	obj	_	Translit=im|LTranslit=er
 4	גאַנץ	גאַנץ	ADV	_	_	5	advmod	_	Translit=gants|LTranslit=gants
 5	גוט	גוט	ADJ	_	_	2	advmod	_	SpaceAfter=No|Translit=gut|LTranslit=gut
 6	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
@@ -7233,6 +7240,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = His hair is gray.
+# flagged = grammar
 1	זײַן	זײַן	DET	_	_	2	det:poss	_	Translit=zayn|LTranslit=zayn
 2	האָר	האָר	NOUN	_	_	4	nsubj	_	Translit=hor|LTranslit=hor
 3	זענען	זײַן	AUX	_	_	4	cop	_	Translit=zenen|LTranslit=zayn
@@ -7489,12 +7497,12 @@
 
 # sent_id = tatoeba_1919
 # text = יעקבֿ איז אַ האָמאָסעקסועלער ייִד.
-# translit = yaykev iz a homoseksueler yid.
+# translit = yankev iz a homoseksueler yid.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Yankev is a gay Jew.
-1	יעקבֿ	יעקבֿ	PROPN	_	_	5	nsubj	_	Translit=yaykev|LTranslit=yaykev
+1	יעקבֿ	יעקבֿ	PROPN	_	_	5	nsubj	_	Translit=yankev|LTranslit=yankev
 2	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 3	אַ	אַ	DET	_	_	5	det	_	Translit=a|LTranslit=a
 4	האָמאָסעקסועלער	האָמאָסעקסועל	ADJ	_	_	5	amod	_	Translit=homoseksueler|LTranslit=homoseksuel
@@ -7635,7 +7643,7 @@
 
 # sent_id = tatoeba_1928
 # text = דאָס איז איין סיבה, פֿאַר וואָס איך בין דאָ.
-# translit = dos iz eyn sive, far vos ikh bin do.
+# translit = dos iz eyn sibe, far vos ikh bin do.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -7643,7 +7651,7 @@
 1	דאָס	דער	DET	_	_	4	nsubj	_	Translit=dos|LTranslit=der
 2	איז	זײַן	AUX	_	_	4	cop	_	Translit=iz|LTranslit=zayn
 3	איין	אײן	NUM	_	_	4	nummod	_	Translit=eyn|LTranslit=eyn
-4	סיבה	סיבה	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=sive|LTranslit=sive
+4	סיבה	סיבה	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=sibe|LTranslit=sibe
 5	,	,	PUNCT	_	_	10	punct	_	Translit=,|LTranslit=,
 6	פֿאַר	פֿאַר	ADP	_	_	7	case	_	Translit=far|LTranslit=far
 7	וואָס	וואָס	PRON	_	_	10	obl	_	Translit=vos|LTranslit=vos
@@ -7668,16 +7676,16 @@
 
 # sent_id = tatoeba_1930
 # text = איך בין אזוי א קלאץ.
-# translit = ikh bin azoy a klats.
+# translit = ikh bin azoy a klots.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = I'm such a klutz.
 1	איך	איך	PRON	_	_	5	nsubj	_	Translit=ikh|LTranslit=ikh
 2	בין	זײַן	AUX	_	_	5	cop	_	Translit=bin|LTranslit=zayn
-3	אזוי	אזוי	ADV	_	_	5	advmod	_	Translit=azoy|LTranslit=azoy
+3	אזוי	אַזוי	ADV	_	_	5	advmod	_	Translit=azoy|LTranslit=azoy
 4	א	אַ	DET	_	_	5	det	_	Translit=a|LTranslit=a
-5	קלאץ	קלאָץ	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=klats|LTranslit=klots
+5	קלאץ	קלאָץ	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=klots|LTranslit=klots
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1931
@@ -7691,7 +7699,7 @@
 2	האָט	האָבן	AUX	_	_	4	aux	_	Translit=hot|LTranslit=hobn
 3	נישט	נישט	PART	_	_	4	advmod	_	Translit=nisht|LTranslit=nisht
 4	געהאַט	האָבן	VERB	_	_	0	root	_	Translit=gehat|LTranslit=hobn
-5	קיין	קײַן	DET	_	_	6	det	_	Translit=keyn|LTranslit=keyn
+5	קיין	קיין	DET	_	_	6	det	_	Translit=keyn|LTranslit=keyn
 6	געלט	געלט	NOUN	_	_	4	obj	_	Translit=gelt|LTranslit=gelt
 7	צו	צו	ADP	_	_	8	mark	_	Translit=tsu|LTranslit=tsu
 8	קויפֿן	קויפֿן	VERB	_	_	6	acl	_	Translit=koyfn|LTranslit=koyfn
@@ -7726,33 +7734,33 @@
 
 # sent_id = tatoeba_1934
 # text = דו ווילסט פונדען א מענטש וואס איז קלוג, האט א גוטן געצאלט, טויסט שיין, און האט א גוטן פערסאנאליטעט.
-# translit = du vilst funden a mentsh vos iz klug, hat a gutn getsalt, toyst sheyn, un hat a gutn fersanelitet.
+# translit = du vilst funden a mentsh vos iz klug, hat a gutn getsolt, toyst sheyn, un hat a gutn personalitet.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = You want to find someone with a good education, a good salary, good looks, and a good personality.
 1	דו	דו	PRON	_	_	3	nsubj	_	Translit=du|LTranslit=du
 2	ווילסט	וועלן	AUX	_	_	3	aux	_	Translit=vilst|LTranslit=veln
-3	פונדען	פֿונד	VERB	_	_	0	root	_	Translit=funden|LTranslit=fund
+3	פונדען	פונדען	VERB	_	_	0	root	_	Translit=funden|LTranslit=funden
 4	א	אַ	DET	_	_	5	det	_	Translit=a|LTranslit=a
-5	מענטש	מענטשן	NOUN	_	_	3	obj	_	Translit=mentsh|LTranslit=mentshn
-6	וואס	וואס	SCONJ	_	_	8	mark	_	Translit=vos|LTranslit=vos
+5	מענטש	מענטש	NOUN	_	_	3	obj	_	Translit=mentsh|LTranslit=mentsh
+6	וואס	װאָס	SCONJ	_	_	8	mark	_	Translit=vos|LTranslit=vos
 7	איז	זײַן	AUX	_	_	8	cop	_	Translit=iz|LTranslit=zayn
 8	קלוג	קלוג	ADJ	_	_	5	acl:relcl	_	SpaceAfter=No|Translit=klug|LTranslit=klug
 9	,	,	PUNCT	_	_	10	punct	_	Translit=,|LTranslit=,
 10	האט	האָבן	VERB	_	_	8	conj	_	Translit=hat|LTranslit=hobn
 11	א	אַ	DET	_	_	13	det	_	Translit=a|LTranslit=a
 12	גוטן	גוט	ADJ	_	_	13	amod	_	Translit=gutn|LTranslit=gut
-13	געצאלט	צאַלן	NOUN	_	_	10	obj	_	SpaceAfter=No|Translit=getsalt|LTranslit=tsaln
+13	געצאלט	געצאָלט	NOUN	_	_	10	obj	_	SpaceAfter=No|Translit=getsolt|LTranslit=getsolt
 14	,	,	PUNCT	_	_	13	punct	_	Translit=,|LTranslit=,
-15	טויסט	טויסט	VERB	_	_	8	conj	_	Translit=toyst|LTranslit=toyst
+15	טויסט	טױסן	VERB	_	_	8	conj	_	Translit=toyst|LTranslit=toysn
 16	שיין	שיין	ADJ	_	_	15	xcomp	_	SpaceAfter=No|Translit=sheyn|LTranslit=sheyn
 17	,	,	PUNCT	_	_	19	punct	_	Translit=,|LTranslit=,
 18	און	און	CCONJ	_	_	19	cc	_	Translit=un|LTranslit=un
 19	האט	האָבן	VERB	_	_	8	conj	_	Translit=hat|LTranslit=hobn
 20	א	אַ	DET	_	_	22	det	_	Translit=a|LTranslit=a
 21	גוטן	גוט	ADJ	_	_	22	amod	_	Translit=gutn|LTranslit=gut
-22	פערסאנאליטעט	פֿערסאנאליטעט	NOUN	_	_	19	obj	_	SpaceAfter=No|Translit=fersanelitet|LTranslit=fersanelitet
+22	פערסאנאליטעט	פּערסאָנאַליטעט	NOUN	_	_	19	obj	_	SpaceAfter=No|Translit=personalitet|LTranslit=personalitet
 23	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1935
@@ -7888,15 +7896,15 @@
 
 # sent_id = tatoeba_1944
 # text = קאָרעיִשע מאכלים זענען בדרך־כּלל שאַרף.
-# translit = koreishe maykhlayem zenen bederkhl sharf.
+# translit = koreishe maykholem zenen bederekh-klal sharf.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Korean food is generally spicy.
 1	קאָרעיִשע	קאָרעיִש	ADJ	_	_	2	amod	_	Translit=koreishe|LTranslit=koreish
-2	מאכלים	מאָכלימעכלים	NOUN	_	_	5	nsubj	_	Translit=maykhlayem|LTranslit=mokhlimekhlim
+2	מאכלים	מאכל	NOUN	_	_	5	nsubj	_	Translit=maykholem|LTranslit=maykhl
 3	זענען	זײַן	AUX	_	_	5	cop	_	Translit=zenen|LTranslit=zayn
-4	בדרך־כּלל	בדרך־כּלל	ADV	_	_	5	advmod	_	Translit=bederkhl|LTranslit=bederkhl
+4	בדרך־כּלל	בדרך־כּלל	ADV	_	_	5	advmod	_	Translit=bederekh-klal|LTranslit=bederekh-klal
 5	שאַרף	שאַרף	ADJ	_	_	0	root	_	SpaceAfter=No|Translit=sharf|LTranslit=sharf
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
@@ -8017,7 +8025,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = My eyes are tired.
-1	מײַנע	מײַנע	DET	_	_	2	det:poss	_	Translit=mayne|LTranslit=mayne
+1	מײַנע	מײַן	DET	_	_	2	det:poss	_	Translit=mayne|LTranslit=mayn
 2	אױגן	אױג	NOUN	_	_	4	nsubj	_	Translit=oygn|LTranslit=oyg
 3	זענען	זײַן	AUX	_	_	4	cop	_	Translit=zenen|LTranslit=zayn
 4	מיד	מיד	ADJ	_	_	0	root	_	SpaceAfter=No|Translit=mid|LTranslit=mid
@@ -8125,7 +8133,7 @@
 
 # sent_id = tatoeba_1960
 # text = דער ייִדישער טעאָלאָגישער סעמינאַר אין ניו־יאָרק גיט סמיכה קאָנסערוואַטיווע רבנים.
-# translit = der yidisher teologisher seminar in nyu-york git smikhe konservative rebeynem.
+# translit = der yidisher teologisher seminar in nyu-york git smikhe konservative rabonem.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -8139,7 +8147,7 @@
 7	גיט	געבן	VERB	_	_	0	root	_	Translit=git|LTranslit=gebn
 8	סמיכה	סמיכה	NOUN	_	_	7	obj	_	Translit=smikhe|LTranslit=smikhe
 9	קאָנסערוואַטיווע	קאָנסערוואַטיוו	ADJ	_	_	10	amod	_	Translit=konservative|LTranslit=konservativ
-10	רבנים	רבֿ	NOUN	_	_	7	obl:arg	_	SpaceAfter=No|Translit=rebeynem|LTranslit=rov
+10	רבנים	רבֿ	NOUN	_	_	7	obl:arg	_	SpaceAfter=No|Translit=rabonem|LTranslit=rov
 11	.	.	PUNCT	_	_	7	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1961
@@ -8220,13 +8228,13 @@
 # genre = grammar-examples/learner-essays
 # text_en = The maid arranged the knives and forks on the table.
 1	די	דער	DET	_	_	2	det	_	Translit=di|LTranslit=der
-2	דינסט	דינען	NOUN	_	_	4	nsubj	_	Translit=dinst|LTranslit=dinen
+2	דינסט	דינסט	NOUN	_	_	4	nsubj	_	Translit=dinst|LTranslit=dinst
 3	האָט	האָבן	AUX	_	_	4	aux	_	Translit=hot|LTranslit=hobn
 4	אויסגעסדרט	אויססדרן	VERB	_	_	0	root	_	Translit=oysgesadert|LTranslit=oyssadern
 5	די	דער	DET	_	_	6	det	_	Translit=di|LTranslit=der
 6	מעסערס	מעסער	NOUN	_	_	4	obj	_	Translit=mesers|LTranslit=meser
 7	און	און	CCONJ	_	_	8	cc	_	Translit=un|LTranslit=un
-8	לעפֿל	לאָפֿל	NOUN	_	_	6	conj	_	Translit=lefl|LTranslit=lofl
+8	לעפֿל	לעפֿל	NOUN	_	_	6	conj	_	Translit=lefl|LTranslit=lefl
 9-10	אויפֿן	_	_	_	_	_	_	_	Translit=oyfn
 9	אױף	אױף	ADP	_	_	11	case	_	Translit=oyf|LTranslit=oyf
 10	דעם	דער	DET	_	_	11	det	_	Translit=dem|LTranslit=der
@@ -8276,7 +8284,7 @@
 6	איז	זײַן	AUX	_	_	9	cop	_	Translit=iz|LTranslit=zayn
 7	ממש	ממש	ADV	_	_	9	advmod	_	Translit=mamesh|LTranslit=mamesh
 8	דער	דער	DET	_	_	9	det	_	Translit=der|LTranslit=der
-9	חורבן	חורב	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=khurbn|LTranslit=khureb
+9	חורבן	חורבן	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=khurbn|LTranslit=khurbn
 10	.	.	PUNCT	_	_	9	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1970
@@ -8314,13 +8322,13 @@
 
 # sent_id = tatoeba_1972
 # text = ווי אלט ביסט דו געווען, ווען דו האסט געלערנט ווי צו פארן א ביציקל?
-# translit = vi elt bist du geven, ven du hast gelernt vi tsu frn a bitsikl?
+# translit = vi alt bist du geven, ven du hast gelernt vi tsu forn a bitsikl?
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = How old were you when you learned to ride a bicycle?
 1	ווי	ווי	ADV	_	_	2	advmod	_	Translit=vi|LTranslit=vi
-2	אלט	אלט	ADJ	_	_	0	root	_	Translit=elt|LTranslit=elt
+2	אלט	אַלט	ADJ	_	_	0	root	_	Translit=alt|LTranslit=alt
 3	ביסט	זײַן	AUX	_	_	2	aux	_	Translit=bist|LTranslit=zayn
 4	דו	דו	PRON	_	_	2	nsubj	_	Translit=du|LTranslit=du
 5	געווען	זײַן	AUX	_	_	2	cop	_	SpaceAfter=No|Translit=geven|LTranslit=zayn
@@ -8331,7 +8339,7 @@
 10	געלערנט	לערנען	VERB	_	_	2	advcl	_	Translit=gelernt|LTranslit=lernen
 11	ווי	ווי	ADV	_	_	13	advmod	_	Translit=vi|LTranslit=vi
 12	צו	צו	PART	_	_	13	mark	_	Translit=tsu|LTranslit=tsu
-13	פארן	פֿאָרן	VERB	_	_	10	xcomp	_	Translit=frn|LTranslit=forn
+13	פארן	פֿאָרן	VERB	_	_	10	xcomp	_	Translit=forn|LTranslit=forn
 14	א	אַ	DET	_	_	15	det	_	Translit=a|LTranslit=a
 15	ביציקל	ביציקל	NOUN	_	_	13	obj	_	SpaceAfter=No|Translit=bitsikl|LTranslit=bitsikl
 16	?	?	PUNCT	_	_	2	punct	_	Translit=?|LTranslit=?
@@ -8414,7 +8422,7 @@
 
 # sent_id = tatoeba_1978
 # text = מיר זענען די איינציגערס וואס גלויבן אז זי איז א שיינע פרוי.
-# translit = mir zenen di eyntsigers vos gloybn az zi iz a sheyne proy.
+# translit = mir zenen di eyntsigers vos gloybn az zi iz a sheyne froy.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -8423,14 +8431,14 @@
 2	זענען	זײַן	AUX	_	_	4	cop	_	Translit=zenen|LTranslit=zayn
 3	די	דער	DET	_	_	4	det	_	Translit=di|LTranslit=der
 4	איינציגערס	איינציגער	ADJ	_	_	0	root	_	Translit=eyntsigers|LTranslit=eyntsiger
-5	וואס	וואס	SCONJ	_	_	6	mark	_	Translit=vos|LTranslit=vos
+5	וואס	װאָס	SCONJ	_	_	6	mark	_	Translit=vos|LTranslit=vos
 6	גלויבן	גלויבן	VERB	_	_	4	acl:relcl	_	Translit=gloybn|LTranslit=gloybn
-7	אז	אז	SCONJ	_	_	12	mark	_	Translit=az|LTranslit=az
+7	אז	אַז	SCONJ	_	_	12	mark	_	Translit=az|LTranslit=az
 8	זי	זי	PRON	_	_	12	nsubj	_	Translit=zi|LTranslit=zi
 9	איז	זײַן	AUX	_	_	12	cop	_	Translit=iz|LTranslit=zayn
 10	א	אַ	DET	_	_	12	det	_	Translit=a|LTranslit=a
 11	שיינע	שיין	ADJ	_	_	12	amod	_	Translit=sheyne|LTranslit=sheyn
-12	פרוי	פֿרוי	NOUN	_	_	6	ccomp	_	SpaceAfter=No|Translit=proy|LTranslit=froy
+12	פרוי	פֿרוי	NOUN	_	_	6	ccomp	_	SpaceAfter=No|Translit=froy|LTranslit=froy
 13	.	.	PUNCT	_	_	6	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1979
@@ -8475,7 +8483,7 @@
 1	איך	איך	PRON	_	_	5	nsubj	_	Translit=ikh|LTranslit=ikh
 2	בין	זײַן	AUX	_	_	5	cop	_	Translit=bin|LTranslit=zayn
 3	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	נאַציכע	נאַציכע	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=natsikhe|LTranslit=natsikhe
 6	!	!	PUNCT	_	_	5	punct	_	Translit=!|LTranslit=!
 
@@ -8539,7 +8547,7 @@
 4	וואָס	וואָס	SCONJ	_	_	8	mark	_	Translit=vos|LTranslit=vos
 5	איז	זײַן	AUX	_	_	8	cop	_	Translit=iz|LTranslit=zayn
 6	ניט	ניט	PART	_	_	8	advmod	_	Translit=nit|LTranslit=nit
-7	קיין	קײַן	DET	_	_	8	det	_	Translit=keyn|LTranslit=keyn
+7	קיין	קיין	DET	_	_	8	det	_	Translit=keyn|LTranslit=keyn
 8	ייִד	ייִד	NOUN	_	_	1	acl:relcl	_	SpaceAfter=No|Translit=yid|LTranslit=yid
 9	,	,	PUNCT	_	_	8	punct	_	Translit=,|LTranslit=,
 10	זאָגט	זאָגן	VERB	_	_	0	root	_	SpaceAfter=No|Translit=zogt|LTranslit=zogn
@@ -8686,18 +8694,18 @@
 
 # sent_id = tatoeba_1994
 # text = מרדכי מאַנועל נח האָט געוואָלט אַז גרענד אײַלענד לעבן בופֿאַלאָ, ניו־יאָרק זאָל ווערן אַ מקום־מקלט פֿאַר ייִדן.
-# translit = mardkhi manuel neyekh hot gevolt az grend aylend lebn bufalo, nyu-york zol vern a Mokem-moklt far yidn.
+# translit = mordkhe manuel noyekh hot gevolt az grend aylend lebn bufalo, nyu-york zol vern a mokem-miklat far yidn.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Mordechai Manoah wanted to bordere Elonijah in Babylon, to become a shelter for Jews.
-1	מרדכי	מרדכי	PROPN	_	_	5	nsubj	_	Translit=mardkhi|LTranslit=mardkhi
+1	מרדכי	מרדכי	PROPN	_	_	5	nsubj	_	Translit=mordkhe|LTranslit=mordkhe
 2	מאַנועל	מאַנועל	PROPN	_	_	1	flat:name	_	Translit=manuel|LTranslit=manuel
-3	נח	נח	PROPN	_	_	1	flat:name	_	Translit=neyekh|LTranslit=neyekh
+3	נח	נח	PROPN	_	_	1	flat:name	_	Translit=noyekh|LTranslit=noyekh
 4	האָט	האָבן	AUX	_	_	5	aux	_	Translit=hot|LTranslit=hobn
 5	געוואָלט	וועלן	VERB	_	_	0	root	_	Translit=gevolt|LTranslit=veln
 6	אַז	אַז	SCONJ	_	_	14	mark	_	Translit=az|LTranslit=az
-7	גרענד	גרענדן	PROPN	_	_	14	nsubj	_	Translit=grend|LTranslit=grendn
+7	גרענד	גרענד	PROPN	_	_	14	nsubj	_	Translit=grend|LTranslit=grend
 8	אײַלענד	אײַלענד	PROPN	_	_	7	flat:name	_	Translit=aylend|LTranslit=aylend
 9	לעבן	לעבן	ADP	_	_	10	case	_	Translit=lebn|LTranslit=lebn
 10	בופֿאַלאָ	בופֿאַלאָ	PROPN	_	_	7	nmod	_	SpaceAfter=No|Translit=bufalo|LTranslit=bufalo
@@ -8706,7 +8714,7 @@
 13	זאָל	זאָלן	AUX	_	_	14	aux	_	Translit=zol|LTranslit=zoln
 14	ווערן	װערן	VERB	_	_	5	ccomp	_	Translit=vern|LTranslit=vern
 15	אַ	אַ	DET	_	_	16	det	_	Translit=a|LTranslit=a
-16	מקום־מקלט	מקום־מקלען	NOUN	_	_	14	xcomp	_	Translit=Mokem-moklt|LTranslit=Mokem-Moklen
+16	מקום־מקלט	מקום־מקלט	NOUN	_	_	14	xcomp	_	Translit=mokem-miklat|LTranslit=mokem-miklat
 17	פֿאַר	פֿאַר	ADP	_	_	18	case	_	Translit=far|LTranslit=far
 18	ייִדן	ייִד	NOUN	_	_	16	nmod	_	SpaceAfter=No|Translit=yidn|LTranslit=yid
 19	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
@@ -8798,7 +8806,7 @@
 # genre = grammar-examples/learner-essays
 # text_en = The young woman is writing.
 1	די	דער	DET	_	_	2	det	_	Translit=di|LTranslit=der
-2	בחורטע	בחור	NOUN	_	_	3	nsubj	_	Translit=bokherte|LTranslit=bokher
+2	בחורטע	בחורטע	NOUN	_	_	3	nsubj	_	Translit=bokherte|LTranslit=bokherte
 3	שרײַבט	שרײַבן	VERB	_	_	0	root	_	SpaceAfter=No|Translit=shraybt|LTranslit=shraybn
 4	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
 
@@ -8885,15 +8893,15 @@
 
 # sent_id = tatoeba_2007
 # text = יעקבֿ שטייט אַנטקעגן מדינת־ישׂראל.
-# translit = yaykev shteyt antkegn medines-yisroel.
+# translit = yankev shteyt antkegn medinas-yisroel.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Yankev opposes the state of Israel.
-1	יעקבֿ	יעקבֿ	PROPN	_	_	2	nsubj	_	Translit=yaykev|LTranslit=yaykev
+1	יעקבֿ	יעקבֿ	PROPN	_	_	2	nsubj	_	Translit=yankev|LTranslit=yankev
 2	שטייט	שטיין	VERB	_	_	0	root	_	Translit=shteyt|LTranslit=shteyn
 3	אַנטקעגן	אַנטקעגן	ADP	_	_	4	case	_	Translit=antkegn|LTranslit=antkegn
-4	מדינת־ישׂראל	מדינת־ישׂראל	PROPN	_	_	2	obl	_	SpaceAfter=No|Translit=medines-yisroel|LTranslit=medines-yisroel
+4	מדינת־ישׂראל	מדינת־ישׂראל	PROPN	_	_	2	obl	_	SpaceAfter=No|Translit=medinas-yisroel|LTranslit=medinas-yisroel
 5	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2008
@@ -8925,7 +8933,7 @@
 4	דעם	דער	DET	_	_	5	det	_	Translit=dem|LTranslit=der
 5	פֿויגל	פֿויגל	NOUN	_	_	3	obj	_	Translit=foygl|LTranslit=foygl
 6	און	און	CCONJ	_	_	8	cc	_	Translit=un|LTranslit=un
-7	אים	עס	PRON	_	_	8	obj	_	Translit=im|LTranslit=es
+7	אים	ער	PRON	_	_	8	obj	_	Translit=im|LTranslit=er
 8	געלאָזן	לאָזן	VERB	_	_	3	conj	_	Translit=gelozn|LTranslit=lozn
 9	אַוועקפֿליִען	אַוועקפֿליִען	VERB	_	_	8	xcomp	_	SpaceAfter=No|Translit=avekflien|LTranslit=avekflien
 10	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
@@ -9044,7 +9052,7 @@
 1	איך	איך	PRON	_	_	5	nsubj	_	Translit=ikh|LTranslit=ikh
 2	בין	זײַן	AUX	_	_	5	cop	_	Translit=bin|LTranslit=zayn
 3	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	סאַרווערין	סאַרווער	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=sarverin|LTranslit=sarver
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
@@ -9090,7 +9098,7 @@
 
 # sent_id = tatoeba_2021
 # text = כ׳וויל צוויי קעצעלעך.
-# translit = kh'vil tsvey kétselekh.
+# translit = kh'vil tsvey ketselekh.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -9099,7 +9107,7 @@
 1	איך	איך	PRON	_	_	2	nsubj	_	Translit=ikh|LTranslit=ikh
 2	װיל	וועלן	VERB	_	_	0	root	_	Translit=vil|LTranslit=veln
 3	צוויי	צװײ	NUM	_	_	4	nummod	_	Translit=tsvey|LTranslit=tsvey
-4	קעצעלעך	קעצעלע	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=kétselekh|LTranslit=kétsele
+4	קעצעלעך	קעצעלע	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=ketselekh|LTranslit=ketsele
 5	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2022
@@ -9137,7 +9145,7 @@
 1	איך	איך	PRON	_	_	2	nsubj	_	Translit=ikh|LTranslit=ikh
 2	קען	קענען	VERB	_	_	0	root	_	Translit=ken|LTranslit=kenen
 3	מעריס	מערי	PROPN	_	_	4	nmod:poss	_	Translit=meris|LTranslit=meri
-4	טאַטן	טאַטן	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=tatn|LTranslit=tatn
+4	טאַטן	טאַטע	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=tatn|LTranslit=tate
 5	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2025
@@ -9304,7 +9312,7 @@
 4	חתונה	חתונה	NOUN	_	_	5	compound:lvc	_	Translit=khasene|LTranslit=khasene
 5	האָבן	האָבן	VERB	_	_	0	root	_	Translit=hobn|LTranslit=hobn
 6	מיט	מיט	ADP	_	_	8	case	_	Translit=mit|LTranslit=mit
-7	קיין	קײַן	DET	_	_	8	det	_	Translit=keyn|LTranslit=keyn
+7	קיין	קיין	DET	_	_	8	det	_	Translit=keyn|LTranslit=keyn
 8	פֿויליאַק	פֿויליאַק	NOUN	_	_	5	obl	_	SpaceAfter=No|Translit=foylyak|LTranslit=foylyak
 9	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
@@ -9430,7 +9438,7 @@
 
 # sent_id = tatoeba_2045
 # text = דער קויל האט געטראפן דעם פאליציאנט אין פוס.
-# translit = der koyl hat getrafn dem flitsyant in pus.
+# translit = der koyl hat getrofn dem politsyant in fus.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -9438,11 +9446,11 @@
 1	דער	דער	DET	_	_	2	det	_	Translit=der|LTranslit=der
 2	קויל	קויל	NOUN	_	_	4	nsubj	_	Translit=koyl|LTranslit=koyl
 3	האט	האָבן	AUX	_	_	4	aux	_	Translit=hat|LTranslit=hobn
-4	געטראפן	טרעפֿן	VERB	_	_	0	root	_	Translit=getrafn|LTranslit=trefn
+4	געטראפן	טרעפֿן	VERB	_	_	0	root	_	Translit=getrofn|LTranslit=trefn
 5	דעם	דער	DET	_	_	6	det	_	Translit=dem|LTranslit=der
-6	פאליציאנט	פֿאליציאַנט	NOUN	_	_	4	obj	_	Translit=flitsyant|LTranslit=flitsyant
+6	פאליציאנט	פּאָליציאַנט	NOUN	_	_	4	obj	_	Translit=politsyant|LTranslit=politsyant
 7	אין	אין	ADP	_	_	8	case	_	Translit=in|LTranslit=in
-8	פוס	פּוס	NOUN	_	_	4	obl	_	SpaceAfter=No|Translit=pus|LTranslit=pus
+8	פוס	פֿוס	NOUN	_	_	4	obl	_	SpaceAfter=No|Translit=fus|LTranslit=fus
 9	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2046
@@ -9461,7 +9469,7 @@
 
 # sent_id = tatoeba_2047
 # text = ייִדן, קריסטן און מוסולמענער זענען מסכּים, אַז ירושלים איז אַ הייליקע שטאָט.
-# translit = yidn, kristn un musulmener zenen maskem, az yerusholayim iz a heylike shtot.
+# translit = yidn, kristn un musulmener zenen maskem, az yerusholayem iz a heylike shtot.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -9472,10 +9480,10 @@
 4	און	און	CCONJ	_	_	5	cc	_	Translit=un|LTranslit=un
 5	מוסולמענער	מוסולמאַן	PROPN	_	_	1	conj	_	Translit=musulmener|LTranslit=musulman
 6	זענען	זײַן	VERB	_	_	0	root	_	Translit=zenen|LTranslit=zayn
-7	מסכּים	מסכּי	ADJ	_	_	6	compound:lvc	_	SpaceAfter=No|Translit=maskem|LTranslit=miske
+7	מסכּים	מסכּים	ADJ	_	_	6	compound:lvc	_	SpaceAfter=No|Translit=maskem|LTranslit=maskem
 8	,	,	PUNCT	_	_	14	punct	_	Translit=,|LTranslit=,
 9	אַז	אַז	SCONJ	_	_	14	mark	_	Translit=az|LTranslit=az
-10	ירושלים	ירושל	PROPN	_	_	14	nsubj	_	Translit=yerusholayim|LTranslit=yerushl
+10	ירושלים	ירושלים	PROPN	_	_	14	nsubj	_	Translit=yerusholayem|LTranslit=yerusholayem
 11	איז	זײַן	AUX	_	_	14	cop	_	Translit=iz|LTranslit=zayn
 12	אַ	אַ	DET	_	_	14	det	_	Translit=a|LTranslit=a
 13	הייליקע	הייליק	ADJ	_	_	14	amod	_	Translit=heylike|LTranslit=heylik
@@ -9484,17 +9492,17 @@
 
 # sent_id = tatoeba_2048
 # text = ייִדן הייסן אויך עבֿרים און בני־ישׂראל.
-# translit = yidn heysn oykh ivrem un bene-yisróel.
+# translit = yidn heysn oykh ivrem un beney-yisroel.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Jews are also known as Hebrews and Israelites.
 1	ייִדן	ייִד	NOUN	_	_	2	nsubj	_	Translit=yidn|LTranslit=yid
-2	הייסן	הייס	VERB	_	_	0	root	_	Translit=heysn|LTranslit=heys
+2	הייסן	הייסן	VERB	_	_	0	root	_	Translit=heysn|LTranslit=heysn
 3	אויך	אויך	ADV	_	_	2	advmod	_	Translit=oykh|LTranslit=oykh
-4	עבֿרים	עבֿר	NOUN	_	_	2	obj	_	Translit=ivrem|LTranslit=over
+4	עבֿרים	עבֿרי	NOUN	_	_	2	obj	_	Translit=ivrem|LTranslit=ivri
 5	און	און	CCONJ	_	_	6	cc	_	Translit=un|LTranslit=un
-6	בני־ישׂראל	בן־ישׂראל	NOUN	_	_	4	conj	_	SpaceAfter=No|Translit=bene-yisróel|LTranslit=ben-yisróel
+6	בני־ישׂראל	בן־ישׂראל	NOUN	_	_	4	conj	_	SpaceAfter=No|Translit=beney-yisroel|LTranslit=ben-yisroel
 7	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2049
@@ -9509,7 +9517,7 @@
 3	נישט	נישט	PART	_	_	4	advmod	_	Translit=nisht|LTranslit=nisht
 4	פֿאַרשטיין	פֿאַרשטיין	VERB	_	_	0	root	_	Translit=farshteyn|LTranslit=farshteyn
 5	מײַן	מײַן	DET	_	_	6	det:poss	_	Translit=mayn|LTranslit=mayn
-6	צער	צערן	NOUN	_	_	4	obj	_	SpaceAfter=No|Translit=tsar|LTranslit=tsern
+6	צער	צער	NOUN	_	_	4	obj	_	SpaceAfter=No|Translit=tsar|LTranslit=tsar
 7	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2050
@@ -9720,8 +9728,8 @@
 1	איך	איך	PRON	_	_	5	nsubj	_	Translit=ikh|LTranslit=ikh
 2	בין	זײַן	AUX	_	_	5	cop	_	Translit=bin|LTranslit=zayn
 3	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
-5	דינסטמיידל	דינסטמוידל	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=dinstmeydl|LTranslit=dinstmoydl
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+5	דינסטמיידל	דינסטמיידל	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=dinstmeydl|LTranslit=dinstmeydl
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2064
@@ -9779,15 +9787,15 @@
 
 # sent_id = tatoeba_2068
 # text = אסתּרס משפּחה איז רעפֿאָרמער ייִדן.
-# translit = isters mishpokhe iz reformer yidn.
+# translit = esters mishpokhe iz reformer yidn.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Esther's family is Reform Jewish.
-1	אסתּרס	אסתּר	PROPN	_	_	2	nmod:poss	_	Translit=isters|LTranslit=ister
+1	אסתּרס	אסתּר	PROPN	_	_	2	nmod:poss	_	Translit=esters|LTranslit=ester
 2	משפּחה	משפּחה	NOUN	_	_	5	nsubj	_	Translit=mishpokhe|LTranslit=mishpokhe
 3	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
-4	רעפֿאָרמער	רעפֿאָרמער	ADJ	_	_	5	amod	_	Translit=reformer|LTranslit=reformer
+4	רעפֿאָרמער	רעפֿאָרם	ADJ	_	_	5	amod	_	Translit=reformer|LTranslit=reform
 5	ייִדן	ייִד	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=yidn|LTranslit=yid
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
@@ -9889,7 +9897,7 @@
 2	פּריידיקט	פּריידיקן	VERB	_	_	0	root	_	Translit=preydikt|LTranslit=preydikn
 3	דרײַ	דרײַ	NUM	_	_	5	nummod	_	Translit=dray|LTranslit=dray
 4	גרונטיקע	גרונטיק	ADJ	_	_	5	amod	_	Translit=gruntike|LTranslit=gruntik
-5	מעלות	מעלהת	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=mayles|LTranslit=mayles
+5	מעלות	מעלה	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=mayles|LTranslit=mayle
 6	:	:	PUNCT	_	_	8	punct	_	Translit=:|LTranslit=:
 7	גוטע	גוט	ADJ	_	_	8	amod	_	Translit=gute|LTranslit=gut
 8	געדאַנקען	געדאַנק	NOUN	_	_	5	appos	_	SpaceAfter=No|Translit=gedanken|LTranslit=gedank
@@ -9966,15 +9974,15 @@
 
 # sent_id = tatoeba_2080
 # text = היט זיך פֿאַר גנבֿים.
-# translit = hit zikh far ganéyvim.
+# translit = hit zikh far ganovim.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Beware of thieves.
-1	היט	הוט	VERB	_	_	0	root	_	Translit=hit|LTranslit=hut
+1	היט	הוטן	VERB	_	_	0	root	_	Translit=hit|LTranslit=hitn
 2	זיך	זיך	PRON	_	_	1	expl:pv	_	Translit=zikh|LTranslit=zikh
 3	פֿאַר	פֿאַר	ADP	_	_	4	case	_	Translit=far|LTranslit=far
-4	גנבֿים	גנבֿ	NOUN	_	_	1	obl	_	SpaceAfter=No|Translit=ganéyvim|LTranslit=ganef
+4	גנבֿים	גנבֿ	NOUN	_	_	1	obl	_	SpaceAfter=No|Translit=ganovim|LTranslit=ganef
 5	.	.	PUNCT	_	_	1	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2081
@@ -10011,15 +10019,15 @@
 
 # sent_id = tatoeba_2083
 # text = יעקבֿ איז אַ געיער ייִד.
-# translit = yaykev iz a geyer yid.
+# translit = yankev iz a geyer yid.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Yankev is a gay Jew.
-1	יעקבֿ	יעקבֿ	PROPN	_	_	5	nsubj	_	Translit=yaykev|LTranslit=yaykev
+1	יעקבֿ	יעקבֿ	PROPN	_	_	5	nsubj	_	Translit=yankev|LTranslit=yankev
 2	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 3	אַ	אַ	DET	_	_	5	det	_	Translit=a|LTranslit=a
-4	געיער	געיערן	ADJ	_	_	5	amod	_	Translit=geyer|LTranslit=geyern
+4	געיער	געי	ADJ	_	_	5	amod	_	Translit=geyer|LTranslit=gey
 5	ייִד	ייִד	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=yid|LTranslit=yid
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
@@ -10100,7 +10108,7 @@
 2	איז	זײַן	AUX	_	_	3	cop	_	Translit=iz|LTranslit=zayn
 3	געקומען	קומען	VERB	_	_	0	root	_	Translit=gekumen|LTranslit=kumen
 4	קיין	קיין	ADP	_	_	5	case	_	Translit=keyn|LTranslit=keyn
-5	אַמעריקע	אַמעריק	PROPN	_	_	3	obl	_	Translit=amerike|LTranslit=amerik
+5	אַמעריקע	אַמעריקע	PROPN	_	_	3	obl	_	Translit=amerike|LTranslit=amerike
 6	דורך	דורך	ADP	_	_	7	case	_	Translit=durkh|LTranslit=durkh
 7	קאַנאַדע	קאַנאַדע	PROPN	_	_	3	obl	_	SpaceAfter=No|Translit=kanade|LTranslit=kanade
 8	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
@@ -10115,7 +10123,7 @@
 1	טאָם	טאָם	PROPN	_	_	2	nsubj	_	Translit=tom|LTranslit=tom
 2	רייכערט	רייכערן	VERB	_	_	0	root	_	Translit=reykhert|LTranslit=reykhern
 3	נישט	נישט	PART	_	_	2	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	גראָז	גראָז	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=groz|LTranslit=groz
 6	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
@@ -10149,12 +10157,12 @@
 
 # sent_id = tatoeba_2092
 # text = מרים פֿאַרשטייט כינעזיש.
-# translit = morem farshteyt khinezish.
+# translit = miryem farshteyt khinezish.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Mary understands Chinese.
-1	מרים	מר	PROPN	_	_	2	nsubj	_	Translit=morem|LTranslit=mar
+1	מרים	מרים	PROPN	_	_	2	nsubj	_	Translit=miryem|LTranslit=miryem
 2	פֿאַרשטייט	פֿאַרשטיין	VERB	_	_	0	root	_	Translit=farshteyt|LTranslit=farshteyn
 3	כינעזיש	כינעזיש	PROPN	_	_	2	obj	_	SpaceAfter=No|Translit=khinezish|LTranslit=khinezish
 4	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
@@ -10184,7 +10192,7 @@
 4	װײַן	ווײַן	NOUN	_	_	2	nsubj	_	Translit=vayn|LTranslit=vayn
 5	אַ	אַ	DET	_	_	7	det	_	Translit=a|LTranslit=a
 6	גוטן	גוט	ADJ	_	_	7	amod	_	Translit=gutn|LTranslit=gut
-7	טעם	טעמען	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=tam|LTranslit=temen
+7	טעם	טעם	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=tam|LTranslit=tam
 8	?	?	PUNCT	_	_	2	punct	_	Translit=?|LTranslit=?
 
 # sent_id = tatoeba_2095
@@ -10197,8 +10205,8 @@
 1	ער	ער	PRON	_	_	5	nsubj	_	Translit=er|LTranslit=er
 2	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 3	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
-5	מלחמה־העלד	מלחמה־האַלד	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=milkhome-held|LTranslit=milkhome-hald
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+5	מלחמה־העלד	מלחמה־העלד	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=milkhome-held|LTranslit=milkhome-held
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2096
@@ -10229,17 +10237,17 @@
 
 # sent_id = tatoeba_2098
 # text = פארוואס בלייבסטו נישט דא?
-# translit = farvos bleybstu nisht do?
+# translit = farvos blaybstu nisht do?
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Why don't you stay here?
-1	פארוואס	פארוואס	ADV	_	_	2	advmod	_	Translit=farvos|LTranslit=farvos
-2-3	בלייבסטו	_	_	_	_	_	_	_	Translit=bleybstu
-2	בלײבסט	בלײַבן	VERB	_	_	0	root	_	Translit=bleybst|LTranslit=blaybn
+1	פארוואס	פאַרוואָס	ADV	_	_	2	advmod	_	Translit=farvos|LTranslit=farvos
+2-3	בלייבסטו	_	_	_	_	_	_	_	Translit=blaybstu
+2	בלײבסט	בלײַבן	VERB	_	_	0	root	_	Translit=blaybst|LTranslit=blaybn
 3	דו	דו	PRON	_	_	2	nsubj	_	Translit=du|LTranslit=du
 4	נישט	נישט	PART	_	_	2	advmod	_	Translit=nisht|LTranslit=nisht
-5	דא	דא	ADV	_	_	2	advmod	_	SpaceAfter=No|Translit=do|LTranslit=do
+5	דא	דאָ	ADV	_	_	2	advmod	_	SpaceAfter=No|Translit=do|LTranslit=do
 6	?	?	PUNCT	_	_	2	punct	_	Translit=?|LTranslit=?
 
 # sent_id = tatoeba_2099
@@ -10281,7 +10289,7 @@
 11	לערנט	לערנען	VERB	_	_	0	root	_	Translit=lernt|LTranslit=lernen
 12	מען	מען	PRON	_	_	11	nsubj	_	Translit=men|LTranslit=men
 13	זיך	זיך	PRON	_	_	11	expl:pv	_	Translit=zikh|LTranslit=zikh
-14	קיין	קײַן	DET	_	_	15	det	_	Translit=keyn|LTranslit=keyn
+14	קיין	קיין	DET	_	_	15	det	_	Translit=keyn|LTranslit=keyn
 15	מאָל	מאָל	NOUN	_	_	11	obl	_	Translit=mol|LTranslit=mol
 16	גאָרנישט	גאָרנישט	DET	_	_	17	det	_	Translit=gornisht|LTranslit=gornisht
 17	נײַעס	נײַ	ADJ	_	_	11	obj	_	SpaceAfter=No|Translit=nayes|LTranslit=nay
@@ -10297,7 +10305,7 @@
 1	דאָס	דער	DET	_	_	5	nsubj	_	Translit=dos|LTranslit=der
 2	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 3	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	מעסער	מעסער	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=meser|LTranslit=meser
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
@@ -10333,13 +10341,13 @@
 
 # sent_id = tatoeba_2104
 # text = וויפֿל משרתים האָט איר?
-# translit = vifl meshoresim hot ir?
+# translit = vifl meshorsem hot ir?
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = How many servants do you have?
 1	וויפֿל	װיפֿל	DET	_	_	2	det	_	Translit=vifl|LTranslit=vifl
-2	משרתים	משרת	NOUN	_	_	3	obj	_	Translit=meshoresim|LTranslit=meshores
+2	משרתים	משרת	NOUN	_	_	3	obj	_	Translit=meshorsem|LTranslit=meshores
 3	האָט	האָבן	VERB	_	_	0	root	_	Translit=hot|LTranslit=hobn
 4	איר	איר	PRON	_	_	3	nsubj	_	SpaceAfter=No|Translit=ir|LTranslit=ir
 5	?	?	PUNCT	_	_	3	punct	_	Translit=?|LTranslit=?
@@ -10367,12 +10375,12 @@
 1	ער	ער	PRON	_	_	5	nsubj	_	Translit=er|LTranslit=er
 2	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 3	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
-5	חבֿר	חבֿרן	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=khaver|LTranslit=khavern
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+5	חבֿר	חבֿר	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=khaver|LTranslit=khaver
 6	,	,	PUNCT	_	_	9	punct	_	Translit=,|LTranslit=,
 7	נאָר	נאָר	CCONJ	_	_	9	cc	_	Translit=nor|LTranslit=nor
 8	אַ	אַ	DET	_	_	9	det	_	Translit=a|LTranslit=a
-9	באַקענטער	באַקענט	NOUN	_	_	5	conj	_	SpaceAfter=No|Translit=bakenter|LTranslit=bakent
+9	באַקענטער	באַקענטער	NOUN	_	_	5	conj	_	SpaceAfter=No|Translit=bakenter|LTranslit=bakenter
 10	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2107
@@ -10391,7 +10399,7 @@
 
 # sent_id = tatoeba_2108
 # text = מײַן פּסיכיאַטער איז ד״ר דזשעקסאָן.
-# translit = mayn psikhyater iz D'r dzhekson.
+# translit = mayn psikhyater iz d'r dzhekson.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -10399,7 +10407,7 @@
 1	מײַן	מײַן	DET	_	_	2	det:poss	_	Translit=mayn|LTranslit=mayn
 2	פּסיכיאַטער	פּסיכיאַטער	NOUN	_	_	4	nsubj	_	Translit=psikhyater|LTranslit=psikhyater
 3	איז	זײַן	AUX	_	_	4	cop	_	Translit=iz|LTranslit=zayn
-4	ד״ר	דאָקטער	PROPN	_	_	0	root	_	Translit=D'r|LTranslit=dokter
+4	ד״ר	דאָקטער	PROPN	_	_	0	root	_	Translit=d'r|LTranslit=dokter
 5	דזשעקסאָן	דזשעקסאָן	PROPN	_	_	4	flat:name	_	SpaceAfter=No|Translit=dzhekson|LTranslit=dzhekson
 6	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
 
@@ -10506,14 +10514,14 @@
 
 # sent_id = tatoeba_2116
 # text = טאַפּערלעך זענען אבֿרים.
-# translit = taperlekh zenen ivrem.
+# translit = taperlekh zenen eyvrem.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Tentacles are appendages.
 1	טאַפּערלעך	טאַפּערל	NOUN	_	_	3	nsubj	_	Translit=taperlekh|LTranslit=taperl
 2	זענען	זײַן	AUX	_	_	3	aux	_	Translit=zenen|LTranslit=zayn
-3	אבֿרים	אבֿר	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=ivrem|LTranslit=eyver
+3	אבֿרים	אבֿר	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=eyvrem|LTranslit=eyver
 4	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2117
@@ -10531,19 +10539,19 @@
 
 # sent_id = tatoeba_2118
 # text = אסתּר איז אַ לעבן־געבליבענע פֿונעם חורבן.
-# translit = ister iz a lebn-geblibene funem khurbn.
+# translit = ester iz a lebn-geblibene funem khurbn.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Esther is a Holocaust survivor.
-1	אסתּר	אסתּר	PROPN	_	_	4	nsubj	_	Translit=ister|LTranslit=ister
+1	אסתּר	אסתּר	PROPN	_	_	4	nsubj	_	Translit=ester|LTranslit=ester
 2	איז	זײַן	AUX	_	_	4	cop	_	Translit=iz|LTranslit=zayn
 3	אַ	אַ	DET	_	_	4	det	_	Translit=a|LTranslit=a
 4	לעבן־געבליבענע	לעבן־געבליבענער	NOUN	_	_	0	root	_	Translit=lebn-geblibene|LTranslit=lebn-geblibener
 5-6	פֿונעם	_	_	_	_	_	_	_	Translit=funem
 5	פֿון	פֿון	ADP	_	_	7	case	_	Translit=fun|LTranslit=fun
 6	דעם	דער	DET	_	_	7	det	_	Translit=dem|LTranslit=der
-7	חורבן	חורב	NOUN	_	_	4	nmod	_	SpaceAfter=No|Translit=khurbn|LTranslit=khureb
+7	חורבן	חורבן	NOUN	_	_	4	nmod	_	SpaceAfter=No|Translit=khurbn|LTranslit=khurbn
 8	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2119
@@ -10583,7 +10591,7 @@
 1	טאָם	טאָם	PROPN	_	_	2	nsubj	_	Translit=tom|LTranslit=tom
 2	האָט	האָבן	VERB	_	_	0	root	_	Translit=hot|LTranslit=hobn
 3	נישט	נישט	PART	_	_	2	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	משפּחה	משפּחה	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=mishpokhe|LTranslit=mishpokhe
 6	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
@@ -10615,17 +10623,17 @@
 1	ציוניזם	ציוניזם	PROPN	_	_	5	nsubj	_	Translit=tsienizm|LTranslit=tsienizm
 2	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 3	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	חלק	חלקן	NOUN	_	_	0	root	_	Translit=kheylek|LTranslit=kheylkn
 6	פֿון	פֿון	ADP	_	_	7	case	_	Translit=fun|LTranslit=fun
-7	ייִדישקייט	ײִדישקײט	PROPN	_	_	5	nmod	_	SpaceAfter=No|Translit=yidishkeyt|LTranslit=yidishkeyt
+7	ייִדישקייט	ייִדישקייט	PROPN	_	_	5	nmod	_	SpaceAfter=No|Translit=yidishkeyt|LTranslit=yidishkeyt
 8	,	,	PUNCT	_	_	12	punct	_	Translit=,|LTranslit=,
 9	אָבער	אָבער	CCONJ	_	_	12	cc	_	Translit=ober|LTranslit=ober
 10	ארץ־ישׂראל	ארץ־ישׂראל	PROPN	_	_	12	nsubj	_	Translit=erts-yisroel|LTranslit=erts-yisroel
 11	איז	זײַן	AUX	_	_	12	aux	_	Translit=iz|LTranslit=zayn
 12	עיקרדיק	עיקרדיק	ADJ	_	_	5	conj	_	Translit=ikerdik|LTranslit=ikerdik
 13	צו	צו	PART	_	_	14	mark	_	Translit=tsu|LTranslit=tsu
-14	ייִדישקייט	ײִדישקײט	PROPN	_	_	12	obl	_	SpaceAfter=No|Translit=yidishkeyt|LTranslit=yidishkeyt
+14	ייִדישקייט	ייִדישקייט	PROPN	_	_	12	obl	_	SpaceAfter=No|Translit=yidishkeyt|LTranslit=yidishkeyt
 15	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2124
@@ -10699,7 +10707,7 @@
 2	ייִדישקייט	ייִדישקייט	NOUN	_	_	6	nsubj	_	Translit=yidishkeyt|LTranslit=yidishkeyt
 3	איז	זײַן	AUX	_	_	6	cop	_	Translit=iz|LTranslit=zayn
 4	נישט	נישט	PART	_	_	6	advmod	_	Translit=nisht|LTranslit=nisht
-5	קיין	קײַן	DET	_	_	6	det	_	Translit=keyn|LTranslit=keyn
+5	קיין	קיין	DET	_	_	6	det	_	Translit=keyn|LTranslit=keyn
 6	רעליגיע	רעליגיע	NOUN	_	_	0	root	_	Translit=religye|LTranslit=religye
 7	וואָס	וואָס	SCONJ	_	_	8	mark	_	Translit=vos|LTranslit=vos
 8	פֿאַרנעמט	פֿאַרנעמען	VERB	_	_	6	acl:relcl	_	Translit=farnemt|LTranslit=farnemen
@@ -10725,7 +10733,7 @@
 
 # sent_id = tatoeba_2130
 # text = נודיסטן־קאָלאָניעס האָבן זיכער די נידעריקסטע אָפֿטהייט פֿון קעשענע־גנבֿה אויף דער וועלט.
-# translit = nudistn-kolonyes hobn zikher di niderikste oftheyt fun keshone-gneyve oyf der velt.
+# translit = nudistn-kolonyes hobn zikher di niderikste oftheyt fun keshene-ganeyve oyf der velt.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -10734,10 +10742,10 @@
 2	האָבן	האָבן	AUX	_	_	0	root	_	Translit=hobn|LTranslit=hobn
 3	זיכער	זיכער	ADV	_	_	2	advmod	_	Translit=zikher|LTranslit=zikher
 4	די	דער	DET	_	_	6	det	_	Translit=di|LTranslit=der
-5	נידעריקסטע	נידעריקסט	ADJ	_	_	6	amod	_	Translit=niderikste|LTranslit=niderikst
+5	נידעריקסטע	נידעריק	ADJ	_	_	6	amod	_	Translit=niderikste|LTranslit=niderik
 6	אָפֿטהייט	אָפֿטהייט	NOUN	_	_	2	obj	_	Translit=oftheyt|LTranslit=oftheyt
 7	פֿון	פֿון	ADP	_	_	8	case	_	Translit=fun|LTranslit=fun
-8	קעשענע־גנבֿה	קעשענע־גנבֿה	NOUN	_	_	6	nmod	_	Translit=keshone-gneyve|LTranslit=keshone-gneyve
+8	קעשענע־גנבֿה	קעשענע־גנבֿה	NOUN	_	_	6	nmod	_	Translit=keshene-ganeyve|LTranslit=keshene-ganeyve
 9	אויף	אויף	ADP	_	_	11	case	_	Translit=oyf|LTranslit=oyf
 10	דער	דער	DET	_	_	11	det	_	Translit=der|LTranslit=der
 11	וועלט	וועלט	NOUN	_	_	6	nmod	_	SpaceAfter=No|Translit=velt|LTranslit=velt
@@ -10757,7 +10765,7 @@
 
 # sent_id = tatoeba_2132
 # text = די וואַפֿלקע איז זייער באַטעמט.
-# translit = di vaflke iz zeyer batámt.
+# translit = di vaflke iz zeyer batamt.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -10766,7 +10774,7 @@
 2	וואַפֿלקע	וואַפֿלקע	NOUN	_	_	5	nsubj	_	Translit=vaflke|LTranslit=vaflke
 3	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 4	זייער	זייער	ADV	_	_	5	advmod	_	Translit=zeyer|LTranslit=zeyer
-5	באַטעמט	באַטעמט	ADJ	_	_	0	root	_	SpaceAfter=No|Translit=batámt|LTranslit=batámt
+5	באַטעמט	באַטעמט	ADJ	_	_	0	root	_	SpaceAfter=No|Translit=batamt|LTranslit=batamt
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2133
@@ -10779,7 +10787,7 @@
 1	ייִדן	ייִד	NOUN	_	_	6	nsubj	_	Translit=yidn|LTranslit=yid
 2	זענען	זײַן	AUX	_	_	6	cop	_	Translit=zenen|LTranslit=zayn
 3	נישט	נישט	PART	_	_	6	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	6	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	6	det	_	Translit=keyn|LTranslit=keyn
 5	רעטאָריש	רעטאָריש	ADJ	_	_	6	amod	_	Translit=retorish|LTranslit=retorish
 6	מיטל	מיטל	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=mitl|LTranslit=mitl
 7	.	.	PUNCT	_	_	6	punct	_	Translit=.|LTranslit=.
@@ -10820,7 +10828,7 @@
 
 # sent_id = tatoeba_2136
 # text = שטרויסן פליגען נישט, פארוואס זיי האבן קורצע פליגלעך.
-# translit = shtroysn fligen nisht, farvos zey habn kurtse fliglekh.
+# translit = shtroysn fligen nisht, farvos zey hobn kurtse fliglekh.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -10831,7 +10839,7 @@
 4	,	,	PUNCT	_	_	7	punct	_	Translit=,|LTranslit=,
 5	פארוואס	פארוואס	SCONJ	_	_	7	mark	_	Translit=farvos|LTranslit=farvos
 6	זיי	זיי	PRON	_	_	7	nsubj	_	Translit=zey|LTranslit=zey
-7	האבן	האָבן	VERB	_	_	2	advcl	_	Translit=habn|LTranslit=hobn
+7	האבן	האָבן	VERB	_	_	2	advcl	_	Translit=hobn|LTranslit=hobn
 8	קורצע	קורץ	ADJ	_	_	9	amod	_	Translit=kurtse|LTranslit=kurts
 9	פליגלעך	פֿליגל	NOUN	_	_	7	obj	_	SpaceAfter=No|Translit=fliglekh|LTranslit=fligl
 10	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
@@ -10853,17 +10861,17 @@
 8	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2138
-# text = זײ זענען גנבֿים און מערדער.
-# translit = zey zenen ganéyvim un merder.
+# text = זײ זענען גנבֿים און מערדערס.
+# translit = zey zenen ganovim un merders.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = They're thieves and murderers.
 1	זײ	זײ	PRON	_	_	3	nsubj	_	Translit=zey|LTranslit=zey
 2	זענען	זײַן	AUX	_	_	3	cop	_	Translit=zenen|LTranslit=zayn
-3	גנבֿים	גנבֿ	NOUN	_	_	0	root	_	Translit=ganéyvim|LTranslit=ganef
+3	גנבֿים	גנבֿ	NOUN	_	_	0	root	_	Translit=ganovim|LTranslit=ganef
 4	און	און	CCONJ	_	_	5	cc	_	Translit=un|LTranslit=un
-5	מערדער	מאַרד	NOUN	_	_	3	conj	_	SpaceAfter=No|Translit=merder|LTranslit=mard
+5	מערדערס	מערדער	NOUN	_	_	3	conj	_	SpaceAfter=No|Translit=merders|LTranslit=merder
 6	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2139
@@ -11016,17 +11024,17 @@
 6	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2149
-# text = דאָס האָלענדיש וואָרט „gabber״ שטאַמט פֿון העברעיִש דורך ייִדיש.
-# translit = dos holendish vort „gabber״ shtamt fun hebreish durkh yidish.
+# text = דאָס האָלענדישע וואָרט „gabber״ שטאַמט פֿון העברעיִש דורך ייִדיש.
+# translit = dos holendishe vort „gabber״ shtamt fun hebreish durkh yidish.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = The Dutch word "gabber" comes from Hebrew via Yiddish.
 1	דאָס	דער	DET	_	_	3	det	_	Translit=dos|LTranslit=der
-2	האָלענדיש	האָלענדיש	ADJ	_	_	3	amod	_	Translit=holendish|LTranslit=holendish
+2	האָלענדישע	האָלענדיש	ADJ	_	_	3	amod	_	Translit=holendishe|LTranslit=holendish
 3	וואָרט	וואָרט	NOUN	_	_	7	nsubj	_	Translit=vort|LTranslit=vort
 4	„	„	PUNCT	_	_	5	punct	_	SpaceAfter=No|Translit=„|LTranslit=„
-5	gabber	gabber	NOUN	_	_	3	appos	_	SpaceAfter=No|Translit=gabber|LTranslit=gaber
+5	gabber	gabber	NOUN	_	_	3	appos	_	SpaceAfter=No|Translit=gabber|LTranslit=gabber
 6	״	״	PUNCT	_	_	5	punct	_	Translit=״|LTranslit=״
 7	שטאַמט	שטאַמען	VERB	_	_	0	root	_	Translit=shtamt|LTranslit=shtamen
 8	פֿון	פֿון	ADP	_	_	9	case	_	Translit=fun|LTranslit=fun
@@ -11111,7 +11119,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Judaism is a complete religion.
-1	ייִדישקייט	ײִדישקײט	PROPN	_	_	5	nsubj	_	Translit=yidishkeyt|LTranslit=yidishkeyt
+1	ייִדישקייט	ייִדישקייט	PROPN	_	_	5	nsubj	_	Translit=yidishkeyt|LTranslit=yidishkeyt
 2	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 3	אַ	אַ	DET	_	_	5	det	_	Translit=a|LTranslit=a
 4	פֿולשטענדיקע	פֿולשטענדיק	ADJ	_	_	5	amod	_	Translit=fulshtendike|LTranslit=fulshtendik
@@ -11231,7 +11239,7 @@
 3-4	נישטאָ	_	_	_	_	_	_	_	Translit=nishto
 3	נישט	נישט	PART	_	_	4	advmod	_	Translit=nisht|LTranslit=nisht
 4	דאָ	דאָ	ADV	_	_	0	root	_	Translit=do|LTranslit=do
-5	קיין	קײַן	DET	_	_	7	det	_	Translit=keyn|LTranslit=keyn
+5	קיין	קיין	DET	_	_	7	det	_	Translit=keyn|LTranslit=keyn
 6	שלעכטע	שלעכט	ADJ	_	_	7	amod	_	Translit=shlekhte|LTranslit=shlekht
 7	מענטשן	מענטש	NOUN	_	_	4	nsubj	_	SpaceAfter=No|Translit=mentshn|LTranslit=mentsh
 8	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
@@ -11249,7 +11257,7 @@
 3-4	נישטאָ	_	_	_	_	_	_	_	Translit=nishto
 3	נישט	נישט	PART	_	_	4	advmod	_	Translit=nisht|LTranslit=nisht
 4	דאָ	דאָ	ADV	_	_	0	root	_	Translit=do|LTranslit=do
-5	קיין	קײַן	DET	_	_	6	det	_	Translit=keyn|LTranslit=keyn
+5	קיין	קיין	DET	_	_	6	det	_	Translit=keyn|LTranslit=keyn
 6	וואַשצימערן	וואַשצימער	NOUN	_	_	4	nsubj	_	SpaceAfter=No|Translit=vashtsimern|LTranslit=vashtsimer
 7	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
 
@@ -11470,7 +11478,7 @@
 # genre = grammar-examples/learner-essays
 # text_en = Pillow talk is important.
 1	דער	דער	DET	_	_	2	det	_	Translit=der|LTranslit=der
-2	בעטשמועס	בעטשמוע	NOUN	_	_	4	nsubj	_	Translit=betshmues|LTranslit=betshmue
+2	בעטשמועס	בעטשמועס	NOUN	_	_	4	nsubj	_	Translit=betshmues|LTranslit=betshmues
 3	איז	זײַן	AUX	_	_	4	cop	_	Translit=iz|LTranslit=zayn
 4	וויכטיק	וויכטיק	ADJ	_	_	0	root	_	SpaceAfter=No|Translit=vikhtik|LTranslit=vikhtik
 5	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
@@ -11548,7 +11556,7 @@
 # genre = grammar-examples/learner-essays
 # text_en = God is simple.
 1	דער	דער	DET	_	_	2	det	_	Translit=der|LTranslit=der
-2	אייבערשטער	אייבערשט	NOUN	_	_	4	nsubj	_	Translit=eybershter|LTranslit=eybersht
+2	אייבערשטער	אייבערשטער	PROPN	_	_	4	nsubj	_	Translit=eybershter|LTranslit=eybershter
 3	איז	זײַן	AUX	_	_	4	cop	_	Translit=iz|LTranslit=zayn
 4	פּשוט	פּשוט	ADJ	_	_	0	root	_	SpaceAfter=No|Translit=poshet|LTranslit=poshet
 5	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
@@ -11600,7 +11608,7 @@
 
 # sent_id = tatoeba_2189
 # text = אויב דו האָסט נישט געוואָלט, אַז ייִדן זאָלן דאַוונען אין אַל־אַקסאַ־פּלאַץ, זאָלסטו אים נישט געהאַט געבויט אויפֿן הר־הבית.
-# translit = oyb du host nisht gevolt, az yidn zoln davnen in al-aksa-plats, zolstu im nisht gehat geboyt oyfn haroys.
+# translit = oyb du host nisht gevolt, az yidn zoln davnen in al-aksa-plats, zolstu im nisht gehat geboyt oyfn har-habáyit.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -11621,14 +11629,14 @@
 14-15	זאָלסטו	_	_	_	_	_	_	_	Translit=zolstu
 14	זאָלסט	זאָלן	AUX	_	_	19	aux	_	Translit=zolst|LTranslit=zoln
 15	דו	דו	PRON	_	_	19	nsubj	_	Translit=du|LTranslit=du
-16	אים	עס	PRON	_	_	19	obj	_	Translit=im|LTranslit=es
+16	אים	ער	PRON	_	_	19	obj	_	Translit=im|LTranslit=er
 17	נישט	נישט	PART	_	_	19	advmod	_	Translit=nisht|LTranslit=nisht
 18	געהאַט	האָבן	AUX	_	_	19	aux	_	Translit=gehat|LTranslit=hobn
 19	געבויט	בויען	VERB	_	_	0	root	_	Translit=geboyt|LTranslit=boyen
 20-21	אויפֿן	_	_	_	_	_	_	_	Translit=oyfn
 20	אױף	אױף	ADP	_	_	22	case	_	Translit=oyf|LTranslit=oyf
 21	דעם	דער	DET	_	_	22	det	_	Translit=dem|LTranslit=der
-22	הר־הבית	הר־הבית	NOUN	_	_	19	obl	_	SpaceAfter=No|Translit=haroys|LTranslit=haroys
+22	הר־הבית	הר־הבית	NOUN	_	_	19	obl	_	SpaceAfter=No|Translit=har-habáyit|LTranslit=har-habáyit
 23	.	.	PUNCT	_	_	19	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2190
@@ -11639,7 +11647,7 @@
 # genre = grammar-examples/learner-essays
 # text_en = The boy is here.
 1	דער	דער	DET	_	_	2	det	_	Translit=der|LTranslit=der
-2	ייִנגל	יונג	NOUN	_	_	4	nsubj	_	Translit=yingl|LTranslit=yung
+2	ייִנגל	ייִנגל	NOUN	_	_	4	nsubj	_	Translit=yingl|LTranslit=yingl
 3	איז	זײַן	AUX	_	_	4	cop	_	Translit=iz|LTranslit=zayn
 4	דאָ	דאָ	ADV	_	_	0	root	_	SpaceAfter=No|Translit=do|LTranslit=do
 5	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
@@ -11667,14 +11675,14 @@
 # genre = grammar-examples/learner-essays
 # text_en = The shield you're looking for is in the crypt.
 1	דער	דער	DET	_	_	2	det	_	Translit=der|LTranslit=der
-2	שילד	שילדן	NOUN	_	_	9	nsubj	_	Translit=shild|LTranslit=shildn
+2	שילד	שילד	NOUN	_	_	9	nsubj	_	Translit=shild|LTranslit=shild
 3	וואָס	וואָס	SCONJ	_	_	5	mark	_	Translit=vos|LTranslit=vos
 4	איר	איר	PRON	_	_	5	nsubj	_	Translit=ir|LTranslit=ir
 5	זוכט	זוכן	VERB	_	_	2	acl:relcl	_	Translit=zukht|LTranslit=zukhn
 6	איז	זײַן	AUX	_	_	9	cop	_	Translit=iz|LTranslit=zayn
 7	אין	אין	ADP	_	_	9	case	_	Translit=in|LTranslit=in
 8	דער	דער	DET	_	_	9	det	_	Translit=der|LTranslit=der
-9	קריפּטע	קריפּט	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=kripte|LTranslit=kript
+9	קריפּטע	קריפּטע	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=kripte|LTranslit=kripte
 10	.	.	PUNCT	_	_	9	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2193
@@ -11733,7 +11741,7 @@
 1	איך	איך	PRON	_	_	2	nsubj	_	Translit=ikh|LTranslit=ikh
 2	האָב	האָבן	VERB	_	_	0	root	_	Translit=hob|LTranslit=hobn
 3	ליב	ליב	NOUN	_	_	2	compound:lvc	_	Translit=lib|LTranslit=lib
-4	עוף	עופֿען	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=of|LTranslit=eyfen
+4	עוף	עוף	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=of|LTranslit=of
 5	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2197
@@ -11839,7 +11847,7 @@
 # genre = grammar-examples/learner-essays
 # text_en = But Noah found grace before the Lord.
 1	אָבער	אָבער	CCONJ	_	_	4	cc	_	Translit=ober|LTranslit=ober
-2	נֹח	נוח	PROPN	_	_	4	nsubj	_	Translit=noyekh|LTranslit=nuekh
+2	נֹח	נֹח	PROPN	_	_	4	nsubj	_	Translit=noyekh|LTranslit=noyekh
 3	האָט	האָבן	AUX	_	_	4	aux	_	Translit=hot|LTranslit=hobn
 4	געפֿונען	געפֿינען	VERB	_	_	0	root	_	Translit=gefunen|LTranslit=gefinen
 5	לײַטזעליקייט	לײַטזעליקייט	NOUN	_	_	4	obj	_	Translit=laytzelikeyt|LTranslit=laytzelikeyt
@@ -11982,9 +11990,9 @@
 3-4	נישטאָ	_	_	_	_	_	_	_	Translit=nishto
 3	נישט	נישט	PART	_	_	4	advmod	_	Translit=nisht|LTranslit=nisht
 4	דאָ	דאָ	ADV	_	_	0	root	_	Translit=do|LTranslit=do
-5	קיין	קײַן	DET	_	_	6	det	_	Translit=keyn|LTranslit=keyn
+5	קיין	קיין	DET	_	_	6	det	_	Translit=keyn|LTranslit=keyn
 6	זאַך	זאַך	NOUN	_	_	4	nsubj	_	Translit=zakh|LTranslit=zakh
-7	וויכטיקערע	וויכטיקער	ADJ	_	_	6	acl	_	Translit=vikhtikere|LTranslit=vikhtiker
+7	וויכטיקערע	וויכטיק	ADJ	_	_	6	acl	_	Translit=vikhtikere|LTranslit=vikhtik
 8	ווי	ווי	SCONJ	_	_	9	case	_	Translit=vi|LTranslit=vi
 9	חבֿרשאַפֿט	חבֿרשאַפֿט	NOUN	_	_	7	obl	_	SpaceAfter=No|Translit=khavershaft|LTranslit=khavershaft
 10	.	.	PUNCT	_	_	7	punct	_	Translit=.|LTranslit=.
@@ -12104,21 +12112,21 @@
 
 # sent_id = tatoeba_2221
 # text = איך האב געזעהן, אז זי האט עפיס אין זיין געטראנק געלייגט.
-# translit = ikh hab gezehn, az zi hat efis in zeyn getrank geleygt.
+# translit = ikh hob gezehn, az zi hot epes in zayn getrank geleygt.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = I saw her spike his drink.
 1	איך	איך	PRON	_	_	3	nsubj	_	Translit=ikh|LTranslit=ikh
-2	האב	האָבן	AUX	_	_	3	aux	_	Translit=hab|LTranslit=hobn
+2	האב	האָבן	AUX	_	_	3	aux	_	Translit=hob|LTranslit=hobn
 3	געזעהן	געזעהן	VERB	_	_	0	root	_	SpaceAfter=No|Translit=gezehn|LTranslit=gezehn
 4	,	,	PUNCT	_	_	12	punct	_	Translit=,|LTranslit=,
 5	אז	אז	SCONJ	_	_	12	mark	_	Translit=az|LTranslit=az
 6	זי	זי	PRON	_	_	12	nsubj	_	Translit=zi|LTranslit=zi
-7	האט	האָבן	AUX	_	_	12	aux	_	Translit=hat|LTranslit=hobn
-8	עפיס	עפּעס	PRON	_	_	12	obj	_	Translit=efis|LTranslit=epes
+7	האט	האָבן	AUX	_	_	12	aux	_	Translit=hot|LTranslit=hobn
+8	עפיס	עפּעס	PRON	_	_	12	obj	_	Translit=epes|LTranslit=epes
 9	אין	אין	ADP	_	_	11	case	_	Translit=in|LTranslit=in
-10	זיין	זײַן	DET	_	_	11	det:poss	_	Translit=zeyn|LTranslit=zayn
+10	זיין	זײַן	DET	_	_	11	det:poss	_	Translit=zayn|LTranslit=zayn
 11	געטראנק	געטראַנק	NOUN	_	_	12	obl	_	Translit=getrank|LTranslit=getrank
 12	געלייגט	לייגן	VERB	_	_	3	ccomp	_	SpaceAfter=No|Translit=geleygt|LTranslit=leygn
 13	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
@@ -12206,7 +12214,7 @@
 2	פּריידיקט	פּריידיקן	VERB	_	_	0	root	_	Translit=preydikt|LTranslit=preydikn
 3	דרײַ	דרײַ	NUM	_	_	5	nummod	_	Translit=dray|LTranslit=dray
 4	גרונטיקע	גרונטיק	ADJ	_	_	5	amod	_	Translit=gruntike|LTranslit=gruntik
-5	מעלות	מעלהת	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=mayles|LTranslit=mayles
+5	מעלות	מעלה	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=mayles|LTranslit=mayle
 6	:	:	PUNCT	_	_	8	punct	_	Translit=:|LTranslit=:
 7	גוטע	גוט	ADJ	_	_	8	amod	_	Translit=gute|LTranslit=gut
 8	געדאַנקען	געדאַנק	NOUN	_	_	5	appos	_	SpaceAfter=No|Translit=gedanken|LTranslit=gedank
@@ -12285,7 +12293,7 @@
 2	זענען	זײַן	AUX	_	_	5	cop	_	Translit=zenen|LTranslit=zayn
 3	זײער	זײער	ADV	_	_	4	advmod	_	Translit=zeyer|LTranslit=zeyer
 4	חשובֿע	חשובֿ	ADJ	_	_	5	amod	_	Translit=khosheve|LTranslit=khoshev
-5	לײַט	לײַען	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=layt|LTranslit=layen
+5	לײַט	לײַט	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=layt|LTranslit=layt
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2233
@@ -12426,7 +12434,7 @@
 1	טאָם	טאָם	PROPN	_	_	2	nsubj	_	Translit=tom|LTranslit=tom
 2	טרינקט	טרינקען	VERB	_	_	0	root	_	Translit=trinkt|LTranslit=trinken
 3	נישט	נישט	PART	_	_	2	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	וואָדקע	וואָדקע	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=vodke|LTranslit=vodke
 6	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
@@ -12460,7 +12468,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Samaritans and Jews did not get along in ancient times.
-1	שומרונים	שומרון	PROPN	_	_	6	nsubj	_	Translit=shumrunim|LTranslit=shumrun
+1	שומרונים	שומרוני	NOUN	_	_	6	nsubj	_	Translit=shumrunim|LTranslit=shumruni
 2	און	און	CCONJ	_	_	3	cc	_	Translit=un|LTranslit=un
 3	ייִדן	ייִד	NOUN	_	_	1	conj	_	Translit=yidn|LTranslit=yid
 4	זענען	זײַן	AUX	_	_	6	aux	_	Translit=zenen|LTranslit=zayn
@@ -12544,16 +12552,16 @@
 
 # sent_id = tatoeba_2250
 # text = מיר דאַרפֿן פּראָטעזשירן אַן איין־מלוכהשע לייזונג אין ארץ־ישׂראל.
-# translit = mir darfn protezhirn an eyn-melukheshe leyzung in erts-yisroel.
+# translit = mir darfn protezhirn an eyn-melukhishe leyzung in erts-yisroel.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
-# text_en = We need to promote a one-state solution in Palestine.
+# text_en = We need to promote a one-state solution in Israel.
 1	מיר	מיר	PRON	_	_	3	nsubj	_	Translit=mir|LTranslit=mir
 2	דאַרפֿן	דאַרפֿן	AUX	_	_	3	aux	_	Translit=darfn|LTranslit=darfn
 3	פּראָטעזשירן	פּראָטעזשירן	VERB	_	_	0	root	_	Translit=protezhirn|LTranslit=protezhirn
 4	אַן	אַ	DET	_	_	6	det	_	Translit=an|LTranslit=a
-5	איין־מלוכהשע	איין־מלוכה	ADJ	_	_	6	amod	_	Translit=eyn-melukheshe|LTranslit=eyn-melukhe
+5	איין־מלוכהשע	איין־מלוכהש	ADJ	_	_	6	amod	_	Translit=eyn-melukhishe|LTranslit=eyn-melukhish
 6	לייזונג	לייזונג	NOUN	_	_	3	obj	_	Translit=leyzung|LTranslit=leyzung
 7	אין	אין	ADP	_	_	8	case	_	Translit=in|LTranslit=in
 8	ארץ־ישׂראל	ארץ־ישׂראל	PROPN	_	_	6	nmod	_	SpaceAfter=No|Translit=erts-yisroel|LTranslit=erts-yisroel
@@ -12715,14 +12723,14 @@
 # text_en = If Tom jumped off a bridge, would you do it, too?
 1	ווען	ווען	SCONJ	_	_	4	mark	_	Translit=ven|LTranslit=ven
 2	טאָם	טאָם	PROPN	_	_	4	nsubj	_	Translit=tom|LTranslit=tom
-3	וואָלט	װאָלט	AUX	_	_	4	aux	_	Translit=volt|LTranslit=volt-
+3	וואָלט	װאָלט	AUX	_	_	4	aux	_	Translit=volt|LTranslit=volt
 4	אָפּגעשפּרונגען	אָפּשפּרינגען	VERB	_	_	11	advcl	_	Translit=opgeshprungen|LTranslit=opshpringen
 5	פֿון	פֿון	ADP	_	_	7	case	_	Translit=fun|LTranslit=fun
 6	אַ	אַ	DET	_	_	7	det	_	Translit=a|LTranslit=a
 7	בריק	בריק	NOUN	_	_	4	obl	_	SpaceAfter=No|Translit=brik|LTranslit=brik
 8	,	,	PUNCT	_	_	4	punct	_	Translit=,|LTranslit=,
 9-10	וואָלטסטו	_	_	_	_	_	_	_	Translit=voltstu
-9	וואָלטסט	װאָלט	AUX	_	_	11	aux	_	Translit=voltst|LTranslit=volt-
+9	וואָלטסט	װאָלט	AUX	_	_	11	aux	_	Translit=voltst|LTranslit=volt
 10	דו	דו	PRON	_	_	11	nsubj	_	Translit=du|LTranslit=du
 11	געמאַכט	מאַכן	VERB	_	_	0	root	_	Translit=gemakht|LTranslit=makhn
 12	אויך	אויך	ADV	_	_	11	advmod	_	Translit=oykh|LTranslit=oykh
@@ -12857,15 +12865,15 @@
 8	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2271
-# text = אַ גלאָז קאַֹװע האָט גרינגער געמאַכט מײַן קאָפּװײטיק.
-# translit = a gloz kaove hot gringer gemakht mayn kopveytik.
+# text = אַ גלאָז קאַװע האָט גרינגער געמאַכט מײַן קאָפּװײטיק.
+# translit = a gloz kave hot gringer gemakht mayn kopveytik.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = A cup of coffee relieved me of my headache.
 1	אַ	אַ	DET	_	_	2	det	_	Translit=a|LTranslit=a
 2	גלאָז	גלאָז	NOUN	_	_	6	nsubj	_	Translit=gloz|LTranslit=gloz
-3	קאַֹװע	קאַווע	NOUN	_	Typo=Yes	2	nmod	_	Translit=kaove|LTranslit=kave
+3	קאַװע	קאַווע	NOUN	_	_	2	nmod	_	Translit=kave|LTranslit=kave|Typo=Yes
 4	האָט	האָבן	AUX	_	_	6	aux	_	Translit=hot|LTranslit=hobn
 5	גרינגער	גרינג	ADJ	_	_	6	xcomp	_	Translit=gringer|LTranslit=gring
 6	געמאַכט	מאַכן	VERB	_	_	0	root	_	Translit=gemakht|LTranslit=makhn
@@ -12985,7 +12993,7 @@
 3	בוך	בוך	NOUN	_	_	1	obj	_	Translit=bukh|LTranslit=bukh
 4	און	און	CCONJ	_	_	5	cc	_	Translit=un|LTranslit=un
 5	לייען	לייענען	VERB	_	_	1	conj	_	Translit=leyen|LTranslit=leyenen
-6	אים	עס	PRON	_	_	5	obj	_	SpaceAfter=No|Translit=im|LTranslit=es
+6	אים	ער	PRON	_	_	5	obj	_	SpaceAfter=No|Translit=im|LTranslit=er
 7	.	.	PUNCT	_	_	1	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2280
@@ -13004,12 +13012,12 @@
 
 # sent_id = tatoeba_2281
 # text = זאג מיר, אוואו זי וואוינט.
-# translit = zag mir, avu zi voynt.
+# translit = zog mir, avu zi voynt.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Tell me where she lives.
-1	זאג	זאגן	VERB	_	_	0	root	_	Translit=zag|LTranslit=zagn
+1	זאג	זאגן	VERB	_	_	0	root	_	Translit=zog|LTranslit=zogn
 2	מיר	מיר	PRON	_	_	1	obl:arg	_	SpaceAfter=No|Translit=mir|LTranslit=mir
 3	,	,	PUNCT	_	_	6	punct	_	Translit=,|LTranslit=,
 4	אוואו	אוואו	ADV	_	_	6	advmod	_	Translit=avu|LTranslit=avu
@@ -13042,7 +13050,7 @@
 
 # sent_id = tatoeba_2283
 # text = און איר וועט מיר זײַן אַ קיניגרײַך פֿון כּהנים, און אַ הייליק פֿאָלק.
-# translit = un ir vet mir zayn a kinigraykh fun koynem, un a heylik folk.
+# translit = un ir vet mir zayn a kinigraykh fun kohanem, un a heylik folk.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -13055,7 +13063,7 @@
 6	אַ	אַ	DET	_	_	7	det	_	Translit=a|LTranslit=a
 7	קיניגרײַך	קיניגרײַך	NOUN	_	_	0	root	_	Translit=kinigraykh|LTranslit=kinigraykh
 8	פֿון	פֿון	ADP	_	_	9	case	_	Translit=fun|LTranslit=fun
-9	כּהנים	כּהן	NOUN	_	_	7	nmod	_	SpaceAfter=No|Translit=koynem|LTranslit=koyen
+9	כּהנים	כּהן	NOUN	_	_	7	nmod	_	SpaceAfter=No|Translit=kohanem|LTranslit=koyen
 10	,	,	PUNCT	_	_	14	punct	_	Translit=,|LTranslit=,
 11	און	און	CCONJ	_	_	14	cc	_	Translit=un|LTranslit=un
 12	אַ	אַ	DET	_	_	14	det	_	Translit=a|LTranslit=a
@@ -13065,7 +13073,7 @@
 
 # sent_id = tatoeba_2284
 # text = די ייִדישקייט איז אַ שבֿט־רעליגיע.
-# translit = di yidishkeyt iz a shevt-religye.
+# translit = di yidishkeyt iz a sheyvet-religye.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -13074,7 +13082,7 @@
 2	ייִדישקייט	ייִדישקייט	NOUN	_	_	5	nsubj	_	Translit=yidishkeyt|LTranslit=yidishkeyt
 3	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 4	אַ	אַ	DET	_	_	5	det	_	Translit=a|LTranslit=a
-5	שבֿט־רעליגיע	שבֿט־רעליגיע	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=shevt-religye|LTranslit=shevt-religye
+5	שבֿט־רעליגיע	שבֿט־רעליגיע	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=sheyvet-religye|LTranslit=sheyvet-religye
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2285
@@ -13214,7 +13222,7 @@
 1	טאָם	טאָם	PROPN	_	_	2	nsubj	_	Translit=tom|LTranslit=tom
 2	טרינקט	טרינקען	VERB	_	_	0	root	_	Translit=trinkt|LTranslit=trinken
 3	נישט	נישט	PART	_	_	2	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	טיי	טיי	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=tey|LTranslit=tey
 6	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
@@ -13283,7 +13291,7 @@
 # text_en = We get dreams for free.
 1	מיר	מיר	PRON	_	_	2	nsubj	_	Translit=mir|LTranslit=mir
 2	באַקומען	באַקומען	VERB	_	_	0	root	_	Translit=bakumen|LTranslit=bakumen
-3	חלומות	חלומות	NOUN	_	_	2	obj	_	Translit=khaloymes|LTranslit=khaloymes
+3	חלומות	חלום	NOUN	_	_	2	obj	_	Translit=khaloymes|LTranslit=kholem
 4	אומזיסט	אומזיסט	ADV	_	_	2	advmod	_	SpaceAfter=No|Translit=umzist|LTranslit=umzist
 5	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
@@ -13306,14 +13314,14 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Swiss and German people don't speak the same German.
-1	שווייצער	שװײצער	PROPN	_	_	4	nsubj	_	Translit=shveytser|LTranslit=shveytser
+1	שווייצער	שװײצער	NOUN	_	_	4	nsubj	_	Translit=shveytser|LTranslit=shveytser
 2	און	און	CCONJ	_	_	3	cc	_	Translit=un|LTranslit=un
-3	דײַטשע	דײַטש	PROPN	_	_	1	conj	_	Translit=daytshe|LTranslit=daytsh
+3	דײַטשע	דײַטש	NOUN	_	_	1	conj	_	Translit=daytshe|LTranslit=daytsh
 4	רעדן	רעדן	VERB	_	_	0	root	_	Translit=redn|LTranslit=redn
 5	נישט	נישט	PART	_	_	4	advmod	_	Translit=nisht|LTranslit=nisht
 6	דאָס	דער	DET	_	_	8	det	_	Translit=dos|LTranslit=der
 7	זעלבע	זעלב	ADJ	_	_	8	amod	_	Translit=zelbe|LTranslit=zelb
-8	דײַטש	דײַטש	NOUN	_	_	4	obj	_	SpaceAfter=No|Translit=daytsh|LTranslit=daytsh
+8	דײַטש	דײַטש	PROPN	_	_	4	obj	_	SpaceAfter=No|Translit=daytsh|LTranslit=daytsh
 9	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2301
@@ -13324,7 +13332,7 @@
 # genre = grammar-examples/learner-essays
 # text_en = The cup is black and white.
 1	דאָס	דער	DET	_	_	2	det	_	Translit=dos|LTranslit=der
-2	טעפּל	טאָפּ	NOUN	_	_	4	nsubj	_	Translit=tepl|LTranslit=top
+2	טעפּל	טעפּל	NOUN	_	_	4	nsubj	_	Translit=tepl|LTranslit=tepl
 3	איז	זײַן	AUX	_	_	4	cop	_	Translit=iz|LTranslit=zayn
 4	שוואַרץ	שוואַרץ	ADJ	_	_	0	root	_	Translit=shvarts|LTranslit=shvarts
 5	און	און	CCONJ	_	_	6	cc	_	Translit=un|LTranslit=un
@@ -13404,7 +13412,7 @@
 # text_en = She will see him this evening.
 1	זי	זי	PRON	_	_	6	nsubj	_	Translit=zi|LTranslit=zi
 2	וועט	װעלן	AUX	_	_	6	aux	_	Translit=vet|LTranslit=veln
-3	אים	עס	PRON	_	_	6	obj	_	Translit=im|LTranslit=es
+3	אים	ער	PRON	_	_	6	obj	_	Translit=im|LTranslit=er
 4	הײַנט	הײַנט	ADV	_	_	5	advmod	_	Translit=haynt|LTranslit=haynt
 5	אָוונט	אָוונט	NOUN	_	_	6	obl	_	Translit=ovnt|LTranslit=ovnt
 6	זען	זען	VERB	_	_	0	root	_	SpaceAfter=No|Translit=zen|LTranslit=zen
@@ -13500,7 +13508,7 @@
 # text_en = Don't be a fool.
 1	זײַ	זײַן	AUX	_	_	4	cop	_	Translit=zay|LTranslit=zayn
 2	נישט	נישט	PART	_	_	4	advmod	_	Translit=nisht|LTranslit=nisht
-3	קיין	קײַן	DET	_	_	4	det	_	Translit=keyn|LTranslit=keyn
+3	קיין	קיין	DET	_	_	4	det	_	Translit=keyn|LTranslit=keyn
 4	נאַר	נאַר	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=nar|LTranslit=nar
 5	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
 
@@ -13638,7 +13646,7 @@
 # text_en = She put him in his place.
 1	זי	זי	PRON	_	_	4	nsubj	_	Translit=zi|LTranslit=zi
 2	האָט	האָבן	AUX	_	_	4	aux	_	Translit=hot|LTranslit=hobn
-3	אים	עס	PRON	_	_	4	obj	_	Translit=im|LTranslit=es
+3	אים	ער	PRON	_	_	4	obj	_	Translit=im|LTranslit=er
 4	געשטעלט	שטעלן	VERB	_	_	0	root	_	Translit=geshtelt|LTranslit=shteln
 5	אין	אין	ADP	_	_	6	case	_	Translit=in|LTranslit=in
 6	ביוש	ביוש	NOUN	_	_	4	obl	_	SpaceAfter=No|Translit=biyesh|LTranslit=biyesh
@@ -13735,7 +13743,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = My friends don't believe I'm a millionaire.
-1	מײַנע	מײַנע	DET	_	_	2	det:poss	_	Translit=mayne|LTranslit=mayne
+1	מײַנע	מײַן	DET	_	_	2	det:poss	_	Translit=mayne|LTranslit=mayn
 2	חבֿרטעס	חבֿרטע	NOUN	_	_	3	nsubj	_	Translit=khavertes|LTranslit=khaverte
 3	גלייבן	גלייבן	VERB	_	_	0	root	_	Translit=gleybn|LTranslit=gleybn
 4	נישט	נישט	PART	_	_	3	advmod	_	SpaceAfter=No|Translit=nisht|LTranslit=nisht
@@ -13783,7 +13791,7 @@
 1	טאָם	טאָם	PROPN	_	_	5	nsubj	_	Translit=tom|LTranslit=tom
 2	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 3	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	ייִד	ייִד	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=yid|LTranslit=yid
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
@@ -13797,20 +13805,20 @@
 1	זי	זי	PRON	_	_	5	nsubj	_	Translit=zi|LTranslit=zi
 2	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 3	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	ייִד	ייִד	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=yid|LTranslit=yid
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2334
 # text = זײ זענען גנבֿים.
-# translit = zey zenen ganéyvim.
+# translit = zey zenen ganovim.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = They're thieves.
 1	זײ	זײ	PRON	_	_	3	nsubj	_	Translit=zey|LTranslit=zey
 2	זענען	זײַן	AUX	_	_	3	cop	_	Translit=zenen|LTranslit=zayn
-3	גנבֿים	גנבֿ	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=ganéyvim|LTranslit=ganef
+3	גנבֿים	גנבֿ	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=ganovim|LTranslit=ganef
 4	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2335
@@ -13820,15 +13828,16 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Without language, there would be no thoughts.
+# flagged = grammar
 1	אָן	אָן	ADP	_	_	2	case	_	Translit=on|LTranslit=on
 2	שפּראַך	שפּראַך	NOUN	_	_	6	obl	_	Translit=shprakh|LTranslit=shprakh
-3	וואָלט	װאָלט	AUX	_	_	6	aux	_	Translit=volt|LTranslit=volt-
+3	וואָלט	װאָלט	AUX	_	_	6	aux	_	Translit=volt|LTranslit=volt
 4	עס	עס	PRON	_	_	6	expl	_	Translit=es|LTranslit=es
 5-6	נישטאָ	_	_	_	_	_	_	_	Translit=nishto
 5	נישט	נישט	PART	_	_	6	advmod	_	Translit=nisht|LTranslit=nisht
 6	דאָ	דאָ	ADV	_	_	0	root	_	Translit=do|LTranslit=do
 7	געווען	זײַן	AUX	_	_	6	cop	_	Translit=geven|LTranslit=zayn
-8	קיין	קײַן	DET	_	_	9	det	_	Translit=keyn|LTranslit=keyn
+8	קיין	קיין	DET	_	_	9	det	_	Translit=keyn|LTranslit=keyn
 9	געדאַנקען	געדאַנק	NOUN	_	_	6	nsubj	_	SpaceAfter=No|Translit=gedanken|LTranslit=gedank
 10	.	.	PUNCT	_	_	6	punct	_	Translit=.|LTranslit=.
 
@@ -14007,7 +14016,7 @@
 1	אָשר	אָשר	PROPN	_	_	5	nsubj	_	Translit=osher|LTranslit=osher
 2	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
 3	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	ייִד	ייִד	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=yid|LTranslit=yid
 6	,	,	PUNCT	_	_	9	punct	_	Translit=,|LTranslit=,
 7	נאָר	נאָר	CCONJ	_	_	9	cc	_	Translit=nor|LTranslit=nor
@@ -14017,7 +14026,7 @@
 
 # sent_id = tatoeba_2348
 # text = טאָם און מערי זענען דם־שׂונאים.
-# translit = tom un meri zenen dam-sunem.
+# translit = tom un meri zenen dam-sonem.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -14026,7 +14035,7 @@
 2	און	און	CCONJ	_	_	3	cc	_	Translit=un|LTranslit=un
 3	מערי	מערי	PROPN	_	_	1	conj	_	Translit=meri|LTranslit=meri
 4	זענען	זײַן	AUX	_	_	5	cop	_	Translit=zenen|LTranslit=zayn
-5	דם־שׂונאים	דם־שׂונא	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=dam-sunem|LTranslit=dam-sune
+5	דם־שׂונאים	דם־שׂונא	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=dam-sonem|LTranslit=dam-soyne
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2349
@@ -14076,6 +14085,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = I've wanted this car.
+# flagged = grammar
 1	איך	איך	PRON	_	_	3	nsubj	_	Translit=ikh|LTranslit=ikh
 2	האָב	האָבן	AUX	_	_	3	aux	_	Translit=hob|LTranslit=hobn
 3	געוואָלט	וועלן	VERB	_	_	0	root	_	Translit=gevolt|LTranslit=veln
@@ -14548,9 +14558,9 @@
 8	,	,	PUNCT	_	_	12	punct	_	Translit=,|LTranslit=,
 9	אַז	אַז	SCONJ	_	_	12	mark	_	Translit=az|LTranslit=az
 10	זי	זי	PRON	_	_	12	nsubj	_	Translit=zi|LTranslit=zi
-11	וואָלט	װאָלט	AUX	_	_	12	aux	_	Translit=volt|LTranslit=volt-
+11	וואָלט	װאָלט	AUX	_	_	12	aux	_	Translit=volt|LTranslit=volt
 12	צעלאָזט	צעלאָזן	VERB	_	_	7	advcl	_	Translit=tselozt|LTranslit=tselozn
-13	בלײַ	בלײַען	NOUN	_	_	12	obj	_	SpaceAfter=No|Translit=blay|LTranslit=blayen
+13	בלײַ	בלײַ	NOUN	_	_	12	obj	_	SpaceAfter=No|Translit=blay|LTranslit=blay
 14	.	.	PUNCT	_	_	7	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2385
@@ -14603,7 +14613,7 @@
 
 # sent_id = tatoeba_2388
 # text = ווען מערי איז אריינגעקומען אינעם צימער, דזשעק האט פלוצלינג אפגעשטעלט רעדן.
-# translit = ven meri iz areyngekumen inem tsimer, dzhek hat plutsling afgeshtelt redn.
+# translit = ven meri iz arayngekumen inem tsimer, dzhek hot plutsling afgeshtelt redn.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -14611,14 +14621,14 @@
 1	ווען	ווען	SCONJ	_	_	4	mark	_	Translit=ven|LTranslit=ven
 2	מערי	מערי	PROPN	_	_	4	nsubj	_	Translit=meri|LTranslit=meri
 3	איז	זײַן	AUX	_	_	4	aux	_	Translit=iz|LTranslit=zayn
-4	אריינגעקומען	אריינקומען	VERB	_	_	12	advcl	_	Translit=areyngekumen|LTranslit=areynkumen
+4	אריינגעקומען	אריינקומען	VERB	_	_	12	advcl	_	Translit=arayngekumen|LTranslit=araynkumen
 5-6	אינעם	_	_	_	_	_	_	_	Translit=inem
 5	אין	אין	ADP	_	_	7	case	_	Translit=in|LTranslit=in
 6	דעם	דער	DET	_	_	7	det	_	Translit=dem|LTranslit=der
 7	צימער	צימער	NOUN	_	_	4	obl	_	SpaceAfter=No|Translit=tsimer|LTranslit=tsimer
 8	,	,	PUNCT	_	_	4	punct	_	Translit=,|LTranslit=,
 9	דזשעק	דזשעק	PROPN	_	_	12	nsubj	_	Translit=dzhek|LTranslit=dzhek
-10	האט	האָבן	AUX	_	_	12	aux	_	Translit=hat|LTranslit=hobn
+10	האט	האָבן	AUX	_	_	12	aux	_	Translit=hot|LTranslit=hobn
 11	פלוצלינג	פלוצלינג	ADV	_	_	12	advmod	_	Translit=plutsling|LTranslit=plutsling
 12	אפגעשטעלט	אפֿשטעלן	VERB	_	_	0	root	_	Translit=afgeshtelt|LTranslit=afshteln
 13	רעדן	רעדן	VERB	_	_	12	xcomp	_	SpaceAfter=No|Translit=redn|LTranslit=redn
@@ -14632,7 +14642,7 @@
 # genre = grammar-examples/learner-essays
 # text_en = The boy complained of a headache.
 1	דער	דער	DET	_	_	2	det	_	Translit=der|LTranslit=der
-2	ײִנגל	יונג	NOUN	_	_	4	nsubj	_	Translit=yingl|LTranslit=yung
+2	ײִנגל	ײִנגל	NOUN	_	_	4	nsubj	_	Translit=yingl|LTranslit=yingl
 3	האָט	האָבן	AUX	_	_	4	aux	_	Translit=hot|LTranslit=hobn
 4	געקלאָגט	קלאָגן	VERB	_	_	0	root	_	Translit=geklogt|LTranslit=klogn
 5	אַז	אַז	SCONJ	_	_	7	mark	_	Translit=az|LTranslit=az
@@ -14666,7 +14676,7 @@
 15	בין	זײַן	AUX	_	_	19	aux	_	Translit=bin|LTranslit=zayn
 16	נישט	נישט	PART	_	_	19	advmod	_	Translit=nisht|LTranslit=nisht
 17	געווען	זײַן	AUX	_	_	19	cop	_	Translit=geven|LTranslit=zayn
-18	קיין	קײַן	DET	_	_	19	det	_	Translit=keyn|LTranslit=keyn
+18	קיין	קיין	DET	_	_	19	det	_	Translit=keyn|LTranslit=keyn
 19	קאָמוניסט	קאָמוניסט	NOUN	_	_	11	advcl	_	SpaceAfter=No|Translit=komunist|LTranslit=komunist
 20	.	.	PUNCT	_	_	11	punct	_	Translit=.|LTranslit=.
 
@@ -14816,7 +14826,7 @@
 
 # sent_id = tatoeba_2400
 # text = מײַן נאָמען פֿאַרבינדט מיך מיט מײַנע אָבֿות.
-# translit = mayn nomen farbindt mikh mit mayne aves.
+# translit = mayn nomen farbindt mikh mit mayne oves.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -14826,8 +14836,8 @@
 3	פֿאַרבינדט	פֿאַרבינדן	VERB	_	_	0	root	_	Translit=farbindt|LTranslit=farbindn
 4	מיך	איך	PRON	_	_	3	obj	_	Translit=mikh|LTranslit=ikh
 5	מיט	מיט	ADP	_	_	7	case	_	Translit=mit|LTranslit=mit
-6	מײַנע	מײַנע	DET	_	_	7	det:poss	_	Translit=mayne|LTranslit=mayne
-7	אָבֿות	אָבֿ	NOUN	_	_	3	obl	_	SpaceAfter=No|Translit=aves|LTranslit=ov
+6	מײַנע	מײַן	DET	_	_	7	det:poss	_	Translit=mayne|LTranslit=mayn
+7	אָבֿות	אָבֿ	NOUN	_	_	3	obl	_	SpaceAfter=No|Translit=oves|LTranslit=ov
 8	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2401
@@ -15056,7 +15066,7 @@
 
 # sent_id = tatoeba_2416
 # text = יאָשקע האָט געזאָגט אַז משה־רבינו האָט געשריבן װעגן אים.
-# translit = yoshke hot gezogt az moyshe-rabeyne hot geshribn vegn im.
+# translit = yoshke hot gezogt az moyshe-rabeynu hot geshribn vegn im.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
@@ -15065,7 +15075,7 @@
 2	האָט	האָבן	AUX	_	_	3	aux	_	Translit=hot|LTranslit=hobn
 3	געזאָגט	זאָגן	VERB	_	_	0	root	_	Translit=gezogt|LTranslit=zogn
 4	אַז	אַז	SCONJ	_	_	7	mark	_	Translit=az|LTranslit=az
-5	משה־רבינו	משה־רבינה	PROPN	_	_	7	nsubj	_	Translit=moyshe-rabeyne|LTranslit=moyshe-rebeyne
+5	משה־רבינו	משה־רבינו	PROPN	_	_	7	nsubj	_	Translit=moyshe-rabeynu|LTranslit=moyshe-rabeynu
 6	האָט	האָבן	AUX	_	_	7	aux	_	Translit=hot|LTranslit=hobn
 7	געשריבן	שרײַבן	VERB	_	_	3	advcl	_	Translit=geshribn|LTranslit=shraybn
 8	װעגן	װעגן	ADP	_	_	9	case	_	Translit=vegn|LTranslit=vegn
@@ -15074,20 +15084,20 @@
 
 # sent_id = tatoeba_2417
 # text = שומרונים זענען נישט קיין ייִדן, אָבער יאָ בני־ישׂראל.
-# translit = shumrunim zenen nisht keyn yidn, ober yo bene-yisróel.
+# translit = shumrunim zenen nisht keyn yidn, ober yo beney-yisroel.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Samaritans are not Jewish, but they are Israelites.
-1	שומרונים	שומרון	NOUN	_	_	5	nsubj	_	Translit=shumrunim|LTranslit=shumrun
+1	שומרונים	שומרוני	NOUN	_	_	5	nsubj	_	Translit=shumrunim|LTranslit=shumruni
 2	זענען	זײַן	AUX	_	_	5	cop	_	Translit=zenen|LTranslit=zayn
 3	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-4	קיין	קײַן	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
+4	קיין	קיין	DET	_	_	5	det	_	Translit=keyn|LTranslit=keyn
 5	ייִדן	ייִד	NOUN	_	_	0	root	_	SpaceAfter=No|Translit=yidn|LTranslit=yid
 6	,	,	PUNCT	_	_	9	punct	_	Translit=,|LTranslit=,
 7	אָבער	אָבער	CCONJ	_	_	9	cc	_	Translit=ober|LTranslit=ober
 8	יאָ	יאָ	ADV	_	_	9	advmod	_	Translit=yo|LTranslit=yo
-9	בני־ישׂראל	בן־ישׂראל	NOUN	_	_	5	conj	_	SpaceAfter=No|Translit=bene-yisróel|LTranslit=ben-yisróel
+9	בני־ישׂראל	בן־ישׂראל	NOUN	_	_	5	conj	_	SpaceAfter=No|Translit=beney-yisroel|LTranslit=ben-yisroel
 10	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_2418
@@ -15108,12 +15118,12 @@
 
 # sent_id = tatoeba_2419
 # text = מאיר לענסקי און באַגזי סיגל זענען געווען באַקאַנטע ייִדישע גענגסטערס.
-# translit = mir lenski un bagzi sigl zenen geven bakante yidishe gengsters.
+# translit = mayr lenski un bagzi sigl zenen geven bakante yidishe gengsters.
 # rtl = yes
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Meyer Lansky and Bugsy Siegel were famous Jewish gangsters.
-1	מאיר	מאיר	PROPN	_	_	10	nsubj	_	Translit=mir|LTranslit=mir
+1	מאיר	מאיר	PROPN	_	_	10	nsubj	_	Translit=mayr|LTranslit=mayr
 2	לענסקי	לענסקי	PROPN	_	_	1	flat:name	_	Translit=lenski|LTranslit=lenski
 3	און	און	CCONJ	_	_	4	cc	_	Translit=un|LTranslit=un
 4	באַגזי	באַגזי	PROPN	_	_	1	conj	_	Translit=bagzi|LTranslit=bagzi
@@ -15518,14 +15528,14 @@
 12	דאָזיקע	דאָזיק	DET	_	_	14	det	_	Translit=dozike|LTranslit=dozik
 13	גרױסע	גרויס	ADJ	_	_	14	amod	_	Translit=groyse|LTranslit=groys
 14	זעונג	זעונג	NOUN	_	_	10	obj	_	SpaceAfter=No|Translit=zeung|LTranslit=zeung
-15	,	,	PUNCT	_	_	20	punct	_	Translit=,|LTranslit=,
+15	,	,	PUNCT	_	_	22	punct	_	Translit=,|LTranslit=,
 16	פֿאַר	פֿאַר	ADP	_	_	17	case	_	Translit=far|LTranslit=far
-17	װאָס	װאָס	PRON	_	_	20	obl	_	Translit=vos|LTranslit=vos
+17	װאָס	װאָס	PRON	_	_	22	obl	_	Translit=vos|LTranslit=vos
 18	דער	דער	DET	_	_	19	det	_	Translit=der|LTranslit=der
-19	דאָרן	דאָר	NOUN	_	_	20	nsubj	_	Translit=dorn|LTranslit=dor
-20	װערט	װערן	VERB	_	_	10	parataxis	_	Translit=vert|LTranslit=vern
-21	ניט	ניט	PART	_	_	20	advmod	_	Translit=nit|LTranslit=nit
-22	פֿאַרברענט	פֿאַרברענען	ADJ	_	_	20	xcomp	_	SpaceAfter=No|Translit=farbrent|LTranslit=farbrenen
+19	דאָרן	דאָרן	NOUN	_	_	22	nsubj	_	Translit=dorn|LTranslit=dorn
+20	װערט	װערן	AUX	_	_	22	aux	_	Translit=vert|LTranslit=vern
+21	ניט	ניט	PART	_	_	22	advmod	_	Translit=nit|LTranslit=nit
+22	פֿאַרברענט	פֿאַרברענען	VERB	_	_	10	parataxis	_	SpaceAfter=No|Translit=farbrent|LTranslit=farbrenen
 23	.	.	PUNCT	_	_	8	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_exodus_56
@@ -15602,15 +15612,15 @@
 4	:	:	PUNCT	_	_	7	punct	_	Translit=:|LTranslit=:
 5	זאָלסט	זאָלן	AUX	_	_	7	aux	_	Translit=zolst|LTranslit=zoln
 6	ניט	ניט	PART	_	_	7	advmod	_	Translit=nit|LTranslit=nit
-7	גענענען	נענען	VERB	_	_	3	ccomp	_	Translit=genenen|LTranslit=nenen
+7	גענענען	גענענען	VERB	_	_	3	ccomp	_	Translit=genenen|LTranslit=genenen
 8	אַהער	אַהער	ADV	_	_	7	advmod	_	SpaceAfter=No|Translit=aher|LTranslit=aher
 9	;	;	PUNCT	_	_	10	punct	_	Translit=;|LTranslit=;
 10	טו	טאָן	VERB	_	_	7	parataxis	_	Translit=tu|LTranslit=ton
 11	אױס	אױס	ADP	_	_	10	compound:prt	_	Translit=oys|LTranslit=oys
-12	דײַנע	דײַן	DET	_	_	13	det	_	Translit=dayne|LTranslit=dayn
+12	דײַנע	דײַן	DET	_	_	13	det:poss	_	Translit=dayne|LTranslit=dayn
 13	שיך	שוך	NOUN	_	_	10	obj	_	Translit=shikh|LTranslit=shukh
 14	פֿון	פֿון	ADP	_	_	16	case	_	Translit=fun|LTranslit=fun
-15	דײַנע	דײַן	DET	_	_	16	det	_	Translit=dayne|LTranslit=dayn
+15	דײַנע	דײַן	DET	_	_	16	det:poss	_	Translit=dayne|LTranslit=dayn
 16	פיס	פֿוס	NOUN	_	_	10	obl	_	SpaceAfter=No|Translit=fis|LTranslit=fus
 17	,	,	PUNCT	_	_	30	punct	_	Translit=,|LTranslit=,
 18	װאָרום	װאָרום	SCONJ	_	_	30	mark	_	Translit=vorum|LTranslit=vorum
@@ -15762,7 +15772,7 @@
 2	איך	איך	PRON	_	_	4	nsubj	_	Translit=ikh|LTranslit=ikh
 3	האָב	האָבן	AUX	_	_	4	aux	_	Translit=hob|LTranslit=hobn
 4	אַראָפּגענידערט	אַראָפּנידערן	VERB	_	_	0	root	_	Translit=aropgenidert|LTranslit=aropnidern
-5	אים	עס	PRON	_	_	8	obj	_	Translit=im|LTranslit=es
+5	אים	ער	PRON	_	_	8	obj	_	Translit=im|LTranslit=er
 6	מציל	מציל	ADJ	_	_	8	compound:lvc	_	Translit=matsil|LTranslit=matsil
 7	צו	צו	PART	_	_	8	mark	_	Translit=tsu|LTranslit=tsu
 8	זײַן	זײַן	VERB	_	_	4	advcl	_	Translit=zayn|LTranslit=zayn
@@ -15773,7 +15783,7 @@
 13	מִצרַיִם	מִצרַיִם	PROPN	_	_	11	nmod	_	SpaceAfter=No|Translit=mitsrayem|LTranslit=mitsrayem
 14	,	,	PUNCT	_	_	17	punct	_	Translit=,|LTranslit=,
 15	און	און	CCONJ	_	_	17	cc	_	Translit=un|LTranslit=un
-16	אים	עס	PRON	_	_	17	obj	_	Translit=im|LTranslit=es
+16	אים	ער	PRON	_	_	17	obj	_	Translit=im|LTranslit=er
 17	אױפֿצוברענגען	אױפֿברענגען	VERB	_	_	8	conj	_	Translit=oyftsubrengen|LTranslit=oyfbrengen
 18	פֿון	פֿון	ADP	_	_	20	case	_	Translit=fun|LTranslit=fun
 19	יענעם	יענער	DET	_	_	20	det	_	Translit=yenem|LTranslit=yener
@@ -15955,18 +15965,18 @@
 10	דיר	דו	PRON	_	_	3	ccomp	_	SpaceAfter=No|Translit=dir|LTranslit=du
 11	;	;	PUNCT	_	_	18	punct	_	Translit=;|LTranslit=;
 12	און	און	CCONJ	_	_	18	cc	_	Translit=un|LTranslit=un
-13	דאָס	דער	DET	_	_	18	nsubj	_	Translit=dos|LTranslit=der
+13	דאָס	דער	PRON	_	_	18	nsubj	_	Translit=dos|LTranslit=der
 14	װעט	װעלן	AUX	_	_	18	aux	_	Translit=vet|LTranslit=veln
 15	דיר	דו	PRON	_	_	18	obl:arg	_	Translit=dir|LTranslit=du
 16	זײַן	זײַן	AUX	_	_	18	cop	_	Translit=zayn|LTranslit=zayn
 17	דער	דער	DET	_	_	18	det	_	Translit=der|LTranslit=der
-18	צײכן	צײַכן	NOUN	_	_	10	parataxis	_	SpaceAfter=No|Translit=tseykhn|LTranslit=tsaykhn
+18	צײכן	צײכן	NOUN	_	_	10	parataxis	_	SpaceAfter=No|Translit=tseykhn|LTranslit=tseykhn
 19	,	,	PUNCT	_	_	24	punct	_	Translit=,|LTranslit=,
 20	אַז	אַז	SCONJ	_	_	24	mark	_	Translit=az|LTranslit=az
 21	איך	איך	PRON	_	_	24	nsubj	_	Translit=ikh|LTranslit=ikh
 22	האָב	האָבן	AUX	_	_	24	aux	_	Translit=hob|LTranslit=hobn
 23	דיך	דו	PRON	_	_	24	obj	_	Translit=dikh|LTranslit=du
-24	געשיקט	שיקן	VERB	_	_	18	advcl	_	SpaceAfter=No|Translit=geshikt|LTranslit=shikn
+24	געשיקט	שיקן	VERB	_	_	18	acl	_	SpaceAfter=No|Translit=geshikt|LTranslit=shikn
 25	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_exodus_67
@@ -16016,7 +16026,7 @@
 9	:	:	PUNCT	_	_	11	punct	_	Translit=:|LTranslit=:
 10	אָט	אָט	ADV	_	_	11	advmod	_	Translit=ot|LTranslit=ot
 11	קום	קומען	VERB	_	_	3	ccomp	_	Translit=kum|LTranslit=kumen
-12	איך	איך	PRON	_	_	11	obj	_	Translit=ikh|LTranslit=ikh
+12	איך	איך	PRON	_	_	11	nsubj	_	Translit=ikh|LTranslit=ikh
 13	צו	צו	ADP	_	_	15	case	_	Translit=tsu|LTranslit=tsu
 14	די	דער	DET	_	_	15	det	_	Translit=di|LTranslit=der
 15	קינדער	קינד	NOUN	_	_	11	obl	_	Translit=kinder|LTranslit=kind
@@ -16443,7 +16453,7 @@
 11	,	,	PUNCT	_	_	9	punct	_	Translit=,|LTranslit=,
 12	דרײַ	דרײַ	NUM	_	_	13	nummod	_	Translit=dray|LTranslit=dray
 13	טעג	טאָג	NOUN	_	_	6	obl	_	Translit=teg|LTranslit=tog
-14	װעגס	וועגס	NOUN	_	_	13	nmod	_	Translit=vegs|LTranslit=vegs
+14	װעגס	וועג	NOUN	_	_	13	nmod	_	Translit=vegs|LTranslit=veg
 15	אין	אין	ADP	_	_	17	case	_	Translit=in|LTranslit=in
 16	דער	דער	DET	_	_	17	det	_	Translit=der|LTranslit=der
 17	מדבר	מדבר	NOUN	_	_	6	obl	_	SpaceAfter=No|Translit=midber|LTranslit=midber
@@ -16713,9 +16723,9 @@
 3	געזאָגט	זאָגן	VERB	_	_	0	root	_	SpaceAfter=No|Translit=gezogt|LTranslit=zogn
 4	:	:	PUNCT	_	_	5	punct	_	Translit=:|LTranslit=:
 5	טו	טאָן	VERB	_	_	3	ccomp	_	Translit=tu|LTranslit=ton
-6	אים	עס	PRON	_	_	5	obj	_	Translit=im|LTranslit=es
+6	אים	ער	PRON	_	_	5	obj	_	Translit=im|LTranslit=er
 7	אַ	אַ	DET	_	_	8	det	_	Translit=a|LTranslit=a
-8	װאָרף	וואָרף	VERB	_	_	5	compound:lvc	_	Translit=vorf|LTranslit=vorf
+8	װאָרף	וואַרפֿן	VERB	_	_	5	compound:lvc	_	Translit=vorf|LTranslit=varfn
 9	צו	צו	ADP	_	_	11	case	_	Translit=tsu|LTranslit=tsu
 10	דער	דער	DET	_	_	11	det	_	Translit=der|LTranslit=der
 11	ערד	ערד	NOUN	_	_	5	obl	_	SpaceAfter=No|Translit=erd|LTranslit=erd
@@ -16991,12 +17001,12 @@
 8	לערנונג	לערנונג	NOUN	_	_	6	obj	_	SpaceAfter=No|Translit=lernung|LTranslit=lernung
 9	,	,	PUNCT	_	_	14	punct	_	Translit=,|LTranslit=,
 10	און	און	CCONJ	_	_	14	cc	_	Translit=un|LTranslit=un
-11	מײַנע	מײַנע	DET	_	_	12	det:poss	_	Translit=mayne|LTranslit=mayne
-12	געבאָט	באָטן	NOUN	_	_	14	nsubj	_	Translit=gebot|LTranslit=botn
+11	מײַנע	מײַן	DET	_	_	12	det:poss	_	Translit=mayne|LTranslit=mayn
+12	געבאָט	באָטן	NOUN	_	_	14	obj	_	Translit=gebot|LTranslit=botn
 13	זאָל	זאָלן	AUX	_	_	14	aux	_	Translit=zol|LTranslit=zoln
 14	היטן	היטן	VERB	_	_	6	conj	_	Translit=hitn|LTranslit=hitn
 15	דײַן	דײַן	DET	_	_	16	det:poss	_	Translit=dayn|LTranslit=dayn
-16	האַרץ	האַרץ	NOUN	_	_	14	obj	_	SpaceAfter=No|Translit=harts|LTranslit=harts
+16	האַרץ	האַרץ	NOUN	_	_	14	nsubj	_	SpaceAfter=No|Translit=harts|LTranslit=harts
 17	.	.	PUNCT	_	_	6	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_2
@@ -17091,13 +17101,13 @@
 13	און	און	CCONJ	_	_	21	cc	_	Translit=un|LTranslit=un
 14	אױף	אױף	ADP	_	_	16	case	_	Translit=oyf|LTranslit=oyf
 15	דײַן	דײַן	DET	_	_	16	det:poss	_	Translit=dayn|LTranslit=dayn
-16	פֿאַרשטאַנדיקײט	פֿאַרשטאַנדיקײַט	NOUN	_	_	21	obl	_	Translit=farshtandikeyt|LTranslit=farshtandikayt
+16	פֿאַרשטאַנדיקײט	פֿאַרשטאַנדיקײט	NOUN	_	_	21	obl	_	Translit=farshtandikeyt|LTranslit=farshtandikeyt
 17-18	זאָלסטו	_	_	_	_	_	_	_	Translit=zolstu
 17	זאָלסט	זאָלן	AUX	_	_	21	aux	_	Translit=zolst|LTranslit=zoln
 18	דו	דו	PRON	_	_	21	nsubj	_	Translit=du|LTranslit=du
 19	זיך	זיך	PRON	_	_	21	expl:pv	_	Translit=zikh|LTranslit=zikh
 20	ניט	ניט	PART	_	_	21	advmod	_	Translit=nit|LTranslit=nit
-21	אָנלענען	אָנלען	VERB	_	_	1	conj	_	SpaceAfter=No|Translit=onlenen|LTranslit=onlen
+21	אָנלענען	אָנלענען	VERB	_	_	1	conj	_	SpaceAfter=No|Translit=onlenen|LTranslit=onlenen
 22	.	.	PUNCT	_	_	1	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_5
@@ -17112,7 +17122,7 @@
 3	דײַנע	דײַן	DET	_	_	4	det:poss	_	Translit=dayne|LTranslit=dayn
 4	װעגן	וועג	NOUN	_	_	5	obl	_	Translit=vegn|LTranslit=veg
 5	טו	טאָן	VERB	_	_	0	root	_	Translit=tu|LTranslit=ton
-6	אים	עס	PRON	_	_	7	obj	_	Translit=im|LTranslit=es
+6	אים	ער	PRON	_	_	7	obj	_	Translit=im|LTranslit=er
 7	קענען	קענען	VERB	_	_	5	xcomp	_	SpaceAfter=No|Translit=kenen|LTranslit=kenen
 8	,	,	PUNCT	_	_	13	punct	_	Translit=,|LTranslit=,
 9	און	און	CCONJ	_	_	13	cc	_	Translit=un|LTranslit=un
@@ -17121,7 +17131,7 @@
 12	גלײַך	גלײַך	ADV	_	_	13	advmod	_	Translit=glaykh|LTranslit=glaykh
 13	מאַכן	מאַכן	VERB	_	_	5	conj	_	Translit=makhn|LTranslit=makhn
 14	דײַנע	דײַן	DET	_	_	15	det:poss	_	Translit=dayne|LTranslit=dayn
-15	שטעגן	שטעגן	VERB	_	_	13	obj	_	SpaceAfter=No|Translit=shtegn|LTranslit=shtegn
+15	שטעגן	שטעג	NOUN	_	_	13	obj	_	SpaceAfter=No|Translit=shtegn|LTranslit=shteg
 16	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_6
@@ -17153,7 +17163,7 @@
 20	זיך	זיך	PRON	_	_	19	expl:pv	_	Translit=zikh|LTranslit=zikh
 21	אָפּ	אָפּ	ADP	_	_	19	compound:prt	_	Translit=op|LTranslit=op
 22	פֿון	פֿון	ADP	_	_	23	case	_	Translit=fun|LTranslit=fun
-23	בײז	בויז	NOUN	_	_	19	obl	_	SpaceAfter=No|Translit=beyz|LTranslit=boyz
+23	בײז	בײז	NOUN	_	_	19	obl	_	SpaceAfter=No|Translit=beyz|LTranslit=beyz
 24	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_7
@@ -17176,8 +17186,8 @@
 11	אַ	אַ	DET	_	_	12	det	_	Translit=a|LTranslit=a
 12	זאַפֿט	זאַפֿט	NOUN	_	_	5	conj	_	Translit=zaft|LTranslit=zaft
 13	פֿאַר	פֿאַר	ADP	_	_	15	case	_	Translit=far|LTranslit=far
-14	דײַנע	דײַן	DET	_	_	15	det	_	Translit=dayne|LTranslit=dayn
-15	בײנער	בײַן	NOUN	_	_	12	nmod	_	SpaceAfter=No|Translit=beyner|LTranslit=bayn
+14	דײַנע	דײַן	DET	_	_	15	det:poss	_	Translit=dayne|LTranslit=dayn
+15	בײנער	בײן	NOUN	_	_	12	nmod	_	SpaceAfter=No|Translit=beyner|LTranslit=beyn
 16	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_8
@@ -17196,7 +17206,7 @@
 7	}	}	PUNCT	_	_	6	punct	_	Translit=}|LTranslit=}
 8	פֿון	פֿון	ADP	_	_	10	case	_	Translit=fun|LTranslit=fun
 9	דײַן	דײַן	DET	_	_	10	det:poss	_	Translit=dayn|LTranslit=dayn
-10	גוטס	גוט	NOUN	_	_	2	nmod	_	SpaceAfter=No|Translit=guts|LTranslit=gut
+10	גוטס	גוטס	NOUN	_	_	2	nmod	_	SpaceAfter=No|Translit=guts|LTranslit=guts
 11	,	,	PUNCT	_	_	15	punct	_	Translit=,|LTranslit=,
 12	און	און	CCONJ	_	_	15	cc	_	Translit=un|LTranslit=un
 13-14	פֿונעם	_	_	_	_	_	_	_	Translit=funem
@@ -17215,26 +17225,26 @@
 25	פֿול	פֿול	ADJ	_	_	1	conj	_	Translit=ful|LTranslit=ful
 26	זײַן	זײַן	AUX	_	_	25	cop	_	Translit=zayn|LTranslit=zayn
 27	מיט	מיט	ADP	_	_	28	case	_	Translit=mit|LTranslit=mit
-28	זעט	זען	NOUN	_	_	25	obl	_	SpaceAfter=No|Translit=zet|LTranslit=zen
+28	זעט	זעט	NOUN	_	_	25	obl	_	SpaceAfter=No|Translit=zet|LTranslit=zet
 29	,	,	PUNCT	_	_	34	punct	_	Translit=,|LTranslit=,
 30	און	און	CCONJ	_	_	34	cc	_	Translit=un|LTranslit=un
 31	דײַנע	דײַן	DET	_	_	32	det:poss	_	Translit=dayne|LTranslit=dayn
 32	קעלטערס	קעלטער	NOUN	_	_	34	nsubj	_	Translit=kelters|LTranslit=kelter
 33	װעלן	װעלן	AUX	_	_	34	aux	_	Translit=veln|LTranslit=veln
-34	פֿלײצן	פֿלײַצן	VERB	_	_	1	conj	_	Translit=fleytsn|LTranslit=flaytsn
+34	פֿלײצן	פֿלײצן	VERB	_	_	1	conj	_	Translit=fleytsn|LTranslit=fleytsn
 35	מיט	מיט	ADP	_	_	36	case	_	Translit=mit|LTranslit=mit
 36	װײַן	ווײַן	NOUN	_	_	34	obl	_	SpaceAfter=No|Translit=vayn|LTranslit=vayn
 37	.	.	PUNCT	_	_	1	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_9
 # text = דעם מוסר פֿון {dn גאָט} זאָלסטו, מײַן זון, ניט פֿאַראַכטן, און זאָלסט ניט פֿאַראומװערדיקן זײַן שטראָף.
-# translit = dem moyser fun {dn got} zolstu, mayn zun, nit farakhtn, un zolst nit farumverdikn zayn shtrof.
+# translit = dem muser fun {dn got} zolstu, mayn zun, nit farakhtn, un zolst nit farumverdikn zayn shtrof.
 # rtl = yes
 # source = Book of Proverbs
 # genre = bible
 # text_en = Do not reject the discipline of the LORD, O my son, and do not defile his finery.
 1	דעם	דער	DET	_	_	2	det	_	Translit=dem|LTranslit=der
-2	מוסר	מוסר	NOUN	_	_	15	obj	_	Translit=moyser|LTranslit=moyser
+2	מוסר	מוסר	NOUN	_	_	15	obj	_	Translit=muser|LTranslit=muser
 3	פֿון	פֿון	ADP	_	_	6	case	_	Translit=fun|LTranslit=fun
 4	{	{	PUNCT	_	_	6	punct	_	SpaceAfter=No|Translit={|LTranslit={
 5	dn	dn	X	_	_	6	dep	_	Translit=dn|LTranslit=dn
@@ -17253,7 +17263,7 @@
 17	און	און	CCONJ	_	_	20	cc	_	Translit=un|LTranslit=un
 18	זאָלסט	זאָלן	AUX	_	_	20	aux	_	Translit=zolst|LTranslit=zoln
 19	ניט	ניט	PART	_	_	20	advmod	_	Translit=nit|LTranslit=nit
-20	פֿאַראומװערדיקן	פֿאַראומוערדיק	VERB	_	_	15	conj	_	Translit=farumverdikn|LTranslit=farumuerdik
+20	פֿאַראומװערדיקן	פֿאַראומװערדיקן	VERB	_	_	15	conj	_	Translit=farumverdikn|LTranslit=farumverdikn
 21	זײַן	זײַן	DET	_	_	22	det:poss	_	Translit=zayn|LTranslit=zayn
 22	שטראָף	שטראָף	NOUN	_	_	20	obj	_	SpaceAfter=No|Translit=shtrof|LTranslit=shtrof
 23	.	.	PUNCT	_	_	15	punct	_	Translit=.|LTranslit=.
@@ -17287,8 +17297,8 @@
 20	זון	זון	NOUN	_	_	18	obj	_	Translit=zun|LTranslit=zun
 21	װאָס	װאָס	SCONJ	_	_	23	mark	_	Translit=vos|LTranslit=vos
 22	ער	ער	PRON	_	_	23	nsubj	_	Translit=er|LTranslit=er
-23	האָט	האָבן	AUX	_	_	20	acl:relcl	_	Translit=hot|LTranslit=hobn
-24	האָלט	האָלן	ADJ	_	_	23	compound:lvc	_	SpaceAfter=No|Translit=holt|LTranslit=holn
+23	האָט	האָבן	VERB	_	_	20	acl:relcl	_	Translit=hot|LTranslit=hobn
+24	האָלט	האָלט	ADJ	_	_	23	compound:lvc	_	SpaceAfter=No|Translit=holt|LTranslit=holt
 25	.	.	PUNCT	_	_	12	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_11
@@ -17311,7 +17321,7 @@
 11	מענטשן	מענטש	NOUN	_	_	4	conj	_	Translit=mentshn|LTranslit=mentsh
 12	װאָס	װאָס	SCONJ	_	_	13	mark	_	Translit=vos|LTranslit=vos
 13	קריגט	קריגן	VERB	_	_	11	acl:relcl	_	Translit=krigt|LTranslit=krign
-14	פֿאַרשטאַנדיקײט	פֿאַרשטאַנדיקײַט	NOUN	_	_	13	obj	_	SpaceAfter=No|Translit=farshtandikeyt|LTranslit=farshtandikayt
+14	פֿאַרשטאַנדיקײט	פֿאַרשטאַנדיקײט	NOUN	_	_	13	obj	_	SpaceAfter=No|Translit=farshtandikeyt|LTranslit=farshtandikeyt
 15	.	.	PUNCT	_	_	1	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_12
@@ -17329,7 +17339,7 @@
 6	װי	װי	SCONJ	_	_	7	case	_	Translit=vi|LTranslit=vi
 7	סחורה	סחורה	NOUN	_	_	5	obl	_	Translit=skhoyre|LTranslit=skhoyre
 8	פֿון	פֿון	ADP	_	_	9	case	_	Translit=fun|LTranslit=fun
-9	זילבער	זילב	NOUN	_	_	7	nmod	_	SpaceAfter=No|Translit=zilber|LTranslit=zilb
+9	זילבער	זילבער	NOUN	_	_	7	nmod	_	SpaceAfter=No|Translit=zilber|LTranslit=zilber
 10	,	,	PUNCT	_	_	12	punct	_	Translit=,|LTranslit=,
 11	און	און	CCONJ	_	_	12	cc	_	Translit=un|LTranslit=un
 12	מער	מער	ADJ	_	_	5	conj	_	Translit=mer|LTranslit=mer
@@ -17353,8 +17363,8 @@
 5	פּערל	פּערל	NOUN	_	_	3	obl	_	SpaceAfter=No|Translit=perl|LTranslit=perl
 6	,	,	PUNCT	_	_	13	punct	_	Translit=,|LTranslit=,
 7	און	און	CCONJ	_	_	13	cc	_	Translit=un|LTranslit=un
-8	אַלע	אַלע	DET	_	_	13	det	_	Translit=ale|LTranslit=ale
-9	דײַנע	דײַן	DET	_	_	13	det:poss	_	Translit=dayne|LTranslit=dayn
+8	אַלע	אַלע	DET	_	_	10	det	_	Translit=ale|LTranslit=ale
+9	דײַנע	דײַן	DET	_	_	10	det:poss	_	Translit=dayne|LTranslit=dayn
 10	חפֿצים	חפֿץ	NOUN	_	_	13	nsubj	_	Translit=khfeytsem|LTranslit=kheyfets
 11	זײַנען	זײַן	AUX	_	_	13	cop	_	Translit=zaynen|LTranslit=zayn
 12	ניט	ניט	PART	_	_	13	advmod	_	Translit=nit|LTranslit=nit
@@ -17370,7 +17380,7 @@
 # source = Book of Proverbs
 # genre = bible
 # text_en = Adult is in her right hand,His left wealth and glory.
-1	אַריכת־ימים	אַריכת־יום	NOUN	_	_	6	nsubj	_	Translit=arikhes-yomem|LTranslit=arikhes-yom
+1	אַריכת־ימים	אַריכת־ימים	NOUN	_	_	6	nsubj	_	Translit=arikhes-yomem|LTranslit=arikhes-yomem
 2	איז	זײַן	AUX	_	_	6	cop	_	Translit=iz|LTranslit=zayn
 3	אין	אין	ADP	_	_	6	case	_	Translit=in|LTranslit=in
 4	איר	איר	DET	_	_	6	det:poss	_	Translit=ir|LTranslit=ir
@@ -17379,7 +17389,7 @@
 7	,	,	PUNCT	_	_	10	punct	_	Translit=,|LTranslit=,
 8	אין	אין	ADP	_	_	10	case	_	Translit=in|LTranslit=in
 9	איר	איר	DET	_	_	10	det:poss	_	Translit=ir|LTranslit=ir
-10	לינקער	לינקער	ADJ	_	_	6	conj	_	Translit=linker|LTranslit=linker
+10	לינקער	לינק	ADJ	_	_	6	conj	_	Translit=linker|LTranslit=link
 11	עשירות	עשירות	NOUN	_	_	10	nsubj	_	Translit=ashires|LTranslit=ashires
 12	און	און	CCONJ	_	_	13	cc	_	Translit=un|LTranslit=un
 13	כּבֿוד	כּבֿוד	NOUN	_	_	11	conj	_	SpaceAfter=No|Translit=koved|LTranslit=koved
@@ -17392,19 +17402,19 @@
 # source = Book of Proverbs
 # genre = bible
 # text_en = Her ways are roads of love,Her all her ways are peace.
-1	אירע	אירע	DET	_	_	2	det:poss	_	Translit=ire|LTranslit=ire
+1	אירע	איר	DET	_	_	2	det:poss	_	Translit=ire|LTranslit=ir
 2	װעגן	וועג	NOUN	_	_	4	nsubj	_	Translit=vegn|LTranslit=veg
 3	זײַנען	זײַן	AUX	_	_	4	cop	_	Translit=zaynen|LTranslit=zayn
 4	װעגן	וועג	NOUN	_	_	0	root	_	Translit=vegn|LTranslit=veg
 5	פֿון	פֿון	ADP	_	_	6	case	_	Translit=fun|LTranslit=fun
-6	ליבלעכקײט	ליבלעכקײַט	NOUN	_	_	4	obl	_	SpaceAfter=No|Translit=liblekhkeyt|LTranslit=liblekhkayt
+6	ליבלעכקײט	ליבלעכקײט	NOUN	_	_	4	obl	_	SpaceAfter=No|Translit=liblekhkeyt|LTranslit=liblekhkeyt
 7	,	,	PUNCT	_	_	13	punct	_	Translit=,|LTranslit=,
 8	און	און	CCONJ	_	_	13	cc	_	Translit=un|LTranslit=un
 9	אַלע	אַלע	DET	_	_	11	det	_	Translit=ale|LTranslit=ale
-10	אירע	אירע	DET	_	_	11	det:poss	_	Translit=ire|LTranslit=ire
-11	שטעגן	שטעגן	NOUN	_	_	13	nsubj	_	Translit=shtegn|LTranslit=shtegn
+10	אירע	איר	DET	_	_	11	det:poss	_	Translit=ire|LTranslit=ir
+11	שטעגן	שטעג	NOUN	_	_	13	nsubj	_	Translit=shtegn|LTranslit=shteg
 12	זײַנען	זײַן	AUX	_	_	13	cop	_	Translit=zaynen|LTranslit=zayn
-13	שלום	שלומען	NOUN	_	_	4	conj	_	SpaceAfter=No|Translit=sholem|LTranslit=shlumen
+13	שלום	שלום	NOUN	_	_	4	conj	_	SpaceAfter=No|Translit=sholem|LTranslit=sholem
 14	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_16
@@ -17433,7 +17443,7 @@
 17	האַלט	האַלטן	VERB	_	_	15	acl:relcl	_	Translit=halt|LTranslit=haltn
 18	זיך	זיך	PRON	_	_	17	expl:pv	_	Translit=zikh|LTranslit=zikh
 19	אָן	אָן	ADP	_	_	20	case	_	Translit=on|LTranslit=on
-20	איר	איר	DET	_	_	17	obl	_	Translit=ir|LTranslit=ir
+20	איר	איר	PRON	_	_	17	obl	_	Translit=ir|LTranslit=ir
 21	איז	זײַן	AUX	_	_	22	cop	_	Translit=iz|LTranslit=zayn
 22	באַגליקט	באַגליקן	NOUN	_	_	2	conj	_	SpaceAfter=No|Translit=baglikt|LTranslit=baglikn
 23	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
@@ -17452,7 +17462,7 @@
 5	האָט	האָבן	AUX	_	_	8	aux	_	Translit=hot|LTranslit=hobn
 6	מיט	מיט	ADP	_	_	8	case	_	Translit=mit|LTranslit=mit
 7	חכמה	חכמה	NOUN	_	_	8	obl	_	Translit=khokhme|LTranslit=khokhme
-8	געגרונטפֿעסט	גרונטפֿען	VERB	_	_	0	root	_	Translit=gegruntfest|LTranslit=gruntfen
+8	געגרונטפֿעסט	גרונטפֿעסטן	VERB	_	_	0	root	_	Translit=gegruntfest|LTranslit=gegruntfestn
 9	די	דער	DET	_	_	10	det	_	Translit=di|LTranslit=der
 10	ערד	ערד	NOUN	_	_	8	obj	_	SpaceAfter=No|Translit=erd|LTranslit=erd
 11	,	,	PUNCT	_	_	14	punct	_	Translit=,|LTranslit=,
@@ -17462,7 +17472,7 @@
 15	די	דער	DET	_	_	16	det	_	Translit=di|LTranslit=der
 16	הימלען	הימל	NOUN	_	_	14	obj	_	Translit=himlen|LTranslit=himl
 17	מיט	מיט	ADP	_	_	18	case	_	Translit=mit|LTranslit=mit
-18	פֿאַרשטאַנדיקײט	פֿאַרשטאַנדיקײַט	NOUN	_	_	14	obl	_	SpaceAfter=No|Translit=farshtandikeyt|LTranslit=farshtandikayt
+18	פֿאַרשטאַנדיקײט	פֿאַרשטאַנדיקײט	NOUN	_	_	14	obl	_	SpaceAfter=No|Translit=farshtandikeyt|LTranslit=farshtandikeyt
 19	.	.	PUNCT	_	_	8	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_18
@@ -17509,7 +17519,7 @@
 12	היט	הוט	VERB	_	_	7	parataxis	_	Translit=hit|LTranslit=hut
 13	קלוגשאַפֿט	קלוגשאַפֿט	NOUN	_	_	12	obj	_	Translit=klugshaft|LTranslit=klugshaft
 14	און	און	CCONJ	_	_	15	cc	_	Translit=un|LTranslit=un
-15	געשײַטקײט	שײַטקײַט	NOUN	_	_	13	conj	_	SpaceAfter=No|Translit=geshaytkeyt|LTranslit=shaytkayt
+15	געשײַטקײט	געשײַטקײט	NOUN	_	_	13	conj	_	SpaceAfter=No|Translit=geshaytkeyt|LTranslit=geshaytkeyt
 16	,	,	PUNCT	_	_	21	punct	_	Translit=,|LTranslit=,
 17	און	און	CCONJ	_	_	21	cc	_	Translit=un|LTranslit=un
 18	זײ	זײ	PRON	_	_	21	nsubj	_	Translit=zey|LTranslit=zey
@@ -17540,7 +17550,7 @@
 3	דו	דו	PRON	_	_	4	nsubj	_	Translit=du|LTranslit=du
 4	גײן	גײן	VERB	_	_	0	root	_	Translit=geyn|LTranslit=geyn
 5	אין	אין	ADP	_	_	6	case	_	Translit=in|LTranslit=in
-6	זיכערקײט	זיכערקײַט	NOUN	_	_	4	obl	_	Translit=zikherkeyt|LTranslit=zikherkayt
+6	זיכערקײט	זיכערקײט	NOUN	_	_	4	obl	_	Translit=zikherkeyt|LTranslit=zikherkeyt
 7	דײַן	דײַן	DET	_	_	8	det:poss	_	Translit=dayn|LTranslit=dayn
 8	װעג	וועג	NOUN	_	_	4	obj	_	SpaceAfter=No|Translit=veg|LTranslit=veg
 9	,	,	PUNCT	_	_	13	punct	_	Translit=,|LTranslit=,
@@ -17563,23 +17573,23 @@
 2	דו	דו	PRON	_	_	5	nsubj	_	Translit=du|LTranslit=du
 3	װעסט	װעלן	AUX	_	_	5	aux	_	Translit=vest|LTranslit=veln
 4	זיך	זיך	PRON	_	_	5	expl:pv	_	Translit=zikh|LTranslit=zikh
-5	לײגן	לײַגן	VERB	_	_	9	advcl	_	Translit=leygn|LTranslit=laygn
+5	לײגן	לײגן	VERB	_	_	9	advcl	_	Translit=leygn|LTranslit=leygn
 6-7	װעסטו	_	_	_	_	_	_	_	Translit=vestu
 6	װעסט	װעלן	AUX	_	_	9	aux	_	Translit=vest|LTranslit=veln
 7	דו	דו	PRON	_	_	9	nsubj	_	Translit=du|LTranslit=du
 8	ניט	ניט	PART	_	_	9	advmod	_	Translit=nit|LTranslit=nit
-9	אַנגסטן	אַנגסט	VERB	_	_	0	root	_	SpaceAfter=No|Translit=angstn|LTranslit=angst
+9	אַנגסטן	אַנגסטן	VERB	_	_	0	root	_	SpaceAfter=No|Translit=angstn|LTranslit=angstn
 10	,	,	PUNCT	_	_	13	punct	_	Translit=,|LTranslit=,
 11	און	און	CCONJ	_	_	13	cc	_	Translit=un|LTranslit=un
 12	װעסט	װעלן	AUX	_	_	13	aux	_	Translit=vest|LTranslit=veln
 13	ליגן	ליגן	VERB	_	_	9	conj	_	SpaceAfter=No|Translit=lign|LTranslit=lign
 14	,	,	PUNCT	_	_	16	punct	_	Translit=,|LTranslit=,
 15	און	און	CCONJ	_	_	16	cc	_	Translit=un|LTranslit=un
-16	זיס	זיס	ADJ	_	_	9	conj	_	Translit=zis|LTranslit=zis
+16	זיס	זיס	ADJ	_	_	13	conj	_	Translit=zis|LTranslit=zis
 17	װעט	װעלן	AUX	_	_	16	aux	_	Translit=vet|LTranslit=veln
 18	זײַן	זײַן	AUX	_	_	16	cop	_	Translit=zayn|LTranslit=zayn
 19	דײַן	דײַן	DET	_	_	20	det:poss	_	Translit=dayn|LTranslit=dayn
-20	שלאָף	שלאָפֿן	VERB	_	_	16	nsubj	_	SpaceAfter=No|Translit=shlof|LTranslit=shlofn
+20	שלאָף	שלאָף	NOUN	_	_	16	nsubj	_	SpaceAfter=No|Translit=shlof|LTranslit=shlof
 21	.	.	PUNCT	_	_	9	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_22
@@ -17634,7 +17644,7 @@
 14	דײַן	דײַן	DET	_	_	15	det:poss	_	Translit=dayn|LTranslit=dayn
 15	פֿוס	פֿוס	NOUN	_	_	13	obj	_	Translit=fus|LTranslit=fus
 16	פֿון	פֿון	ADP	_	_	17	case	_	Translit=fun|LTranslit=fun
-17	באַצװינגעניש	באַצוינגעניש	NOUN	_	_	13	obl	_	SpaceAfter=No|Translit=batsvingenish|LTranslit=batsoyngenish
+17	באַצװינגעניש	באַצװינגעניש	NOUN	_	_	13	obl	_	SpaceAfter=No|Translit=batsvingenish|LTranslit=batsvingenish
 18	.	.	PUNCT	_	_	9	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_24
@@ -17675,7 +17685,7 @@
 3	זאָגן	זאָגן	VERB	_	_	0	root	_	Translit=zogn|LTranslit=zogn
 4	צו	צו	ADP	_	_	6	case	_	Translit=tsu|LTranslit=tsu
 5	דײַן	דײַן	DET	_	_	6	det:poss	_	Translit=dayn|LTranslit=dayn
-6	חבֿר	חבֿרן	NOUN	_	_	3	obl	_	SpaceAfter=No|Translit=khaver|LTranslit=khavern
+6	חבֿר	חבֿר	NOUN	_	_	3	obl	_	SpaceAfter=No|Translit=khaver|LTranslit=khaver
 7	:	:	PUNCT	_	_	9	punct	_	Translit=:|LTranslit=:
 8	„	„	PUNCT	_	_	9	punct	_	SpaceAfter=No|Translit=„|LTranslit=„
 9	גײ	גײן	VERB	_	_	3	parataxis	_	SpaceAfter=No|Translit=gey|LTranslit=geyn
@@ -17733,7 +17743,7 @@
 1	זאָלסט	זאָלן	AUX	_	_	4	aux	_	Translit=zolst|LTranslit=zoln
 2	זיך	זיך	PRON	_	_	4	expl:pv	_	Translit=zikh|LTranslit=zikh
 3	ניט	ניט	PART	_	_	4	advmod	_	Translit=nit|LTranslit=nit
-4	קריגן	קריג	VERB	_	_	0	root	_	Translit=krign|LTranslit=krig
+4	קריגן	קריגן	VERB	_	_	0	root	_	Translit=krign|LTranslit=krign
 5	מיט	מיט	ADP	_	_	7	case	_	Translit=mit|LTranslit=mit
 6	אַ	אַ	DET	_	_	7	det	_	Translit=a|LTranslit=a
 7	מענטשן	מענטש	NOUN	_	_	4	obl	_	Translit=mentshn|LTranslit=mentsh
@@ -17746,7 +17756,7 @@
 14	ניט	ניט	PART	_	_	15	advmod	_	Translit=nit|LTranslit=nit
 15	געטאָן	טאָן	VERB	_	_	4	advcl	_	Translit=geton|LTranslit=ton
 16	קײן	קײן	DET	_	_	17	det	_	Translit=keyn|LTranslit=keyn
-17	רָעה	ראָעה	NOUN	_	_	15	obj	_	SpaceAfter=No|Translit=roe|LTranslit=roe
+17	רָעה	רָעה	NOUN	_	_	15	obj	_	SpaceAfter=No|Translit=roe|LTranslit=roe
 18	.	.	PUNCT	_	_	4	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_28
@@ -17784,7 +17794,7 @@
 # text_en = For the disloyal is a abhorrent thing,And is trusted by the righteous.
 1	װאָרום	װאָרום	SCONJ	_	_	3	mark	_	Translit=vorum|LTranslit=vorum
 2	אַן	אַ	DET	_	_	3	det	_	Translit=an|LTranslit=a
-3	אומװערדיקײט	אומוערדיקײט	NOUN	_	_	0	root	_	Translit=umverdikeyt|LTranslit=umuerdikeyt
+3	אומװערדיקײט	אומװערדיקײט	NOUN	_	_	0	root	_	Translit=umverdikeyt|LTranslit=umverdikeyt
 4	בײַ	בײַ	ADP	_	_	7	case	_	Translit=bay|LTranslit=bay
 5	{	{	PUNCT	_	_	7	punct	_	SpaceAfter=No|Translit={|LTranslit={
 6	dn	dn	X	_	_	7	dep	_	Translit=dn|LTranslit=dn
@@ -17792,15 +17802,15 @@
 8	}	}	PUNCT	_	_	7	punct	_	Translit=}|LTranslit=}
 9	איז	זײַן	AUX	_	_	3	cop	_	Translit=iz|LTranslit=zayn
 10	דער	דער	DET	_	_	11	det	_	Translit=der|LTranslit=der
-11	פֿאַרקערטער	פֿאַרקערט	NOUN	_	_	3	nsubj	_	SpaceAfter=No|Translit=farkerter|LTranslit=farkert
+11	פֿאַרקערטער	פֿאַרקערט	ADJ	_	_	3	nsubj	_	SpaceAfter=No|Translit=farkerter|LTranslit=farkert
 12	,	,	PUNCT	_	_	19	punct	_	Translit=,|LTranslit=,
 13	און	און	CCONJ	_	_	19	cc	_	Translit=un|LTranslit=un
 14	מיט	מיט	ADP	_	_	16	case	_	Translit=mit|LTranslit=mit
 15	די	דער	DET	_	_	16	det	_	Translit=di|LTranslit=der
-16	רעכטפֿאַרטיקע	רעכטפֿאַרטיק	NOUN	_	_	19	obl	_	Translit=rekhtfartike|LTranslit=rekhtfartik
+16	רעכטפֿאַרטיקע	רעכטפֿאַרטיק	ADJ	_	_	19	obl	_	Translit=rekhtfartike|LTranslit=rekhtfartik
 17	איז	זײַן	AUX	_	_	19	cop	_	Translit=iz|LTranslit=zayn
 18	ער	ער	PRON	_	_	19	nsubj	_	Translit=er|LTranslit=er
-19	פֿאַרטרױט	פֿאַרטרייטן	ADJ	_	_	3	conj	_	SpaceAfter=No|Translit=fartroyt|LTranslit=fartreytn
+19	פֿאַרטרױט	פֿאַרטרױען	ADJ	_	_	3	conj	_	SpaceAfter=No|Translit=fartroyt|LTranslit=fartroyen
 20	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
 
 # sent_id = bible_proverbs_30
@@ -17821,7 +17831,7 @@
 9	אין	אין	ADP	_	_	10	case	_	Translit=in|LTranslit=in
 10	הױז	הויז	NOUN	_	_	0	root	_	Translit=hoyz|LTranslit=hoyz
 11	פֿון	פֿון	ADP	_	_	12	case	_	Translit=fun|LTranslit=fun
-12	רָשע	ראָשע	NOUN	_	_	10	nmod	_	SpaceAfter=No|Translit=roshe|LTranslit=roshe
+12	רָשע	רָשע	NOUN	_	_	10	nmod	_	SpaceAfter=No|Translit=roshe|LTranslit=roshe
 13	,	,	PUNCT	_	_	19	punct	_	Translit=,|LTranslit=,
 14	און	און	CCONJ	_	_	19	cc	_	Translit=un|LTranslit=un
 15	די	דער	DET	_	_	16	det	_	Translit=di|LTranslit=der
@@ -17840,15 +17850,15 @@
 # genre = bible
 # text_en = “In the case of time,” he tore them the shape, “He replies with the stick.”
 1	אױב	אױב	SCONJ	_	_	2	mark	_	Translit=oyb|LTranslit=oyb
-2	שפּעטער	שפּעט	NOUN	_	_	4	advcl	_	Translit=shpeter|LTranslit=shpet
+2	שפּעטער	שפּעטער	NOUN	_	_	4	advcl	_	Translit=shpeter|LTranslit=shpeter
 3	–	–	PUNCT	_	_	2	punct	_	Translit=–|LTranslit=–
-4	מאַכט	מאַכט	VERB	_	_	0	root	_	Translit=makht|LTranslit=makht
+4	מאַכט	מאַכן	VERB	_	_	0	root	_	Translit=makht|LTranslit=makhn
 5	ער	ער	PRON	_	_	4	nsubj	_	Translit=er|LTranslit=er
 6	זײ	זײ	PRON	_	_	4	obj	_	Translit=zey|LTranslit=zey
 7-8	צודעם	_	_	_	_	_	_	_	Translit=tsudem
 7	צו	צו	ADP	_	_	9	case	_	Translit=tsu|LTranslit=tsu
 8	דעם	דער	DET	_	_	9	det	_	Translit=dem|LTranslit=der
-9	געשפּעט	שפּעט	NOUN	_	_	4	obl	_	SpaceAfter=No|Translit=geshpet|LTranslit=shpet
+9	געשפּעט	געשפּעט	NOUN	_	_	4	obl	_	SpaceAfter=No|Translit=geshpet|LTranslit=geshpet
 10	,	,	PUNCT	_	_	14	punct	_	Translit=,|LTranslit=,
 11	אָבער	אָבער	CCONJ	_	_	14	cc	_	Translit=ober|LTranslit=ober
 12	די	דער	DET	_	_	13	det	_	Translit=di|LTranslit=der
@@ -18107,8 +18117,8 @@
 # source = Yiddish proverb
 # genre = proverb
 # text_en = Pay him for blowing his nose.
-1	צאָל	צאָל	VERB	_	_	0	root	_	Translit=tsol|LTranslit=tsol
-2	אים	עס	PRON	_	_	1	obj	_	Translit=im|LTranslit=es
+1	צאָל	צאָלן	VERB	_	_	0	root	_	Translit=tsol|LTranslit=tsoln
+2	אים	ער	PRON	_	_	1	obj	_	Translit=im|LTranslit=er
 3	אָפּ	אָפּ	ADP	_	_	1	compound:prt	_	Translit=op|LTranslit=op
 4	פֿאַר	פֿאַר	SCONJ	_	_	5	mark	_	Translit=far|LTranslit=far
 5	אױסשנײַצן	אױסשנײַצן	VERB	_	_	1	advcl	_	Translit=oysshnaytsn|LTranslit=oysshnaytsn
@@ -18297,13 +18307,13 @@
 # text_en = A black hen can lay a white egg too.
 1	אַ	אַ	DET	_	_	3	det	_	Translit=a|LTranslit=a
 2	שװאַרצע	שוואַרץ	ADJ	_	_	3	amod	_	Translit=shvartse|LTranslit=shvarts
-3	הון	האָן	NOUN	_	_	6	nsubj	_	Translit=hun|LTranslit=hon
+3	הון	הון	NOUN	_	_	6	nsubj	_	Translit=hun|LTranslit=hun
 4	קען	קענען	AUX	_	_	6	aux	_	Translit=ken|LTranslit=kenen
 5	אױך	אױך	ADV	_	_	6	advmod	_	Translit=oykh|LTranslit=oykh
-6	לײגן	לײַגן	VERB	_	_	0	root	_	Translit=leygn|LTranslit=laygn
+6	לײגן	לײגן	VERB	_	_	0	root	_	Translit=leygn|LTranslit=leygn
 7	אַ	אַ	DET	_	_	9	det	_	Translit=a|LTranslit=a
 8	װײַס	ווײַס	ADJ	_	_	9	amod	_	Translit=vays|LTranslit=vays
-9	אײ	אײַן	NOUN	_	_	6	obj	_	SpaceAfter=No|Translit=ey|LTranslit=ayn
+9	אײ	אײ	NOUN	_	_	6	obj	_	SpaceAfter=No|Translit=ey|LTranslit=ey
 10	.	.	PUNCT	_	_	6	punct	_	Translit=.|LTranslit=.
 
 # sent_id = yiddish_proverbs_48
@@ -18314,7 +18324,7 @@
 # genre = proverb
 # text_en = Man makes plans and God laughs.
 1	דער	דער	DET	_	_	2	det	_	Translit=der|LTranslit=der
-2	מענטש	מענטשן	NOUN	_	_	3	nsubj	_	Translit=mentsh|LTranslit=mentshn
+2	מענטש	מענטש	NOUN	_	_	3	nsubj	_	Translit=mentsh|LTranslit=mentsh
 3	טראַכט	טראַכטן	VERB	_	_	0	root	_	Translit=trakht|LTranslit=trakhtn
 4	און	און	CCONJ	_	_	6	cc	_	Translit=un|LTranslit=un
 5	גאָט	גאָט	NOUN	_	_	6	nsubj	_	Translit=got|LTranslit=got
@@ -18436,7 +18446,7 @@
 
 # sent_id = yiddish_proverbs_55
 # text = פֿאַר װאָס קומט ניט משיח?
-# translit = far vos kumt nit moshiekh?
+# translit = far vos kumt nit moshiyekh?
 # rtl = yes
 # source = Yiddish proverb
 # genre = proverb
@@ -18445,23 +18455,23 @@
 2	װאָס	װאָס	PRON	_	_	3	obl	_	Translit=vos|LTranslit=vos
 3	קומט	קומען	VERB	_	_	0	root	_	Translit=kumt|LTranslit=kumen
 4	ניט	ניט	PART	_	_	3	advmod	_	Translit=nit|LTranslit=nit
-5	משיח	משיחן	NOUN	_	_	3	nsubj	_	SpaceAfter=No|Translit=moshiekh|LTranslit=moshikhn
+5	משיח	משיח	NOUN	_	_	3	nsubj	_	SpaceAfter=No|Translit=moshiyekh|LTranslit=moshiyekh
 6	?	?	PUNCT	_	_	3	punct	_	Translit=?|LTranslit=?
 
 # sent_id = yiddish_proverbs_56
 # text = צען מײַל פֿון אָדעס ברענט דער גיהנום.
-# translit = tsen mayl fun odes brent der gihnum.
+# translit = tsen mayl fun odes brent der genem.
 # rtl = yes
 # source = Yiddish proverb
 # genre = proverb
 # text_en = The fires of hell burn ten miles from Odessa.
-1	צען	צענען	NUM	_	_	2	nummod	_	Translit=tsen|LTranslit=tsenen
+1	צען	צען	NUM	_	_	2	nummod	_	Translit=tsen|LTranslit=tsen
 2	מײַל	מײַל	NOUN	_	_	5	obl	_	Translit=mayl|LTranslit=mayl
 3	פֿון	פֿון	ADP	_	_	4	case	_	Translit=fun|LTranslit=fun
-4	אָדעס	אָדע	PROPN	_	_	2	nmod	_	Translit=odes|LTranslit=ode
+4	אָדעס	אָדעס	PROPN	_	_	2	nmod	_	Translit=odes|LTranslit=odes
 5	ברענט	ברענען	VERB	_	_	0	root	_	Translit=brent|LTranslit=brenen
 6	דער	דער	DET	_	_	7	det	_	Translit=der|LTranslit=der
-7	גיהנום	גיהנומען	NOUN	_	_	5	nsubj	_	SpaceAfter=No|Translit=gihnum|LTranslit=gienumen
+7	גיהנום	גיהנום	NOUN	_	_	5	nsubj	_	SpaceAfter=No|Translit=genem|LTranslit=genem
 8	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = yiddish_proverbs_57
@@ -18487,23 +18497,23 @@
 
 # sent_id = yiddish_proverbs_58
 # text = תּהילים זאָל זײַן אַ רפֿואה װאָלט מען עס געקױפֿט אין דער אַפּטײק.
-# translit = tehilem zol zayn a refue volt men es gekoyft in der aptayk.
+# translit = tilem zol zayn a refue volt men es gekoyft in der apteyk.
 # rtl = yes
 # source = Yiddish proverb
 # genre = proverb
 # text_en = If the Book of Psalms were a remedy, you could buy it at the drugstore.
-1	תּהילים	תּהיל	PROPN	_	_	5	nsubj	_	Translit=tehilem|LTranslit=tohl
+1	תּהילים	תּהילים	PROPN	_	_	5	nsubj	_	Translit=tilem|LTranslit=tilem
 2	זאָל	זאָלן	AUX	_	_	5	aux	_	Translit=zol|LTranslit=zoln
 3	זײַן	זײַן	AUX	_	_	5	cop	_	Translit=zayn|LTranslit=zayn
 4	אַ	אַ	DET	_	_	5	det	_	Translit=a|LTranslit=a
 5	רפֿואה	רפֿואה	NOUN	_	_	9	advcl	_	Translit=refue|LTranslit=refue
-6	װאָלט	װאָלט	AUX	_	_	9	aux	_	Translit=volt|LTranslit=volt-
+6	װאָלט	װאָלט	AUX	_	_	9	aux	_	Translit=volt|LTranslit=volt
 7	מען	מען	PRON	_	_	9	nsubj	_	Translit=men|LTranslit=men
 8	עס	עס	PRON	_	_	9	obj	_	Translit=es|LTranslit=es
 9	געקױפֿט	קויפֿן	VERB	_	_	0	root	_	Translit=gekoyft|LTranslit=koyfn
 10	אין	אין	ADP	_	_	12	case	_	Translit=in|LTranslit=in
 11	דער	דער	DET	_	_	12	det	_	Translit=der|LTranslit=der
-12	אַפּטײק	אַפּטײק	NOUN	_	_	9	obl	_	SpaceAfter=No|Translit=aptayk|LTranslit=aptayk
+12	אַפּטײק	אַפּטײק	NOUN	_	_	9	obl	_	SpaceAfter=No|Translit=apteyk|LTranslit=apteyk
 13	.	.	PUNCT	_	_	9	punct	_	Translit=.|LTranslit=.
 
 # sent_id = yiddish_proverbs_59
@@ -18530,17 +18540,18 @@
 # rtl = yes
 # source = Yiddish proverb
 # genre = proverb
-# text_en = 	He’s not interested in the charoset, only the four cups of wine.
+# text_en = He’s not interested in the charoset, only the four cups of wine.
+# flagged = guidelines
 1	ער	ער	PRON	_	_	2	nsubj	_	Translit=er|LTranslit=er
 2	מײנט	מײנען	VERB	_	_	0	root	_	Translit=meynt|LTranslit=meynen
 3	ניט	ניט	PART	_	_	2	advmod	_	Translit=nit|LTranslit=nit
 4	די	דער	DET	_	_	5	det	_	Translit=di|LTranslit=der
-5	חרוסת	חרוס	NOUN	_	_	2	obj	_	Translit=kharoyses|LTranslit=khores
+5	חרוסת	חרוסת	NOUN	_	_	2	obj	_	Translit=kharoyses|LTranslit=kharoyses
 6	נאָר	נאָר	CCONJ	_	_	8	cc	_	Translit=nor|LTranslit=nor
 7	די	דער	DET	_	_	8	det	_	Translit=di|LTranslit=der
 8	אַרבע	אַרבע	NUM	_	_	5	conj	_	Translit=arbe|LTranslit=arbe
 9	–	–	PUNCT	_	_	10	punct	_	Translit=–|LTranslit=–
-10	כּוסות	כּוס	NOUN	_	_	8	compound	_	SpaceAfter=No|Translit=koyses|LTranslit=kos
+10	כּוסות	כּוסע	NOUN	_	_	8	compound	_	SpaceAfter=No|Translit=koyses|LTranslit=koyse
 11	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
 
 # sent_id = foolish_1
