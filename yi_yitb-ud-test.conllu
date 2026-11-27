@@ -895,7 +895,7 @@
 4	די	דער	DET	_	_	5	det	_	Translit=di|LTranslit=der
 5	אױטאָס	אױטאָ	NOUN	_	_	3	obj	_	SpaceAfter=No|Translit=oytos|LTranslit=oyto
 6	,	,	PUNCT	_	_	9	punct	_	Translit=,|LTranslit=,
-7	דער	דערבײַ	ADV	_	_	9	advmod	_	Translit=der|LTranslit=derbay|Typo=Yes
+7	דער	דערבײַ	ADV	_	Typo=Yes	9	advmod	_	Translit=der|LTranslit=derbay
 8	בײַ	_	X	_	_	7	goeswith	_	Translit=bay
 9	געשלאָגן	שליגן	VERB	_	_	3	advcl	_	SpaceAfter=No|Translit=geshlogn|LTranslit=shlign
 10	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
