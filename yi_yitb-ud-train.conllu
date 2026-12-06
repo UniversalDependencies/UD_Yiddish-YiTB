@@ -12578,7 +12578,7 @@
 6	ייִדן	ייִד	NOUN	_	_	11	nsubj	_	Translit=yidn|LTranslit=yid
 7	זאָלן	זאָלן	AUX	_	_	11	aux	_	Translit=zoln|LTranslit=zoln
 8	אין	אין	ADP	_	_	9	case	_	Translit=in|LTranslit=in
-9	ערגעץ	ערגעץ	PROPN	_	_	11	obl	_	Translit=ergets|LTranslit=ergets
+9	ערגעץ	ערגעץ	PRON	_	_	11	obl	_	Translit=ergets|LTranslit=ergets
 10	נישט	נישט	PART	_	_	11	advmod	_	Translit=nisht|LTranslit=nisht
 11	וווינען	וווינען	VERB	_	_	3	ccomp	_	SpaceAfter=No|Translit=voynen|LTranslit=voynen
 12	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
