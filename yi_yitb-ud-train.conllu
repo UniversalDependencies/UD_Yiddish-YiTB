@@ -5110,22 +5110,6 @@
 28	געהערט	געהערן	VERB	_	_	13	conj	_	SpaceAfter=No|Translit=gehert|LTranslit=gehern
 29	.	.	PUNCT	_	_	7	punct	_	Translit=.|LTranslit=.
 
-# sent_id = tatoeba_122
-# text = אַלע פֿאַראינטערעסירן זיך גאָר פּלוצעם אין קריפּטאָ־מזומנים.
-# translit = ale farinteresirn zikh gor plutsem in kripto-mezumonim.
-# rtl = yes
-# source = tatoeba.org
-# genre = grammar-examples/learner-essays
-# text_en = Everyone's interested in cryptocurrency all of a sudden.
-1	אַלע	אַלע	DET	_	_	2	nsubj	_	Translit=ale|LTranslit=ale
-2	פֿאַראינטערעסירן	פֿאַראינטערעסירן	VERB	_	_	0	root	_	Translit=farinteresirn|LTranslit=farinteresirn
-3	זיך	זיך	PRON	_	_	2	expl:pv	_	Translit=zikh|LTranslit=zikh
-4	גאָר	גאָר	ADV	_	_	5	advmod	_	Translit=gor|LTranslit=gor
-5	פּלוצעם	פּלוצעם	ADV	_	_	2	advmod	_	Translit=plutsem|LTranslit=plutsem
-6	אין	אין	ADP	_	_	7	case	_	Translit=in|LTranslit=in
-7	קריפּטאָ־מזומנים	קריפּטאָ־מזומן	NOUN	_	_	2	obl	_	SpaceAfter=No|Translit=kripto-mezumonim|LTranslit=kripto-mezumn
-8	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
-
 # sent_id = tatoeba_123
 # text = אַזאַ וועטער!
 # translit = aza veter!
@@ -14749,24 +14733,6 @@
 3	געענטפֿערט	ענטפֿערן	VERB	_	_	0	root	_	SpaceAfter=No|Translit=geentfert|LTranslit=entfern
 4	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
 
-# sent_id = tatoeba_763
-# text = ס׳זענען דאָ געווען אַ סך מערבֿ־ייִדישע דיאַלעקטן.
-# translit = s'zenen do geven a sakh mayrev-yidishe dyalektn.
-# rtl = yes
-# source = tatoeba.org
-# genre = grammar-examples/learner-essays
-# text_en = There were a lot of Western Yiddish dialects.
-1-2	ס׳זענען	_	_	_	_	_	_	_	Translit=s'zenen
-1	עס	עס	PRON	_	_	3	expl	_	Translit=es|LTranslit=es
-2	זענען	זײַן	AUX	_	_	3	aux	_	Translit=zenen|LTranslit=zayn
-3	דאָ	דאָ	ADV	_	_	0	root	_	Translit=do|LTranslit=do
-4	געווען	זײַן	AUX	_	_	3	cop	_	Translit=geven|LTranslit=zayn
-5	אַ	אַ	DET	_	_	8	det	_	Translit=a|LTranslit=a
-6	סך	סך	PART	_	_	5	fixed	_	Translit=sakh|LTranslit=sakh
-7	מערבֿ־ייִדישע	מערבֿ־ייִדיש	ADJ	_	_	8	amod	_	Translit=mayrev-yidishe|LTranslit=mayrev-yidish
-8	דיאַלעקטן	דיאַלעקט	NOUN	_	_	3	nsubj	_	SpaceAfter=No|Translit=dyalektn|LTranslit=dyalekt
-9	.	.	PUNCT	_	_	3	punct	_	Translit=.|LTranslit=.
-
 # sent_id = tatoeba_764
 # text = מערי האָט געכליפּעט.
 # translit = meri hot gekhlipet.
@@ -23311,22 +23277,6 @@
 3	דעם	דער	DET	_	_	4	det	_	Translit=dem|LTranslit=der
 4	בחור	בחור	NOUN	_	_	2	obj	_	SpaceAfter=No|Translit=bokher|LTranslit=bokher
 5	.	.	PUNCT	_	_	2	punct	_	Translit=.|LTranslit=.
-
-# sent_id = tatoeba_1336
-# text = מײַן בלוט איז נישט רויטער פֿון דײַנעם.
-# translit = mayn blut iz nisht royter fun daynem.
-# rtl = yes
-# source = tatoeba.org
-# genre = grammar-examples/learner-essays
-# text_en = My blood is no redder than yours.
-1	מײַן	מײַן	DET	_	_	2	det:poss	_	Translit=mayn|LTranslit=mayn
-2	בלוט	בלוט	NOUN	_	_	5	nsubj	_	Translit=blut|LTranslit=blut
-3	איז	זײַן	AUX	_	_	5	cop	_	Translit=iz|LTranslit=zayn
-4	נישט	נישט	PART	_	_	5	advmod	_	Translit=nisht|LTranslit=nisht
-5	רויטער	רויט	ADJ	_	_	0	root	_	Translit=royter|LTranslit=royt
-6	פֿון	פֿון	ADP	_	_	7	case	_	Translit=fun|LTranslit=fun
-7	דײַנעם	דײַן	DET	_	_	5	obl	_	SpaceAfter=No|Translit=daynem|LTranslit=dayn
-8	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1337
 # text = איך פֿאַרמאָג אַ געלן ספּאָרטאויטדאָ.

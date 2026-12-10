@@ -4046,15 +4046,16 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = That's not why we came here.
+# flag = grammar
 1	דאָס	דער	DET	_	_	9	nsubj:outer	_	Translit=dos|LTranslit=der
-2	איז	זײַן	AUX	_	_	9	aux	_	Translit=iz|LTranslit=zayn
+2	איז	זײַן	AUX	_	_	9	cop	_	Translit=iz|LTranslit=zayn
 3	נישט	נישט	PART	_	_	9	advmod	_	Translit=nisht|LTranslit=nisht
 4	פֿאַר	פֿאַר	ADP	_	_	5	case	_	Translit=far|LTranslit=far
 5	וואָס	וואָס	PRON	_	_	9	obl	_	Translit=vos|LTranslit=vos
 6	מיר	מיר	PRON	_	_	9	nsubj	_	Translit=mir|LTranslit=mir
 7	זענען	זײַן	AUX	_	_	9	aux	_	Translit=zenen|LTranslit=zayn
 8	אַהער	אַהער	ADV	_	_	9	advmod	_	Translit=aher|LTranslit=aher
-9	געקאָמען	קאָם	VERB	_	_	0	root	_	SpaceAfter=No|Translit=gekomen|LTranslit=kom
+9	געקאָמען	קומען	VERB	_	_	0	root	_	SpaceAfter=No|Translit=gekomen|LTranslit=kumen
 10	.	.	PUNCT	_	_	9	punct	_	Translit=.|LTranslit=.
 
 # sent_id = tatoeba_1694
@@ -4064,6 +4065,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Of the Dravidian languages, Telugu, Tamil, Kannada, and Malayalam have the most speakers.
+# flag = grammar
 1	פֿון	פֿון	ADP	_	_	4	case	_	Translit=fun|LTranslit=fun
 2	די	דער	DET	_	_	4	det	_	Translit=di|LTranslit=der
 3	דראַװידישע	דראַווידיש	ADJ	_	_	4	amod	_	Translit=dravidishe|LTranslit=dravidish
@@ -4078,7 +4080,7 @@
 12	און	און	CCONJ	_	_	13	cc	_	Translit=un|LTranslit=un
 13	מאַלײַאַלאַם	מאַלײַאַלאַם	PROPN	_	_	6	conj	_	Translit=malayalam|LTranslit=malayalam
 14	די	דער	DET	_	_	16	det	_	Translit=di|LTranslit=der
-15	מערסטע	מערסטע	ADJ	_	_	16	amod	_	Translit=merste|LTranslit=merste
+15	מערסטע	מערסט	ADJ	_	_	16	amod	_	Translit=merste|LTranslit=merst
 16	רעדערס	רעדער	NOUN	_	_	5	obj	_	SpaceAfter=No|Translit=reders|LTranslit=reder
 17	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
@@ -4120,7 +4122,7 @@
 1	דו	דו	PRON	_	_	5	nsubj	_	Translit=du|LTranslit=du
 2	האָסט	האָבן	AUX	_	_	5	aux	_	Translit=host|LTranslit=hobn
 3	אונדז	מיר	PRON	_	_	5	obj	_	Translit=undz|LTranslit=mir
-4	נעכטן	נאַכט	NOUN	_	_	5	obl	_	Translit=nekhtn|LTranslit=nakht
+4	נעכטן	נעכטן	NOUN	_	_	5	obl	_	Translit=nekhtn|LTranslit=nekhtn
 5	געזען	זען	VERB	_	_	0	root	_	SpaceAfter=No|Translit=gezen|LTranslit=zen
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
 
@@ -12878,7 +12880,7 @@
 # text_en = A cup of coffee relieved me of my headache.
 1	אַ	אַ	DET	_	_	2	det	_	Translit=a|LTranslit=a
 2	גלאָז	גלאָז	NOUN	_	_	6	nsubj	_	Translit=gloz|LTranslit=gloz
-3	קאַװע	קאַווע	NOUN	_	_	2	nmod	_	Translit=kave|LTranslit=kave|Typo=Yes
+3	קאַװע	קאַװע	NOUN	_	_	2	nmod	_	Translit=kave|LTranslit=kave
 4	האָט	האָבן	AUX	_	_	6	aux	_	Translit=hot|LTranslit=hobn
 5	גרינגער	גרינג	ADJ	_	_	6	xcomp	_	Translit=gringer|LTranslit=gring
 6	געמאַכט	מאַכן	VERB	_	_	0	root	_	Translit=gemakht|LTranslit=makhn
