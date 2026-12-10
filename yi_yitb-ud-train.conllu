@@ -4361,7 +4361,7 @@
 # source = tatoeba.org
 # genre = grammar-examples/learner-essays
 # text_en = Yesterday, I bought a book.
-1	נעכטן	נעכטן	ADV	_	_	4	advmod	_	Translit=nekhtn|LTranslit=nekhtn
+1	נעכטן	נעכטן	NOUN	_	_	4	obl	_	Translit=nekhtn|LTranslit=nekhtn
 2	האָב	האָבן	AUX	_	_	4	aux	_	Translit=hob|LTranslit=hobn
 3	איך	איך	PRON	_	_	4	nsubj	_	Translit=ikh|LTranslit=ikh
 4	געקױפֿט	קויפֿן	VERB	_	_	0	root	_	Translit=gekoyft|LTranslit=koyfn
@@ -26301,7 +26301,7 @@
 1-2	ס׳וועט	_	_	_	_	_	_	_	Translit=s'vet
 1	עס	עס	PRON	_	_	5	nsubj	_	Translit=es|LTranslit=es
 2	װעט	װעלן	AUX	_	_	5	aux	_	Translit=vet|LTranslit=veln
-3	מאָרגן	מאָרגן	ADV	_	_	5	obl	_	Translit=morgn|LTranslit=morgn
+3	מאָרגן	מאָרגן	NOUN	_	_	5	obl	_	Translit=morgn|LTranslit=morgn
 4	זײַן	זײַן	AUX	_	_	5	cop	_	Translit=zayn|LTranslit=zayn
 5	וואַרעמער	וואַרעם	ADJ	_	_	0	root	_	SpaceAfter=No|Translit=varemer|LTranslit=varem
 6	.	.	PUNCT	_	_	5	punct	_	Translit=.|LTranslit=.
@@ -31156,7 +31156,7 @@
 # translit = nekhtn hobn mir zey nisht arayngelozt.
 # text_en = Yesterday, we did not let them in.
 # rtl = yes
-1	נעכטן	נעכטן	ADV	_	_	6	advmod	_	LTranslit=nekhtn|Translit=nekhtn
+1	נעכטן	נעכטן	NOUN	_	_	6	obl	_	LTranslit=nekhtn|Translit=nekhtn
 2	האָבן	האָבן	AUX	_	_	6	aux	_	LTranslit=hobn|Translit=hobn
 3	מיר	מיר	PRON	_	_	6	nsubj	_	LTranslit=mir|Translit=mir
 4	זײ	זײ	PRON	_	_	6	obj	_	LTranslit=zey|Translit=zey
@@ -32362,7 +32362,7 @@
 # translit = nekhtn hobn mir zey arayngelozt.
 # text_en = Yesterday, we let them in.
 # rtl = yes
-1	נעכטן	נעכטן	ADV	_	_	5	advmod	_	LTranslit=nekhtn|Translit=nekhtn
+1	נעכטן	נעכטן	NOUN	_	_	5	obl	_	LTranslit=nekhtn|Translit=nekhtn
 2	האָבן	האָבן	AUX	_	_	5	aux	_	LTranslit=hobn|Translit=hobn
 3	מיר	מיר	PRON	_	_	5	nsubj	_	LTranslit=mir|Translit=mir
 4	זײ	זײ	PRON	_	_	5	obj	_	LTranslit=zey|Translit=zey
